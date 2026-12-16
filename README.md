@@ -18,6 +18,8 @@ laptop GPU (about 4 GB), with no internet connection needed and no data leaving 
 
 ## Results
 
+![Accuracy before and after fine-tuning](results/figures/results.png)
+
 All tests use wordings that never appear in training; the build scripts refuse to write a test that overlaps
 with the training data. Scores are strict (exact subsection), and an answer that names the wrong law counts as
 wrong.
