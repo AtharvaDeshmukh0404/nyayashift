@@ -118,6 +118,7 @@ a section.
 ## Links
 
 - Code, data-building scripts and evaluation: https://github.com/AtharvaDeshmukh0404/nyayashift
+- Kaggle: https://www.kaggle.com/models/atharvadeshmukh0404/nyayashift
 
 ## Licence
 

@@ -13,6 +13,7 @@ now?", "CrPC 154 in BNSS?" or "आईपीसी 302 in new law" and it answers
 laptop GPU (about 4 GB), with no internet connection needed and no data leaving the device.
 
 - **Model (Hugging Face):** https://huggingface.co/atharvadeshmukh04/NyayaShift
+- **Model (Kaggle):** https://www.kaggle.com/models/atharvadeshmukh0404/nyayashift
 - Built for the Adaptive Intelligence Challenge (Adaption × HackCulture), December 2026.
 
 ## Results
