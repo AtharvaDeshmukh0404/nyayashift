@@ -1,0 +1,13 @@
+# secrets
+.env
+
+# large / regenerable
+models/
+data/adapted_v1.csv
+*.tar.gz
+__pycache__/
+results/*.log
+data/adapted_v1_verified.csv
+data/external/
+results/old/
+results/smoke_hosted/

@@ -1,0 +1,561 @@
+old_section,new_section,subject,ask_old,ask_subject,is_new
+1,1,"Short title, extent and commencement",1,1,0
+2,2,Definitions,1,0,0
+,2(1)(a),"""audio-video electronic means""",0,0,1
+,2(1)(b),"""bail""",0,0,1
+2(a),2(1)(c),"""bailable offence""",1,0,0
+,2(1)(d),"""bail bond""",0,0,1
+,2(1)(e),"""bond""",0,0,1
+2(b),2(1)(f),"""charge""",1,0,0
+2(c),2(1)(g),"""cognizable offence""",1,0,0
+2(d),2(1)(h),"""complaint""",1,0,0
+,2(1)(i),"""electronic communication""",0,0,1
+2(e),2(1)(j),"""High Court""",1,0,0
+2(g),2(1)(k),"""inquiry""",1,0,0
+2(h),2(1)(l),"""investigation""",1,0,0
+2(i),2(1)(m),"""judicial proceeding""",1,0,0
+2(j),2(1)(n),"""local jurisdiction""",1,0,0
+2(l),2(1)(o),"""non-cognizable offence""",1,0,0
+2(m),2(1)(p),"""notification""",1,0,0
+2(n),2(1)(q),"""offence""",1,0,0
+2(o),2(1)(r),"""officer in charge of a police station""",1,0,0
+2(p),2(1)(s),"""place""",1,0,0
+2(r),2(1)(t),"""police report""",1,0,0
+2(s),2(1)(u),"""police station""",1,0,0
+2(u),2(1)(v),"""Public Prosecutor""",1,0,0
+2(v),2(1)(w),"""sub-division""",1,0,0
+2(w),2(1)(x),"""summons-case""",1,0,0
+2(wa),2(1)(y),"""victim""",1,0,0
+2(x),2(1)(z),"""warrant-case""",1,0,0
+2(y),2(2),Words and expressions used,1,0,0
+3,3,Construction of references,1,1,0
+4,4,Trial of offences under Bharatiya Nyaya Sanhita and other laws,1,1,0
+5,5,Saving,1,0,0
+6,6,Classes of Criminal Courts,1,1,0
+7,7,Territorial divisions,1,1,0
+9,8,Court of Session,1,1,0
+11,9,Courts of Judicial Magistrates,1,1,0
+12,10,"Chief Judicial Magistrate and Additional Chief Judicial Magistrate, etc",1,1,0
+13,11,Special Judicial Magistrates,1,1,0
+14,12,Local jurisdiction of Judicial Magistrates,1,1,0
+15,13,Subordination of Judicial Magistrates,1,1,0
+20,14,Executive Magistrates,1,1,0
+21,15,Special Executive Magistrates,1,1,0
+22,16,Local Jurisdiction of Executive Magistrates,1,1,0
+23,17,Subordination of Executive Magistrates,1,1,0
+24,18,Public Prosecutors,1,1,0
+25,19,Assistant Public Prosecutors,1,1,0
+25A,20,Directorate of Prosecution,1,1,0
+26,21,Courts by which offences are triable,1,1,0
+28,22,Sentences which High Courts and Sessions Judges may pass,1,1,0
+29,23,Sentences which Magistrates may pass,1,1,0
+30,24,Sentence of imprisonment in default of fine,1,1,0
+31,25,Sentence in cases of conviction of several offences at one trial,1,1,0
+32,26,Mode of conferring powers,1,1,0
+33,27,Powers of officers appointed,1,1,0
+34,28,Withdrawal of powers,1,1,0
+35,29,Powers of Judges and Magistrates exercisable by their successors-in-office,1,1,0
+36,30,Powers of superior officers of police,1,1,0
+37,31,Public when to assist Magistrates and police,1,1,0
+38,32,"Aid to person, other than police officer, executing warrant",1,1,0
+39,33,Public to give information of certain offences,1,1,0
+40,34,Duty of officers employed in connection with the affairs of a village to make certain report,1,1,0
+41,35,When police may arrest without warrant,1,0,0
+41A,35,When police may arrest without warrant,1,0,0
+41B,36,Procedure of arrest and duties of officer making arrest,1,1,0
+41C,37,Designated Police Officer,1,1,0
+41D,38,Right of arrested person to meet an advocate of his choice during interrogation,1,1,0
+42,39,Arrest on refusal to give name and residence,1,1,0
+43,40,Arrest by private person and procedure on such arrest,1,1,0
+44,41,Arrest by Magistrate,1,1,0
+45,42,Protection of members of the Armed Forces from arrest,1,1,0
+46,43,Arrest how made,1,1,0
+47,44,Search of place entered by person sought to be arrested,1,1,0
+48,45,Pursuit of offenders into other jurisdictions,1,1,0
+49,46,No unnecessary restraint,1,1,0
+50,47,Person arrested to be informed of grounds of arrest and of right to bail,1,1,0
+50A,48,"Obligation of person making arrest to inform about the arrest, etc , to relative or friend",1,1,0
+51,49,Search of arrested person,1,1,0
+52,50,Power to seize offensive weapons,1,1,0
+53,51,Examination of accused by medical practitioner at the request of police officer,1,1,0
+53A,52,Examination of person accused of rape by medical practitioner,1,1,0
+54,53,Examination of arrested person by medical officer,1,1,0
+54A,54,Identification of person arrested,1,1,0
+55,55,Procedure when police officer deputes subordinate to arrest without warrant,1,1,0
+55A,56,Health and safety of arrested person,1,1,0
+56,57,Person arrested to be taken before Magistrate or officer in charge of police station,1,1,0
+57,58,Person arrested not to be detained more than twenty-four hours,1,1,0
+58,59,Police to report apprehensions,1,1,0
+59,60,Discharge of person apprehended,1,1,0
+60,61,"Power, on escape, to pursue and retake",1,1,0
+60A,62,Arrest to be made strictly according to the Sanhita,1,1,0
+61,63,Form of summons,1,1,0
+62,64,Summons how served,1,1,0
+63,65,"Service of summons on corporate bodies, firms, and societies",1,1,0
+64,66,Service when persons summoned cannot be found,1,1,0
+65,67,Procedure when service cannot be effected as before provided,1,1,0
+66,68,Service on Government servant,1,1,0
+67,69,Service of summons outside local limits,1,1,0
+68,70,Proof of service in such cases and when serving officer not present,1,1,0
+69,71,Service of summons on witness by post,1,1,0
+70,72,Form of warrant of arrest and duration,1,1,0
+71,73,Power to direct security to be taken,1,1,0
+72,74,Warrants to whom directed,1,1,0
+73,75,Warrant may be directed to any person,1,1,0
+74,76,Warrant directed to police officer,1,1,0
+75,77,Notification of substance of warrant,1,1,0
+76,78,Person arrested to be brought before court without delay,1,1,0
+77,79,Where warrant may be executed,1,1,0
+78,80,Warrant forwarded for execution outside jurisdiction,1,1,0
+79,81,Warrant directed to police officer for execution outside jurisdiction,1,1,0
+80,82,Procedure on arrest of person against whom warrant issued,1,1,0
+81,83,Procedure by Magistrate before whom such person arrested is brought,1,1,0
+82,84,Proclamation for person absconding,1,1,0
+83,85,Attachment of property of person absconding,1,1,0
+,86,Identification and attachment of property of proclaimed person,0,1,1
+84,87,Claims and objections to attachment,1,1,0
+85,88,"Release, sale and restoration of attached property",1,1,0
+86,89,Appeal from order rejecting application for restoration of attached property,1,1,0
+87,90,"Issue of warrant in lieu of, or in addition to, summons",1,1,0
+88,91,Power to take bond or bail bond for appearance,1,1,0
+89,92,Arrest on breach of bond or bail bond for appearance,1,1,0
+90,93,Provisions of this Chapter generally applicable to summonses and warrants of arrest,1,1,0
+91,94,Summons to produce document or other thing,1,1,0
+92,95,Procedure as to letters,1,1,0
+93,96,When search-warrant may be issued,1,1,0
+94,97,"Search of place suspected to contain stolen property, forged documents, etc",1,1,0
+95,98,Power to declare certain publications forfeited and to issue search-warrants for the same,1,1,0
+96,99,Application to High Court to set aside declaration of forfeiture,1,1,0
+97,100,Search for persons wrongfully confined,1,1,0
+98,101,Power to compel restoration of abducted females,1,1,0
+99,102,"Direction, etc, of search-warrants",1,1,0
+100,103,Persons in charge of closed place to allow search,1,1,0
+101,104,Disposal of things found in search beyond jurisdiction,1,1,0
+,105,Recording of search and seizure through audio-video electronic means,0,1,1
+102,106,Power of police officer to seize certain property,1,1,0
+,107,"Attachment, forfeiture or restoration of property",0,1,1
+103,108,Magistrate may direct search in his presence,1,1,0
+104,109,"Power to impound document, etc , produced",1,1,0
+105,110,Reciprocal arrangements regarding processes,1,1,0
+105A,111,Definitions,1,0,0
+166A,112,Letter of request to competent authority for investigation in a country or place outside India,1,1,0
+166B,113,Letter of request from a country or place outside India to a Court or an authority for investigation in India,1,1,0
+105B,114,Assistance in securing transfer of persons,1,1,0
+105C,115,Assistance in relation to orders of attachment or forfeiture of property,1,1,0
+105D,116,Identifying unlawfully acquired property,1,1,0
+105E,117,Seizure or attachment of property,1,1,0
+105F,118,Management of properties seized or forfeited under this Chapter,1,1,0
+105G,119,Notice of forfeiture of property,1,1,0
+105H,120,Forfeiture of property in certain cases,1,1,0
+105I,121,Fine in lieu of forfeiture,1,1,0
+105J,122,Certain transfers to be null and void,1,1,0
+105K,123,Procedure in respect of letter of request,1,1,0
+105L,124,Application of this Chapter,1,1,0
+106,125,Security for keeping the peace on conviction,1,1,0
+107,126,Security for keeping the peace in other cases,1,1,0
+108,127,Security for good behaviour from persons disseminating seditious matters,1,1,0
+109,128,Security for good behaviour from suspected persons,1,1,0
+110,129,Security for good behaviour from habitual offenders,1,1,0
+111,130,Order to be made,1,1,0
+112,131,Procedure in respect of person present in Court,1,1,0
+113,132,Summons or warrant in case of person not so present,1,1,0
+114,133,Copy of order to accompany summons or warrant,1,1,0
+115,134,Power to dispense with personal attendance,1,1,0
+116,135,Inquiry as to truth of information,1,1,0
+117,136,Order to give security,1,1,0
+118,137,Discharge of person informed against,1,1,0
+119,138,Commencement of period for which security is required,1,1,0
+120,139,Contents of bond,1,1,0
+121,140,Power to reject sureties,1,1,0
+122,141,Imprisonment in default of security,1,1,0
+123,142,Power to release persons imprisoned for failing to give security,1,1,0
+124,143,Security for unexpired period of bond,1,1,0
+125,144,"Order for maintenance of wives, children and parents",1,1,0
+126,145,Procedure,1,1,0
+127,146,Alteration in allowance,1,1,0
+128,147,Enforcement of order of maintenance,1,1,0
+129,148,Dispersal of assembly by use of civil force,1,1,0
+130,149,Use of armed forces to disperse assembly,1,1,0
+131,150,Power of certain armed force officers to disperse assembly,1,1,0
+132,151,"Protection against prosecution for acts done under sections 148, 149 and 150",1,1,0
+133,152,Conditional order for removal of nuisance,1,1,0
+134,153,Service or notification of order,1,1,0
+135,154,Person to whom order is addressed to obey or show cause,1,1,0
+136,155,Penalty for failure to comply with section 154,1,1,0
+137,156,Procedure where existence of public right is denied,1,1,0
+138,157,Procedure where person against whom order is made under section 152 appears to show cause,1,1,0
+139,158,Power of Magistrate to direct local investigation and examination of an expert,1,1,0
+140,159,"Power of Magistrate to furnish written instructions, etc",1,1,0
+141,160,Procedure on order being made absolute and consequences of disobedience,1,1,0
+142,161,Injunction pending inquiry,1,1,0
+143,162,Magistrate may prohibit repetition or continuance of public nuisance,1,1,0
+144,163,Power to issue order in urgent cases of nuisance or apprehended danger,1,1,0
+145,164,Procedure where dispute concerning land or water is likely to cause breach of peace,1,1,0
+146,165,Power to attach subject of dispute and to appoint receiver,1,1,0
+147,166,Dispute concerning right of use of land or water,1,1,0
+148,167,Local inquiry,1,1,0
+149,168,Police to prevent cognizable offences,1,1,0
+150,169,Information of design to commit cognizable offences,1,1,0
+151,170,Arrest to prevent the commission of cognizable offences,1,1,0
+152,171,Prevention of injury to public property,1,1,0
+,172,Persons bound to conform to lawful directions of police,0,1,1
+154,173,Information in cognizable cases,1,1,0
+155,174,Information as to non-cognizable cases and investigation of such cases,1,1,0
+156,175,Police officer's power to investigate cognizable case,1,1,0
+157,176,Procedure for investigation,1,1,0
+158,177,Report how submitted,1,1,0
+159,178,Power to hold investigation or preliminary inquiry,1,1,0
+160,179,Police officer's power to require attendance of witnesses,1,1,0
+161,180,Examination of witnesses by police,1,1,0
+162,181,Statements to police and use thereof,1,1,0
+163,182,No inducement to be offered,1,1,0
+164,183,Recording of confessions and statements,1,1,0
+164A,184,Medical examination of the victim of rape,1,1,0
+165,185,Search by police officer,1,1,0
+166,186,When officer in charge of police station may require another to issue search-warrant,1,1,0
+167,187,Procedure when investigation cannot be completed in twenty-four hours,1,1,0
+168,188,Report of investigation by subordinate police officer,1,1,0
+169,189,Release of accused when evidence deficient,1,1,0
+170,190,"Cases to be sent to Magistrate, when evidence is sufficient",1,1,0
+171,191,Complainant and witnesses not to be required to accompany police officer and not to be subjected to restraint,1,1,0
+172,192,Diary of proceedings in investigation,1,1,0
+173,193,Report of police officer on completion of investigation,1,1,0
+174,194,"Police to enquire and report on suicide, etc",1,1,0
+175,195,Power to summon persons,1,1,0
+176,196,Inquiry by Magistrate into cause of death,1,1,0
+177,197,Ordinary place of inquiry and trial,1,1,0
+178,198,Place of inquiry or trial,1,1,0
+179,199,Offence triable where act is done or consequence ensues,1,1,0
+180,200,Place of trial where act is an offence by reason of relation to other offence,1,1,0
+181,201,Place of trial in case of certain offences,1,1,0
+182,202,"Offences committed by means of electronic communications, letters, etc",1,1,0
+183,203,Offence committed on journey or voyage,1,1,0
+184,204,Place of trial for offences triable together,1,1,0
+185,205,Power to order cases to be tried in different sessions divisions,1,1,0
+186,206,"High Court to decide, in case of doubt, district where inquiry or trial shall take place",1,1,0
+187,207,Power to issue summons or warrant for offence committed beyond local jurisdiction,1,1,0
+188,208,Offence committed outside India,1,1,0
+189,209,Receipt of evidence relating to offences committed outside India,1,1,0
+190,210,Cognizance of offences by Magistrates,1,1,0
+191,211,Transfer on application of the accused,1,1,0
+192,212,Making over of cases to Magistrates,1,1,0
+193,213,Cognizance of offences by Courts of Session,1,1,0
+194,214,Additional Sessions Judges to try cases made over to them,1,1,0
+195,215,"Prosecution for contempt of lawful authority of public servants, for offences against public justice and for offences relating to documents given in evidence",1,1,0
+195A,216,"Procedure for witnesses in case of threatening, etc",1,1,0
+196,217,Prosecution for offences against the State and for criminal conspiracy to commit such offence,1,1,0
+197,218,Prosecution of Judges and public servants,1,1,0
+198,219,Prosecution for offences against marriage,1,1,0
+198A,220,"Prosecution of offences under section 498A of the Bharatiya Nyaya Sanhita, 2023",1,1,0
+198B,221,Cognizance of offence,1,1,0
+199,222,Prosecution for defamation,1,1,0
+200,223,Examination of complainant,1,1,0
+201,224,Procedure by Magistrate not competent to take cognizance of the case,1,1,0
+202,225,Postponement of issue of process,1,1,0
+203,226,Dismissal of complaint,1,1,0
+204,227,Issue of process,1,1,0
+205,228,Magistrate may dispense with personal attendance of accused,1,1,0
+206,229,Special summons in cases of petty offence,1,1,0
+207,230,Supply to the accused of copy of police report and other documents,1,1,0
+208,231,Supply of copies of statements and documents to accused in other cases triable by Court of Session,1,1,0
+209,232,Commitment of case to Court of Session when offence is triable exclusively by it,1,1,0
+210,233,Procedure to be followed when there is a complaint case and police investigation in respect of the same offence,1,1,0
+211,234,Contents of charge,1,1,0
+212,235,"Particulars as to time, place and person",1,1,0
+213,236,When manner of committing offence must be stated,1,1,0
+214,237,Words in charge taken in sense of law under which offence is punishable,1,1,0
+215,238,Effect of errors,1,1,0
+216,239,Court may alter charge,1,1,0
+217,240,Recall of witnesses when charge altered,1,1,0
+218,241,Separate charges for distinct offences,1,1,0
+219,242,Offences of same kind within year may be charged together,1,1,0
+220,243,Trial for more than one offence,1,1,0
+221,244,Where it is doubtful what offence has been committed,1,1,0
+222,245,When offence proved included in offence charged,1,1,0
+223,246,What persons may be charged jointly,1,1,0
+224,247,Withdrawal of remaining charges on conviction on one of several charges,1,1,0
+225,248,Trial to be conducted by Public Prosecutor,1,1,0
+226,249,Opening case for prosecution,1,1,0
+227,250,Discharge,1,1,0
+228,251,Framing of charge,1,0,0
+229,252,Conviction on plea of guilty,1,0,0
+230,253,Date for prosecution evidence,1,1,0
+231,254,Evidence for prosecution,1,0,0
+232,255,Acquittal,1,1,0
+233,256,Entering upon defence,1,1,0
+234,257,Arguments,1,1,0
+235,258,Judgment of acquittal or conviction,1,1,0
+236,259,Previous conviction,1,1,0
+237,260,Procedure in cases instituted under sib-section 2 of section 222,1,1,0
+238,261,Compliance with section 230,1,1,0
+239,262,When accused shall be discharged,1,0,0
+240,263,Framing of charge,1,0,0
+241,264,Conviction on plea of guilty,1,0,0
+242,265,Evidence for prosecution,1,0,0
+243,266,Evidence for defence,1,0,0
+244,267,Evidence for prosecution,1,0,0
+245,268,When accused shall be discharged,1,0,0
+246,269,Procedure where accused is not discharged,1,1,0
+247,270,Evidence for defence,1,0,0
+248,271,Acquittal or conviction,1,0,0
+249,272,Absence of complainant,1,1,0
+250,273,Compensation for accusation without reasonable cause,1,1,0
+251,274,Substance of accusation to be stated,1,1,0
+252,275,Conviction on plea of guilty,1,0,0
+253,276,Conviction on plea of guilty in absence of accused in petty cases,1,1,0
+254,277,Procedure when not convicted,1,1,0
+255,278,Acquittal or conviction,1,0,0
+256,279,Non-appearance or death of complainant,1,1,0
+257,280,Withdrawal of complaint,1,1,0
+258,281,Power to stop proceedings in certain cases,1,1,0
+259,282,Power of Court to convert summons-cases into warrant-cases,1,1,0
+260,283,Power to try summarily,1,1,0
+261,284,Summary trial by Magistrate of the second class,1,1,0
+262,285,Procedure for summary trials,1,1,0
+263,286,Record in summary trials,1,1,0
+264,287,Judgment in cases tried summarily,1,1,0
+265,288,Language of record and judgment,1,1,0
+265A,289,Application of the Chapter,1,1,0
+265B,290,Application for plea bargaining,1,1,0
+265C,291,Guidelines for mutually satisfactory disposition,1,1,0
+265D,292,Report of the mutually satisfactory disposition to be submitted before the Court,1,1,0
+265E,293,Disposal of the case,1,1,0
+265F,294,Judgment of the Court,1,1,0
+265G,295,Finality of the judgment,1,1,0
+265H,296,Power of the Court in plea bargaining,1,1,0
+265-I,297,Period of detention undergone by the accused to be set off against the sentence of imprisonment,1,0,0
+265J,298,Savings,1,0,0
+265K,299,Statements of accused not to be used,1,1,0
+265L,300,Non-application of the Chapter,1,1,0
+266,301,Definitions,1,0,0
+267,302,Power to require attendance of prisoners,1,1,0
+268,303,Power of State Government or Central Government to exclude certain persons from operation of section 302,1,1,0
+269,304,Officer in charge of prison to abstain from carrying out order in certain contingencies,1,1,0
+270,305,Prisoner to be brought to Court in custody,1,1,0
+271,306,Power to issue commission for examination of witness in prison,1,1,0
+272,307,Language of Courts,1,1,0
+273,308,Evidence to be taken in presence of accused,1,1,0
+274,309,Record in summons-cases and inquiries,1,1,0
+275,310,Record in warrant-cases,1,1,0
+276,311,Record in trial before Court of Session,1,1,0
+277,312,Language of record of evidence,1,1,0
+278,313,Procedure in regard to such evidence when completed,1,1,0
+279,314,Interpretation of evidence to accused or his pleader,1,1,0
+280,315,Remarks respecting demeanour of witness,1,1,0
+281,316,Record of examination of accused,1,1,0
+282,317,Interpreter to be bound to interpret truthfully,1,1,0
+283,318,Record in High Court,1,1,0
+284,319,When attendance of witness may be dispensed with and commission issued,1,1,0
+285,320,Commission to whom to be issued,1,1,0
+286,321,Execution of commissions,1,1,0
+287,322,Parties may examine witnesses,1,1,0
+288,323,Return of commission,1,1,0
+289,324,Adjournment of proceeding,1,1,0
+290,325,Execution of foreign commissions,1,1,0
+291,326,Deposition of medical witness,1,1,0
+291A,327,Identification report of Magistrate,1,1,0
+292,328,Evidence of officers of the Mint,1,1,0
+293,329,Reports of certain Government scientific experts,1,1,0
+294,330,No formal proof of certain documents,1,1,0
+295,331,Affidavit in proof of conduct of public servants,1,1,0
+296,332,Evidence of formal character on affidavit,1,1,0
+297,333,Authorities before whom affidavits may be sworn,1,1,0
+298,334,Previous conviction or acquittal how proved,1,1,0
+299,335,Record of evidence in absence of accused,1,1,0
+,336,"Evidence of public servants, experts, police officers in certain cases",0,1,1
+300,337,Person once convicted or acquitted not to be tried for same offence,1,1,0
+301,338,Appearance by Public Prosecutors,1,1,0
+302,339,Permission to conduct prosecution,1,1,0
+303,340,Right of person against whom proceedings are instituted to be defended,1,1,0
+304,341,Legal aid to accused at State expense in certain cases,1,1,0
+305,342,Procedure when corporation or registered society is an accused,1,1,0
+306,343,Tender of pardon to accomplice,1,1,0
+307,344,Power to direct tender of pardon,1,1,0
+308,345,Trial of person not complying with conditions of pardon,1,1,0
+309,346,Power to postpone or adjourn proceedings,1,1,0
+310,347,Local inspection,1,1,0
+311,348,"Power to summon material witness, or examine person present",1,1,0
+311A,349,Power of Magistrate to order person to give specimen signatures or handwriting,1,1,0
+312,350,Expenses of complainants and witnesses,1,1,0
+313,351,Power to examine the accused,1,1,0
+314,352,Oral arguments and memorandum of arguments,1,1,0
+315,353,Accused person to be competent witness,1,1,0
+316,354,No influence to be used to induce disclosure,1,1,0
+317,355,Provision for inquiries and trial being held in the absence of accused in certain cases,1,1,0
+,356,"Inquiry, trial or judgment in absentia of proclaimed offender",0,1,1
+318,357,Procedure where accused does not understand proceedings,1,1,0
+319,358,Power to proceed against other persons appearing to be guilty of offence,1,1,0
+320,359,Compounding of offences,1,1,0
+321,360,Withdrawal from prosecution,1,1,0
+322,361,Procedure in cases which Magistrate cannot dispose of,1,1,0
+323,362,"Procedure when, after commencement of inquiry or trial, Magistrate finds case should be committed",1,1,0
+324,363,"Trial of persons previously convicted of offences against coinage, stamp-law or property",1,1,0
+325,364,Procedure when Magistrate cannot pass sentence sufficiently severe,1,1,0
+326,365,Conviction or commitment on evidence partly recorded by one Magistrate and partly by another,1,1,0
+327,366,Court to be open,1,1,0
+328,367,Procedure in case of accused being person of unsound mind,1,1,0
+329,368,Procedure in case of person of unsound mind tried before Court,1,1,0
+330,369,Release of person with mental illness pending investigation or trial,1,1,0
+331,370,Resumption of inquiry or trial,1,1,0
+332,371,Procedure on accused appearing before Magistrate or Court,1,1,0
+333,372,When accused appears to have been of sound mind,1,1,0
+334,373,Judgment of acquittal on ground of unsoundness of mind,1,1,0
+335,374,Person acquitted on ground of unsoundness of mind to be detained in safe custody,1,1,0
+336,375,Power of State Government to empower officer-in-charge to discharge,1,1,0
+337,376,Procedure where prisoner of unsound mind is reported capable of making his defence,1,1,0
+338,377,Procedure where person of unsound mind detained is declared fit to be released,1,1,0
+339,378,Delivery of person of unsound mind to care of relative or friend,1,1,0
+340,379,Procedure in cases mentioned in section 215,1,1,0
+341,380,Appeal,1,0,0
+342,381,Power to order costs,1,1,0
+343,382,Procedure of Magistrate taking cognizance,1,1,0
+344,383,Summary procedure for trial for giving false evidence,1,1,0
+345,384,Procedure in certain cases of contempt,1,1,0
+346,385,Procedure where Court considers that case should not be dealt with under section 384,1,1,0
+347,386,When Registrar or Sub-Registrar to be deemed a Civil Court,1,1,0
+348,387,Discharge of offender on submission of apology,1,1,0
+349,388,Imprisonment or committal of person refusing to answer or produce document,1,1,0
+350,389,Summary procedure for punishment for non-attendance by a witness in obedience to summons,1,1,0
+351,390,"Appeals from convictions under sections 383, 384, 388 and 389",1,1,0
+352,391,Certain Judges and Magistrates not to try certain offences when committed before themselves,1,1,0
+353,392,Judgment,1,1,0
+354,393,Language and contents of judgment,1,1,0
+356,394,Order for notifying address of previously convicted offender,1,1,0
+357,395,Order to pay compensation,1,1,0
+357A,396,"Victim compensation scheme. Compensation to be in addition to fine under section 65, section 70 and sub-section (1) of section 124 of the Bharatiya Nyaya Sanhita, 2023 [under section 326A or section 376D of Indian Penal Code]",1,0,0
+357B,396,"Victim compensation scheme. Compensation to be in addition to fine under section 65, section 70 and sub-section (1) of section 124 of the Bharatiya Nyaya Sanhita, 2023 [under section 326A or section 376D of Indian Penal Code]",1,0,0
+357C,397,Treatment of victims,1,1,0
+,398,Witness protection scheme,0,1,1
+358,399,Compensation to persons groundlessly arrested,1,1,0
+359,400,Order to pay costs in non-cognizable cases,1,1,0
+360,401,Order to release on probation of good conduct or after admonition,1,1,0
+361,402,Special reasons to be recorded in certain cases,1,1,0
+362,403,Court not to alter judgment,1,1,0
+363,404,Copy of judgment to be given to the accused and other persons,1,1,0
+364,405,Judgment when to be translated,1,1,0
+365,406,Court of Session to send copy of finding and sentence to District Magistrate,1,1,0
+366,407,Sentence of death to be submitted by Court of Session for confirmation,1,1,0
+367,408,Power to direct further inquiry to be made or additional evidence to be taken,1,1,0
+368,409,Power of High Court to confirm sentence or annul conviction,1,1,0
+369,410,Confirmation or new sentence to be signed by two Judges,1,1,0
+370,411,Procedure in case of difference of opinion,1,1,0
+371,412,Procedure in cases submitted to High Court for confirmation,1,1,0
+372,413,No appeal to lie unless otherwise provided,1,1,0
+373,414,Appeal from orders requiring security or refusal to accept or rejecting surety for keeping peace or good behaviour,1,1,0
+374,415,Appeals from convictions,1,1,0
+375,416,No appeal in certain cases when accused pleads guilty,1,1,0
+376,417,No appeal in petty cases,1,1,0
+377,418,Appeal by the State Government against sentence,1,1,0
+378,419,Appeal in case of acquittal,1,1,0
+379,420,Appeal against conviction by High Court in certain cases,1,1,0
+380,421,Special right of appeal in certain cases,1,1,0
+381,422,Appeal to Court of Session how heard,1,1,0
+382,423,Petition of appeal,1,1,0
+383,424,Procedure when appellant in jail,1,1,0
+384,425,Summary dismissal of appeal,1,1,0
+385,426,Procedure for hearing appeals not dismissed summarily,1,1,0
+386,427,Powers of the Appellate Court,1,1,0
+387,428,Judgments of Subordinate Appellate Court,1,1,0
+388,429,Order of High Court on appeal to be certified to lower Court,1,1,0
+389,430,Suspension of sentence pending the appeal; release of appellant on bail,1,1,0
+390,431,Arrest of accused in appeal from acquittal,1,1,0
+391,432,Appellate Court may take further evidence or direct it to be taken,1,1,0
+392,433,Procedure where Judges of Court of Appeal are equally divided,1,1,0
+393,434,Finality of judgments and orders on appeal,1,1,0
+394,435,Abatement of appeals,1,1,0
+395,436,Reference to High Court,1,1,0
+396,437,Disposal of case according to decision of High Court,1,1,0
+397,438,Calling for records to exercise powers of revision,1,1,0
+398,439,Power to order inquiry,1,1,0
+399,440,Sessions Judge's powers of revision,1,1,0
+400,441,Power of Additional Sessions Judge,1,1,0
+401,442,High Court's powers of revision,1,1,0
+402,443,Power of High Court to withdraw or transfer revision cases,1,1,0
+403,444,Option of Court to hear parties,1,1,0
+405,445,High Court's order to be certified to lower Court,1,1,0
+406,446,Power of Supreme Court to transfer cases and appeals,1,1,0
+407,447,Power of High Court to transfer cases and appeals,1,1,0
+408,448,Power of Sessions Judge to transfer cases and appeals,1,1,0
+409,449,Withdrawal of cases and appeals by Session Judge,1,1,0
+410,450,Withdrawal of cases by Judicial Magistrate,1,1,0
+411,451,Making over or withdrawal of cases by Executive Magistrates,1,1,0
+412,452,Reasons to be recorded,1,1,0
+413,453,Execution of order passed under section 409,1,1,0
+414,454,Execution of sentence of death passed by High Court,1,1,0
+415,455,Commutation of sentence of death in case of appeal to Supreme Court,1,1,0
+416,456,Postponement of capital sentence on pregnant woman,1,1,0
+417,457,Power to appoint place of imprisonment,1,1,0
+418,458,Execution of sentence of imprisonment,1,1,0
+419,459,Direction of warrant for execution,1,1,0
+420,460,Warrant with whom to be lodged,1,1,0
+421,461,Warrant for levy of fine,1,1,0
+422,462,Effect of such warrant,1,1,0
+423,463,Warrant for levy of fine issued by a Court in any territory to which this Sanhita does not extend,1,1,0
+424,464,Suspension of execution of sentence of imprisonment,1,1,0
+425,465,Who may issue warrant,1,1,0
+426,466,Sentence on escaped convict when to take effect,1,1,0
+427,467,Sentence on offender already sentenced for another offence,1,1,0
+428,468,Period of detention undergone by the accused to be set off against the sentence of imprisonment,1,0,0
+429,469,Saving,1,0,0
+430,470,Return of warrant on execution of sentence,1,1,0
+431,471,Money ordered to be paid recoverable as a fine,1,1,0
+,472,Mercy Petition in death sentence cases,0,1,1
+432,473,Power to suspend or remit sentences,1,1,0
+433,474,Power to commute sentence,1,1,0
+433A,475,Restriction on powers of remission or commutation in certain cases,1,1,0
+434,476,Concurrent power of Central Government in case of death sentences,1,1,0
+435,477,State Government to act after concurrence with Central Government in certain cases,1,1,0
+436,478,In what cases bail to be taken,1,1,0
+436A,479,Maximum period for which an undertrial prisoner can be detained,1,1,0
+437,480,When bail may be taken in case of non-bailable offence,1,1,0
+437A,481,Bail to require accused to appear before next appellate Court,1,1,0
+438,482,Direction for grant of bail to person apprehending arrest,1,1,0
+439,483,Special powers of High Court or Court of Session regarding bail,1,1,0
+440,484,Amount of bond and reduction thereof,1,1,0
+441,485,Bond of accused and sureties,1,1,0
+441A,486,Declaration by sureties,1,1,0
+442,487,Discharge from custody,1,1,0
+443,488,Power to order sufficient bail when that first taken is insufficient,1,1,0
+444,489,Discharge of sureties,1,1,0
+445,490,Deposit instead of recognizance,1,1,0
+446,491,Procedure when bond has been forfeited,1,1,0
+446A,492,Cancellation of bond and bail bond,1,1,0
+447,493,Procedure in case of insolvency of death of surety or when a bond is forfeited,1,1,0
+448,494,Bond required from child,1,1,0
+449,495,Appeal from orders under section 491,1,1,0
+450,496,Power to direct levy of amount due on certain recognizances,1,1,0
+451,497,Order for custody and disposal of property pending trial in certain cases,1,1,0
+452,498,Order for disposal of property at conclusion of trial,1,1,0
+453,499,Payment to innocent purchaser of money found on accused,1,1,0
+454,500,Appeal against orders under section 498 or section 499,1,1,0
+455,501,Destruction of libellous and other matter,1,1,0
+456,502,Power to restore possession of immovable property,1,1,0
+457,503,Procedure by police upon seizure of property,1,1,0
+458,504,Procedure where no claimant appears within six months,1,1,0
+459,505,Power to sell perishable property,1,1,0
+460,506,Irregularities which do not vitiate proceedings,1,1,0
+461,507,Irregularities which vitiate proceedings,1,1,0
+462,508,Proceedings in wrong place,1,1,0
+463,509,Non-compliance with provisions of section 183 or section 316,1,1,0
+464,510,"Effect of omission to frame, or absence of, or error in, charge",1,1,0
+465,511,"Finding or sentence when reversible by reason of error, omission or irregularity",1,1,0
+466,512,Defect or error not to make attachment unlawful,1,1,0
+467,513,Definitions,1,0,0
+468,514,Bar to taking cognizance after lapse of the period of limitation,1,1,0
+469,515,Commencement of the period of limitation,1,1,0
+470,516,Exclusion of time in certain cases,1,1,0
+471,517,Exclusion of date on which Court is closed,1,1,0
+472,518,Continuing offence,1,1,0
+473,519,Extension of period of limitation in certain cases,1,1,0
+474,520,Trials before High Courts,1,1,0
+475,521,Delivery to commanding officers of persons liable to be tried by Court-martial,1,1,0
+476,522,Forms,1,0,0
+477,523,Power of High Court to make rules,1,1,0
+478,524,Power to alter functions allocated to Executive Magistrate in certain cases,1,1,0
+479,525,Case in which Judge or Magistrate is personally interested,1,1,0
+480,526,Practicing advocate not to sit as Magistrate in certain Courts,1,1,0
+481,527,Public servant concerned in sale not to purchase or bid for property,1,1,0
+482,528,Saving of inherent powers of High Court,1,1,0
+483,529,Duty of High Court to exercise continuous superintendence over Courts,1,1,0
+,530,Trial and proceedings to be held in electronic mode,0,1,1
+484,531,Repeal and savings,1,1,0

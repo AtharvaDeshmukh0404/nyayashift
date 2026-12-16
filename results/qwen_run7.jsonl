@@ -1,0 +1,484 @@
+{"id": "test-00412", "prediction": "BNS Section 318(1). (Cheating; formerly IPC Section 415.)\n", "finished": true}
+{"id": "test-00118", "prediction": "BNS Section 70(1). (Gang rape; formerly IPC Section 376D.)\n", "finished": true}
+{"id": "test-00380", "prediction": "BNS Section 308(1). (Extortion; formerly IPC Section 383.)\n", "finished": true}
+{"id": "test-00462", "prediction": "BNS Section 345(2). (Property mark; formerly IPC Section 479.)\n", "finished": true}
+{"id": "test-00148", "prediction": "BNS Section 100. (Culpable homicide; formerly IPC Section 299.)\n", "finished": true}
+{"id": "test-00157", "prediction": "BNS Section 109. (Attempt to murder; formerly IPC Section 307.)\n", "finished": true}
+{"id": "test-00093", "prediction": "BNS Section 45. (Abetment of a thing; formerly IPC Section 107.)\n", "finished": true}
+{"id": "test-00112", "prediction": "BNS Section 64. (Punishment for rape; formerly IPC Section 376.)\n", "finished": true}
+{"id": "test-00393", "prediction": "BNS Section 310(3). (Dacoity with murder; formerly IPC Section 396.)\n", "finished": true}
+{"id": "test-00423", "prediction": "BNS Section 324(2). (Mischief punishment; formerly IPC Section 426.)\n", "finished": true}
+{"id": "test-00059", "prediction": "BNS Section 11. (Solitary confinement; formerly IPC Section 73.)\n", "finished": true}
+{"id": "test-00381", "prediction": "BNS Section 308(2). (Extortion punishment; formerly IPC Section 384.)\n", "finished": true}
+{"id": "test-00151", "prediction": "BNS Section 103(1). (Punishment for murder; formerly IPC Section 302.)\n", "finished": true}
+{"id": "test-00208", "prediction": "BNS Section 143. (Trafficking of person; formerly IPC Section 370.)\n", "finished": true}
+{"id": "test-00266", "prediction": "BNS Section 194(2). (Punishment for Affray; formerly IPC Section 160.)\n", "finished": true}
+{"id": "test-00299", "prediction": "BNS Section 227. (Giving false evidence; formerly IPC Section 191.)\n", "finished": true}
+{"id": "test-00480", "prediction": "BNS Section 356(2). (Defamation punishment; formerly IPC Section 500.)\n", "finished": true}
+{"id": "test-00048", "prediction": "IPC Section 53. (Punishments; now BNS Section 4.)\n", "finished": true}
+{"id": "test-00050", "prediction": "IPC Section 60. (Sentence may be (in certain cases of imprisonment) wholly or partly rigorous or simple; now BNS Section 7.)\n", "finished": true}
+{"id": "test-00237", "prediction": "BNS Section 173. (Punishment for bribery; formerly IPC Section 171E.)\n", "finished": true}
+{"id": "test-00368", "prediction": "BNS Section 296. (Obscene acts and songs; formerly IPC Section 294.)\n", "finished": true}
+{"id": "test-00001", "prediction": "BNS Section 1(3). (Punishment of offences committed within India; formerly IPC Section 2.)\n", "finished": true}
+{"id": "test-00002", "prediction": "BNS Section 1(4). (Punishment of offences committed beyond, which by law may be tried within, India; formerly IPC Section 3.)\n", "finished": true}
+{"id": "test-00012", "prediction": "BNS Section 2(10). (Gender; formerly IPC Section 8.)\n", "finished": true}
+{"id": "test-00040", "prediction": "BNS Section 3(1). (General explanations; formerly IPC Section 7.)\n", "finished": true}
+{"id": "test-00062", "prediction": "IPC Section 76. (Act done by a person bound, or by mistake of fact believing himself bound, by law; now BNS Section 14.)\n", "finished": true}
+{"id": "test-00068", "prediction": "IPC Section 82. (Act of a child under seven years of age; now BNS Section 20.)\n", "finished": true}
+{"id": "test-00070", "prediction": "IPC Section 84. (Act of a person of unsound mind; now BNS Section 22.)\n", "finished": true}
+{"id": "test-00071", "prediction": "IPC Section 85. (Act of a person incapable of judgment by reason of intoxication caused against his will; now BNS Section 23.)\n", "finished": true}
+{"id": "test-00072", "prediction": "IPC Section 86. (Offence requiring a particular intent or knowledge committed by one who is intoxicated; now BNS Section 24.)\n", "finished": true}
+{"id": "test-00074", "prediction": "IPC Section 88. (Act not intended to cause death, done by consent in good faith for person's benefit; now BNS Section 26.)\n", "finished": true}
+{"id": "test-00075", "prediction": "IPC Section 89. (Act done in good faith for benefit of child or person, by or by consent of guardian; now BNS Section 27.)\n", "finished": true}
+{"id": "test-00077", "prediction": "IPC Section 91. (Exclusion of acts which are offences independently of harm caused; now BNS Section 29.)\n", "finished": true}
+{"id": "test-00078", "prediction": "IPC Section 92. (Act done in good faith for benefit of a person without consent; now BNS Section 30.)\n", "finished": true}
+{"id": "test-00081", "prediction": "BNS Section 33. (Act causing slight harm; formerly IPC Section 95.)\n", "finished": true}
+{"id": "test-00084", "prediction": "IPC Section 98. (Right of private defence against the act of a person of unsound mind, etc; now BNS Section 36.)\n", "finished": true}
+{"id": "test-00085", "prediction": "IPC Section 99. (Act against which there is no right to private defence Extent to which the right may be exercised; now BNS Section 37.)\n", "finished": true}
+{"id": "test-00087", "prediction": "IPC Section 101. (When such right extends to causing any harm other than death; now BNS Section 39.)\n", "finished": true}
+{"id": "test-00096", "prediction": "IPC Section 109. (Punishment of abetment if act abetted is committed in consequence and where no express provision is made for its punishment; now BNS Section 49.)\n", "finished": true}
+{"id": "test-00097", "prediction": "IPC Section 110. (Punishment of abetment if person abetted does act with different intention from that of abettor; now BNS Section 50.)\n", "finished": true}
+{"id": "test-00100", "prediction": "IPC Section 113. (Liability of abettor for an effect caused by the act abetted different from that intended by the abettor; now BNS Section 53.)\n", "finished": true}
+{"id": "test-00103", "prediction": "IPC Section 116. (Abetment of offence punishable with imprisonment; now BNS Section 56.)\n", "finished": true}
+{"id": "test-00110", "prediction": "IPC Section 511. (Punishment for attempting to commit offences punishable with imprisonment for life or other imprisonment; now BNS Section 62.)\n", "finished": true}
+{"id": "test-00111", "prediction": "IPC Section 375. (Rape definition; now BNS Section 63.)\n", "finished": true}
+{"id": "test-00116", "prediction": "IPC Section 376B. (Sexual intercourse by husband upon his wife during separation; now BNS Section 67.)\n", "finished": true}
+{"id": "test-00121", "prediction": "IPC Section 228A. (Disclosure of identity of victim of certain offences etc; now BNS Section 72.)\n", "finished": true}
+{"id": "test-00127", "prediction": "IPC Section 354D. (Stalking; now BNS Section 78.)\n", "finished": true}
+{"id": "test-00129", "prediction": "IPC Section 304B. (Dowry death; now BNS Section 80.)\n", "finished": true}
+{"id": "test-00135", "prediction": "IPC Section 498A. (Husband or relative of husband of a woman subjecting her to cruelty; now BNS Section 85.)\n", "finished": true}
+{"id": "test-00137", "prediction": "IPC Section 312. (Causing miscarriage; now BNS Section 88.)\n", "finished": true}
+{"id": "test-00139", "prediction": "IPC Section 314. (Death caused by act done with intent to cause miscarriage; now BNS Section 90.)\n", "finished": true}
+{"id": "test-00141", "prediction": "IPC Section 316. (Causing death of quick unborn child by act amounting to culpable homicide; now BNS Section 92.)\n", "finished": true}
+{"id": "test-00142", "prediction": "IPC Section 317. (Exposure and abandonment of child under twelve years, by parent or person having care of it; now BNS Section 93.)\n", "finished": true}
+{"id": "test-00144", "prediction": "IPC Section 366A. (Procuration of child; now BNS Section 96.)\n", "finished": true}
+{"id": "test-00145", "prediction": "IPC Section 369. (Kidnapping or abducting child under ten years with intent to steal from its person; now BNS Section 97.)\n", "finished": true}
+{"id": "test-00147", "prediction": "IPC Section 373. (Buying minor for purposes of prostitution, etc; now BNS Section 99.)\n", "finished": true}
+{"id": "test-00446", "prediction": "BNS Section 335. (Making a false document; formerly IPC Section 464.)\n", "finished": true}
+{"id": "test-00006", "prediction": "BNS Section 2(2). (\"animal\"; formerly IPC Section 47.)\n", "finished": true}
+{"id": "test-00007", "prediction": "BNS Section 2(4). (\"Counterfeit\"; formerly IPC Section 28.)\n", "finished": true}
+{"id": "test-00008", "prediction": "BNS Section 2(5). (\"Offence\"; formerly IPC Section 20.)\n", "finished": true}
+{"id": "test-00009", "prediction": "BNS Section 2(6). (\"Death\"; formerly IPC Section 46.)\n", "finished": true}
+{"id": "test-00011", "prediction": "BNS Section 2(9). (Fraudulently; formerly IPC Section 25.)\n", "finished": true}
+{"id": "test-00013", "prediction": "BNS Section 2(11). (Good faith; formerly IPC Section 52.)\n", "finished": true}
+{"id": "test-00014", "prediction": "BNS Section 2(12). (Government; formerly IPC Section 17.)\n", "finished": true}
+{"id": "test-00016", "prediction": "BNS Section 2(14). (Injury; formerly IPC Section 44.)\n", "finished": true}
+{"id": "test-00017", "prediction": "BNS Section 2(15). (Illegal and legally bound to do; formerly IPC Section 43.)\n", "finished": true}
+{"id": "test-00019", "prediction": "BNS Section 2(17). (Life; formerly IPC Section 45.)\n", "finished": true}
+{"id": "test-00022", "prediction": "BNS Section 2(20). (Month and year; formerly IPC Section 49.)\n", "finished": true}
+{"id": "test-00023", "prediction": "BNS Section 2(21). (Movable property; formerly IPC Section 22.)\n", "finished": true}
+{"id": "test-00028", "prediction": "BNS Section 2(26). (Offence; formerly IPC Section 11.)\n", "finished": true}
+{"id": "test-00030", "prediction": "BNS Section 2(28). (Public servant; formerly IPC Section 21.)\n", "finished": true}
+{"id": "test-00031", "prediction": "BNS Section 2(29). (Reason to believe; formerly IPC Section 26.)\n", "finished": true}
+{"id": "test-00033", "prediction": "BNS Section 2(31). (Valuable security; formerly IPC Section 30.)\n", "finished": true}
+{"id": "test-00042", "prediction": "BNS Section 3(4). (General explanations-\"Words referring to acts include illegal omissions\"; formerly IPC Section 32.)\n", "finished": true}
+{"id": "test-00049", "prediction": "BNS Section 6. (Fractions of terms of punishment; formerly IPC Section 57.)\n", "finished": true}
+{"id": "test-00051", "prediction": "BNS Section 8(1). (Amount of fine, liability in default of payment of fine, etc; formerly IPC Section 63.)\n", "finished": true}
+{"id": "test-00052", "prediction": "BNS Section 8(2). (Sentence of imprisonment for non-payment of fine; formerly IPC Section 64.)\n", "finished": true}
+{"id": "test-00054", "prediction": "BNS Section 8(4). (Description of imprisonment for non-payment of fine; formerly IPC Section 66.)\n", "finished": true}
+{"id": "test-00056", "prediction": "BNS Section 8(7). (Fine leviable within six years, or during imprisonment. Death not to discharge property from liability; formerly IPC Section 70.)\n", "finished": true}
+{"id": "test-00057", "prediction": "BNS Section 9. (Limit of punishment of offence made up of several offences; formerly IPC Section 71.)\n", "finished": true}
+{"id": "test-00058", "prediction": "BNS Section 11. (Limit of punishment of offence made up of several offences; formerly IPC Section 72.)\n", "finished": true}
+{"id": "test-00064", "prediction": "BNS Section 16. (Act done pursuant to the judgment or order of Court; formerly IPC Section 78.)\n", "finished": true}
+{"id": "test-00067", "prediction": "BNS Section 183. (Effacing, writing from substance bearing Government stamp, removing from document a stamp used for it, with intent to cause loss to Government; formerly IPC Section 81.)\n", "finished": true}
+{"id": "test-00073", "prediction": "BNS Section 25. (Act not intended and not known to be likely to cause death or grievous hurt, done by consent; formerly IPC Section 87.)\n", "finished": true}
+{"id": "test-00076", "prediction": "BNS Section 28. (Consent known to be given under fear or misconception; formerly IPC Section 90.)\n", "finished": true}
+{"id": "test-00079", "prediction": "BNS Section 31. (Communication made in good faith; formerly IPC Section 93.)\n", "finished": true}
+{"id": "test-00080", "prediction": "BNS Section 32. (Act to which a person is compelled by threats; formerly IPC Section 94.)\n", "finished": true}
+{"id": "test-00155", "prediction": "IPC Section 305. (Abetment of suicide of child or person of unsound mind; now BNS Section 107.)\n", "finished": true}
+{"id": "test-00156", "prediction": "IPC Section 306. (Abetment of suicide; now BNS Section 108.)\n", "finished": true}
+{"id": "test-00158", "prediction": "IPC Section 308. (Attempt to commit culpable homicide; now BNS Section 110.)\n", "finished": true}
+{"id": "test-00162", "prediction": "IPC Section 320. (Grievous hurt definition; now BNS Section 116.)\n", "finished": true}
+{"id": "test-00191", "prediction": "IPC Section 351. (Assault; now BNS Section 130.)\n", "finished": true}
+{"id": "test-00192", "prediction": "IPC Section 352. (Punishment for assault or criminal force otherwise than on grave provocation; now BNS Section 131.)\n", "finished": true}
+{"id": "test-00195", "prediction": "IPC Section 356. (Assault or criminal force in attempt to commit theft of property carried by a person; now BNS Section 134.)\n", "finished": true}
+{"id": "test-00196", "prediction": "IPC Section 357. (Assault or criminal force in attempt to wrongfully confine a person; now BNS Section 135.)\n", "finished": true}
+{"id": "test-00200", "prediction": "IPC Section 362. (Abduction; now BNS Section 138.)\n", "finished": true}
+{"id": "test-00201", "prediction": "IPC Section 363A. (Kidnapping or maiming a child for purposes of begging; now BNS Section 139.)\n", "finished": true}
+{"id": "test-00206", "prediction": "IPC Section 366B. (Importation of girl or boy from foreign country; now BNS Section 141.)\n", "finished": true}
+{"id": "test-00207", "prediction": "IPC Section 368. (Wrongfully concealing or keeping in confinement, kidnapped or abducted person; now BNS Section 142.)\n", "finished": true}
+{"id": "test-00210", "prediction": "IPC Section 371. (Habitual dealing in slaves; now BNS Section 145.)\n", "finished": true}
+{"id": "test-00218", "prediction": "IPC Section 126. (Committing depredation on territories of Foreign State at peace with Government of India; now BNS Section 154.)\n", "finished": true}
+{"id": "test-00219", "prediction": "IPC Section 127. (Receiving property taken by war or depredation mentioned in Sections 153 and 154; now BNS Section 155.)\n", "finished": true}
+{"id": "test-00221", "prediction": "IPC Section 129. (Public servant negligently suffering such prisoner to escape; now BNS Section 157.)\n", "finished": true}
+{"id": "test-00225", "prediction": "IPC Section 133. (Abetment of assault by soldier, sailor or airman on his superior officer, when in execution of his office; now BNS Section 161.)\n", "finished": true}
+{"id": "test-00226", "prediction": "IPC Section 134. (Abetment of such assault, if the assault is committed; now BNS Section 162.)\n", "finished": true}
+{"id": "test-00233", "prediction": "IPC Section 171A. (Candidate, electoral right defined; now BNS Section 169.)\n", "finished": true}
+{"id": "test-00236", "prediction": "IPC Section 171D. (Personation at elections; now BNS Section 172.)\n", "finished": true}
+{"id": "test-00239", "prediction": "IPC Section 171G. (False statement in connection with an election; now BNS Section 175.)\n", "finished": true}
+{"id": "test-00241", "prediction": "IPC Section 171-I. (Failure to keep election accounts; now BNS Section 177.)\n", "finished": true}
+{"id": "test-00242", "prediction": "IPC Section 489E. (Making or using documents resembling currency-notes or bank-notes; now BNS Section 182.)\n", "finished": true}
+{"id": "test-00243", "prediction": "IPC Section 261. (Effacing, writing from substance bearing Government stamp, removing from document a stamp used for it, with intent to cause loss to Government; now BNS Section 183.)\n", "finished": true}
+{"id": "test-00257", "prediction": "IPC Section 149. (Every member of unlawful assembly guilty of offence committed in prosecution of common object; now BNS Section 190.)\n", "finished": true}
+{"id": "test-00261", "prediction": "IPC Section 153. (Wantonly giving provocation with intent to cause riot if rioting be committed if not committed; now BNS Section 192.)\n", "finished": true}
+{"id": "test-00271", "prediction": "IPC Section 166. (Public servant disobeying law, with intent to cause injury to any person; now BNS Section 198.)\n", "finished": true}
+{"id": "test-00281", "prediction": "IPC Section 174. (Non-attendance in obedience to an order from public servant; now BNS Section 208.)\n", "finished": true}
+{"id": "test-00284", "prediction": "IPC Section 176. (Omission to give notice or information to public servant by person legally bound to give it; now BNS Section 211.)\n", "finished": true}
+{"id": "test-00285", "prediction": "IPC Section 177. (Furnishing false information; now BNS Section 212.)\n", "finished": true}
+{"id": "test-00304", "prediction": "IPC Section 195A. (Threatening any person to give false evidence; now BNS Section 232.)\n", "finished": true}
+{"id": "test-00305", "prediction": "IPC Section 196. (Using evidence known to be false; now BNS Section 233.)\n", "finished": true}
+{"id": "test-00306", "prediction": "IPC Section 197. (Issuing or signing false certificate; now BNS Section 234.)\n", "finished": true}
+{"id": "test-00307", "prediction": "IPC Section 198. (Using as true a certificate known to be false; now BNS Section 235.)\n", "finished": true}
+{"id": "test-00308", "prediction": "IPC Section 199. (False statement made in declaration which is by law receivable as evidence; now BNS Section 236.)\n", "finished": true}
+{"id": "test-00315", "prediction": "IPC Section 206. (Fraudulent removal or concealment of property to prevent its seizure as forfeited or in execution; now BNS Section 243.)\n", "finished": true}
+{"id": "test-00316", "prediction": "IPC Section 207. (Fraudulent claim to property to prevent its seizure as forfeited or in execution; now BNS Section 244.)\n", "finished": true}
+{"id": "test-00317", "prediction": "IPC Section 208. (Fraudulently suffering decree for sum not due; now BNS Section 245.)\n", "finished": true}
+{"id": "test-00319", "prediction": "IPC Section 210. (Fraudulently obtaining decree for sum not due; now BNS Section 247.)\n", "finished": true}
+{"id": "test-00323", "prediction": "IPC Section 214. (Offering gift or restoration of property in consideration of screening offender; now BNS Section 251.)\n", "finished": true}
+{"id": "test-00325", "prediction": "IPC Section 216. (Harbouring offender who has escaped from custody or whose apprehension has been ordered; now BNS Section 253.)\n", "finished": true}
+{"id": "test-00326", "prediction": "IPC Section 216A. (Penalty for harbouring robbers or dacoits; now BNS Section 254.)\n", "finished": true}
+{"id": "test-00329", "prediction": "IPC Section 219. (Public servant in judicial proceeding corruptly making report, etc. contrary to law; now BNS Section 257.)\n", "finished": true}
+{"id": "test-00333", "prediction": "IPC Section 223. (Escape from confinement or custody negligently suffered by public servant; now BNS Section 261.)\n", "finished": true}
+{"id": "test-00335", "prediction": "IPC Section 225. (Resistance or obstruction to lawful apprehension of another person; now BNS Section 263.)\n", "finished": true}
+{"id": "test-00339", "prediction": "IPC Section 228. (Intentional insult or interruption to public servant sitting in judicial proceeding; now BNS Section 267.)\n", "finished": true}
+{"id": "test-00341", "prediction": "IPC Section 229A. (Failure by person released on bail or bond to appear in Court; now BNS Section 269.)\n", "finished": true}
+{"id": "test-00342", "prediction": "IPC Section 268. (Public nuisance; now BNS Section 270.)\n", "finished": true}
+{"id": "test-00344", "prediction": "IPC Section 270. (Malignant act likely to spread infection of disease dangerous to life; now BNS Section 272.)\n", "finished": true}
+{"id": "test-00347", "prediction": "IPC Section 273. (Sale of noxious food or drink; now BNS Section 275.)\n", "finished": true}
+{"id": "test-00348", "prediction": "IPC Section 274. (Adulteration of drugs; now BNS Section 276.)\n", "finished": true}
+{"id": "test-00349", "prediction": "IPC Section 275. (Sale of adulterated drugs; now BNS Section 277.)\n", "finished": true}
+{"id": "test-00350", "prediction": "IPC Section 276. (Sale of drug as a different drug or preparation; now BNS Section 278.)\n", "finished": true}
+{"id": "test-00354", "prediction": "IPC Section 280. (Rash navigation of vessel; now BNS Section 282.)\n", "finished": true}
+{"id": "test-00355", "prediction": "IPC Section 281. (Exhibition of false light, mark or buoy; now BNS Section 283.)\n", "finished": true}
+{"id": "test-00361", "prediction": "IPC Section 287. (Negligent conduct with respect to fire or combustible matter; now BNS Section 289.)\n", "finished": true}
+{"id": "test-00362", "prediction": "IPC Section 288. (Negligent conduct with respect to pulling down, repairing or constructing buildings, etc; now BNS Section 290.)\n", "finished": true}
+{"id": "test-00369", "prediction": "IPC Section 294A. (Keeping lottery office; now BNS Section 297.)\n", "finished": true}
+{"id": "test-00370", "prediction": "IPC Section 295. (Injuring or defiling place of worship with intent to insult the religion of any class; now BNS Section 298.)\n", "finished": true}
+{"id": "test-00373", "prediction": "IPC Section 297. (Trespassing on burial places, etc; now BNS Section 301.)\n", "finished": true}
+{"id": "test-00400", "prediction": "IPC Section 403. (Dishonest misappropriation of property; now BNS Section 314.)\n", "finished": true}
+{"id": "test-00401", "prediction": "IPC Section 404. (Dishonest misappropriation of property possessed by deceased person at the time of his death; now BNS Section 315.)\n", "finished": true}
+{"id": "test-00418", "prediction": "IPC Section 421. (Dishonest or fraudulent removal or concealment of property to prevent distribution among creditors; now BNS Section 320.)\n", "finished": true}
+{"id": "test-00428", "prediction": "IPC Section 439. (Punishment for intentionally running vessel aground or ashore with intent to commit theft, etc; now BNS Section 328.)\n", "finished": true}
+{"id": "test-00451", "prediction": "IPC Section 466. (Forgery of record of Court or of public register, etc; now BNS Section 337.)\n", "finished": true}
+{"id": "test-00453", "prediction": "IPC Section 474. (Having possession of document described in Section 337 or Section 338, knowing it to be forged and intending to use it as genuine; now BNS Section 339.)\n", "finished": true}
+{"id": "test-00465", "prediction": "IPC Section 489. (Tampering with property mark with intent to cause injury; now BNS Section 346.)\n", "finished": true}
+{"id": "test-00468", "prediction": "IPC Section 485. (Making or possession of any instrument for counterfeiting a property mark; now BNS Section 348.)\n", "finished": true}
+{"id": "test-00469", "prediction": "IPC Section 486. (Selling goods marked with counterfeit property mark; now BNS Section 349.)\n", "finished": true}
+{"id": "test-00000", "prediction": "IPC Section 1. (Short title, commencement and application; now BNS Section 1(1).)\n", "finished": true}
+{"id": "test-00003", "prediction": "IPC Section 4. (Short title, commencement and application- Extension of Code to extra-territorial offences; now BNS Section 1(5).)\n", "finished": true}
+{"id": "test-00005", "prediction": "IPC Section 33. (\"Act\"; now BNS Section 2(1).)\n", "finished": true}
+{"id": "test-00010", "prediction": "IPC Section 24. (\"Dishonestly\"; now BNS Section 2(7).)\n", "finished": true}
+{"id": "test-00015", "prediction": "BNS Section 2(13). (Harbour; formerly IPC Section 52A.)\n", "finished": true}
+{"id": "test-00039", "prediction": "IPC Section 6. (General explanations; now BNS Section 3(1).)\n", "finished": true}
+{"id": "test-00043", "prediction": "IPC Section 34. (General explanations- Acts done by several persons in furtherance of common intention; now BNS Section 3(5).)\n", "finished": true}
+{"id": "test-00045", "prediction": "IPC Section 36. (General explanations- Effect caused partly by act and partly by omission; now BNS Section 3(7).)\n", "finished": true}
+{"id": "test-00046", "prediction": "IPC Section 37. (General explanations- Co-operation by doing one of several acts constituting an offence; now BNS Section 3(8).)\n", "finished": true}
+{"id": "test-00053", "prediction": "IPC Section 65. (Limit to imprisonment for non-payment of fine, when imprisonment and fine awardable; now BNS Section 8(3).)\n", "finished": true}
+{"id": "test-00086", "prediction": "BNS Section 38. (When the right of private defence of property extends to causing death; formerly IPC Section 100.)\n", "finished": true}
+{"id": "test-00088", "prediction": "BNS Section 40. (Commencement and continuance of the right of private defence of the body; formerly IPC Section 102.)\n", "finished": true}
+{"id": "test-00089", "prediction": "BNS Section 41. (Abetting commission of offence by the public or by more than ten persons; formerly IPC Section 103.)\n", "finished": true}
+{"id": "test-00090", "prediction": "BNS Section 40. (Commencement and continuance of the right of private defence of the body; formerly IPC Section 104.)\n", "finished": true}
+{"id": "test-00094", "prediction": "BNS Section 47. (Abetment of suicide of child or person of unsound mind; formerly IPC Section 108.)\n", "finished": true}
+{"id": "test-00099", "prediction": "BNS Section 52. (Abettor when liable to cumulative punishment for act abetted and for act done; formerly IPC Section 112.)\n", "finished": true}
+{"id": "test-00105", "prediction": "BNS Section 58. (Concealing design to commit offence punishable with death or imprisonment for life; formerly IPC Section 118.)\n", "finished": true}
+{"id": "test-00107", "prediction": "BNS Section 60. (Concealing design to commit offence punishable with imprisonment; formerly IPC Section 120.)\n", "finished": true}
+{"id": "test-00123", "prediction": "BNS Section 74. (Assault or use of criminal force to woman with intent to outrage her modesty; formerly IPC Section 354.)\n", "finished": true}
+{"id": "test-00128", "prediction": "BNS Section 79. (Word, gesture or act intended to insult the modesty of a woman; formerly IPC Section 509.)\n", "finished": true}
+{"id": "test-00132", "prediction": "BNS Section 81. (Marrying again during lifetime of husband or wife; formerly IPC Section 495.)\n", "finished": true}
+{"id": "test-00140", "prediction": "BNS Section 91. (Act done with intent to prevent child being born alive or to cause it to die after birth; formerly IPC Section 315.)\n", "finished": true}
+{"id": "test-00143", "prediction": "BNS Section 94. (Concealment of birth by secret disposal of dead body; formerly IPC Section 318.)\n", "finished": true}
+{"id": "test-00149", "prediction": "BNS Section 101. (Murder; formerly IPC Section 300.)\n", "finished": true}
+{"id": "test-00152", "prediction": "BNS Section 104. (Punishment for murder by life-convict; formerly IPC Section 303.)\n", "finished": true}
+{"id": "test-00159", "prediction": "BNS Section 114. (Hurt; formerly IPC Section 319.)\n", "finished": true}
+{"id": "test-00161", "prediction": "BNS Section 115(2). (Punishment for voluntarily causing hurt; formerly IPC Section 323.)\n", "finished": true}
+{"id": "test-00165", "prediction": "BNS Section 118(1). (Voluntarily causing hurt or grievous hurt by dangerous weapons or means; formerly IPC Section 324.)\n", "finished": true}
+{"id": "test-00166", "prediction": "BNS Section 118(2). (Voluntarily causing hurt or grievous hurt by dangerous weapons or means; formerly IPC Section 326.)\n", "finished": true}
+{"id": "test-00168", "prediction": "BNS Section 119(2). (Voluntarily causing hurt or grievous hurt to extort property, or to constrain to an illegal act; formerly IPC Section 329.)\n", "finished": true}
+{"id": "test-00171", "prediction": "BNS Section 121(1). (Voluntarily causing hurt to deter public servant from his duty; formerly IPC Section 332.)\n", "finished": true}
+{"id": "test-00175", "prediction": "BNS Section 123. (Causing harm by means of poison etc with intent to commit an offence; formerly IPC Section 328.)\n", "finished": true}
+{"id": "test-00179", "prediction": "BNS Section 126(1). (Wrongful restraint; formerly IPC Section 339.)\n", "finished": true}
+{"id": "test-00180", "prediction": "BNS Section 126(1). (Wrongful restraint; formerly IPC Section 341.)\n", "finished": true}
+{"id": "test-00181", "prediction": "BNS Section 127(1). (Wrongful confinement; formerly IPC Section 340.)\n", "finished": true}
+{"id": "test-00183", "prediction": "BNS Section 127(3). (Wrongful confinement for three or more days; formerly IPC Section 343.)\n", "finished": true}
+{"id": "test-00184", "prediction": "BNS Section 127(4). (Wrongful confinement for ten or more days; formerly IPC Section 344.)\n", "finished": true}
+{"id": "test-00187", "prediction": "BNS Section 127(7). (Wrongful confinement to extort property, or constrain to illegal act; formerly IPC Section 347.)\n", "finished": true}
+{"id": "test-00189", "prediction": "BNS Section 128. (Force; formerly IPC Section 349.)\n", "finished": true}
+{"id": "test-00190", "prediction": "BNS Section 129. (Criminal force; formerly IPC Section 350.)\n", "finished": true}
+{"id": "test-00193", "prediction": "BNS Section 132. (Assault or criminal force to deter public servant from discharge of his duty; formerly IPC Section 353.)\n", "finished": true}
+{"id": "test-00198", "prediction": "BNS Section 137(1). (Kidnapping; formerly IPC Section 359.)\n", "finished": true}
+{"id": "test-00202", "prediction": "BNS Section 140(1). (Kidnapping or abducting in order to murder, etc; formerly IPC Section 364.)\n", "finished": true}
+{"id": "test-00212", "prediction": "BNS Section 147. (Waging, or attempting to wage war. or abetting waging of war, against the Government of India; formerly IPC Section 121.)\n", "finished": true}
+{"id": "test-00214", "prediction": "BNS Section 149. (Collecting arms, etc., with intention of waging war against the Government of India; formerly IPC Section 122.)\n", "finished": true}
+{"id": "test-00215", "prediction": "BNS Section 150. (Concealing with intent to facilitate design to wage war; formerly IPC Section 123.)\n", "finished": true}
+{"id": "test-00217", "prediction": "BNS Section 153. (Waging war against Government of any Foreign State at peace with Government of India; formerly IPC Section 125.)\n", "finished": true}
+{"id": "test-00220", "prediction": "BNS Section 156. (Public servant voluntarily allowing prisoner of State or war to escape; formerly IPC Section 128.)\n", "finished": true}
+{"id": "test-00222", "prediction": "BNS Section 158. (Aiding escape of, rescuing or harbouring such prisoner; formerly IPC Section 130.)\n", "finished": true}
+{"id": "test-00223", "prediction": "BNS Section 159. (Abetting mutiny, attempting to seduce a soldier, sailor or airman from his duty; formerly IPC Section 131.)\n", "finished": true}
+{"id": "test-00224", "prediction": "BNS Section 160. (Abetment of mutiny, if mutiny is committed in consequence thereof; formerly IPC Section 132.)\n", "finished": true}
+{"id": "test-00227", "prediction": "BNS Section 163. (Abetment of desertion of soldier, sailor or airman; formerly IPC Section 135.)\n", "finished": true}
+{"id": "test-00228", "prediction": "BNS Section 164. (Harbouring deserter; formerly IPC Section 136.)\n", "finished": true}
+{"id": "test-00229", "prediction": "BNS Section 165. (Deserter concealed on board, of master merchant vessel through negligence; formerly IPC Section 137.)\n", "finished": true}
+{"id": "test-00230", "prediction": "BNS Section 166. (Abetment of act of insubordination by soldier, sailor or airman; formerly IPC Section 138.)\n", "finished": true}
+{"id": "test-00232", "prediction": "BNS Section 168. (Wearing garb or carrying token used by soldier, sailor or airman; formerly IPC Section 140.)\n", "finished": true}
+{"id": "test-00245", "prediction": "BNS Section 187. (Person employed in mint causing coin to be of different weight or composition from that fixed by law; formerly IPC Section 263.)\n", "finished": true}
+{"id": "test-00248", "prediction": "BNS Section 188. (Unlawfully taking coining instrument from mint; formerly IPC Section 245.)\n", "finished": true}
+{"id": "test-00249", "prediction": "BNS Section 189(1). (Unlawful assembly; formerly IPC Section 141.)\n", "finished": true}
+{"id": "test-00250", "prediction": "BNS Section 189(2). (Unlawful assembly- Being member of unlawful assembly; formerly IPC Section 142.)\n", "finished": true}
+{"id": "test-00258", "prediction": "BNS Section 191(1). (Rioting-Offence defined; formerly IPC Section 146.)\n", "finished": true}
+{"id": "test-00262", "prediction": "BNS Section 193(1). (Liability of owner, occupier, etc., of land on which an unlawful assembly or riot takes place; formerly IPC Section 154.)\n", "finished": true}
+{"id": "test-00263", "prediction": "BNS Section 193(2). (Liability of person for whose benefit riot is committed; formerly IPC Section 155.)\n", "finished": true}
+{"id": "test-00275", "prediction": "BNS Section 202. (Public servant unlawfully engaging in trade; formerly IPC Section 168.)\n", "finished": true}
+{"id": "test-00278", "prediction": "BNS Section 205. (Wearing garb or carrying token used by public servant with fraudulent intent; formerly IPC Section 171.)\n", "finished": true}
+{"id": "test-00279", "prediction": "BNS Section 206. (Absconding to avoid service of summons or other proceeding; formerly IPC Section 172.)\n", "finished": true}
+{"id": "test-00283", "prediction": "BNS Section 210. (Omission to produce document or electronic record to public servant by person, legally bound to produce it; formerly IPC Section 175.)\n", "finished": true}
+{"id": "test-00286", "prediction": "BNS Section 213. (Refusing oath or affirmation when duly required by public servant to make it; formerly IPC Section 178.)\n", "finished": true}
+{"id": "test-00287", "prediction": "BNS Section 214. (Refusing to answer public servant authorised to question; formerly IPC Section 179.)\n", "finished": true}
+{"id": "test-00288", "prediction": "BNS Section 215. (Refusing to sign statement; formerly IPC Section 180.)\n", "finished": true}
+{"id": "test-00289", "prediction": "BNS Section 216. (False statement on oath or affirmation to public servant or person authorised to administer an oath or affirmation; formerly IPC Section 181.)\n", "finished": true}
+{"id": "test-00293", "prediction": "BNS Section 220. (Illegal purchase or bid for property offered for sale by authority of public servant; formerly IPC Section 185.)\n", "finished": true}
+{"id": "test-00295", "prediction": "BNS Section 222. (Omission to assist public servant when bound by law to give assistance; formerly IPC Section 187.)\n", "finished": true}
+{"id": "test-00296", "prediction": "BNS Section 223. (Disobedience to order duly promulgated by public servant; formerly IPC Section 188.)\n", "finished": true}
+{"id": "test-00298", "prediction": "BNS Section 225. (Threat of injury to induce person to refrain from applying for protection; formerly IPC Section 190.)\n", "finished": true}
+{"id": "test-00310", "prediction": "BNS Section 238. (Causing disappearance of evidence ,or giving false information to screen offender; formerly IPC Section 201.)\n", "finished": true}
+{"id": "test-00311", "prediction": "BNS Section 239. (Intentional omission to give information of offence by person bound to inform; formerly IPC Section 202.)\n", "finished": true}
+{"id": "test-00313", "prediction": "BNS Section 241. (Destruction of document or electronic record to prevent its production as evidence; formerly IPC Section 204.)\n", "finished": true}
+{"id": "test-00314", "prediction": "BNS Section 242. (False personation for purpose of act or proceeding in suit or prosecution; formerly IPC Section 205.)\n", "finished": true}
+{"id": "test-00318", "prediction": "BNS Section 246. (Dishonestly making false claim in Court; formerly IPC Section 209.)\n", "finished": true}
+{"id": "test-00321", "prediction": "BNS Section 249. (Harbouring offender; formerly IPC Section 212.)\n", "finished": true}
+{"id": "test-00322", "prediction": "BNS Section 250. (Taking gift, etc., to screen an offender from punishment; formerly IPC Section 213.)\n", "finished": true}
+{"id": "test-00327", "prediction": "BNS Section 255. (Public servant disobeying direction of law with intent to save person from punishment or property from forfeiture; formerly IPC Section 217.)\n", "finished": true}
+{"id": "test-00328", "prediction": "BNS Section 256. (Public servant framing incorrect record or writing with intent to save person from punishment or property from forfeiture; formerly IPC Section 218.)\n", "finished": true}
+{"id": "test-00330", "prediction": "BNS Section 258. (Commitment for trial or confinement by person having authority who knows or should have known that his jurisdiction was compromised; formerly IPC Section 220.)\n", "finished": true}
+{"id": "test-00331", "prediction": "BNS Section 259. (Intentional omission to apprehend on part of public servant bound to apprehend; formerly IPC Section 221.)\n", "finished": true}
+{"id": "test-00332", "prediction": "BNS Section 260. (Intentional omission to apprehend on part of public servant bound to apprehend person under sentence or lawfully committed; formerly IPC Section 222.)\n", "finished": true}
+{"id": "test-00334", "prediction": "BNS Section 262. (Resistance or obstruction by a person to his lawful apprehension; formerly IPC Section 224.)\n", "finished": true}
+{"id": "test-00338", "prediction": "BNS Section 266. (Violation of condition of remission of punishment; formerly IPC Section 227.)\n", "finished": true}
+{"id": "test-00340", "prediction": "BNS Section 268. (Person employed in mint causing coin to be of different weight or composition from that fixed by law; formerly IPC Section 229.)\n", "finished": true}
+{"id": "test-00343", "prediction": "BNS Section 271. (Negligent act likely to spread infection of disease dangerous to life; formerly IPC Section 269.)\n", "finished": true}
+{"id": "test-00345", "prediction": "BNS Section 273. (Disobedience to quarantine rule; formerly IPC Section 271.)\n", "finished": true}
+{"id": "test-00353", "prediction": "BNS Section 281. (Rash driving or riding on a public way; formerly IPC Section 279.)\n", "finished": true}
+{"id": "test-00357", "prediction": "BNS Section 285. (Danger or obstruction in public way or line of navigation; formerly IPC Section 283.)\n", "finished": true}
+{"id": "test-00360", "prediction": "BNS Section 288. (Negligent conduct with respect to explosive substance; formerly IPC Section 286.)\n", "finished": true}
+{"id": "test-00366", "prediction": "BNS Section 294. (Sale, etc., of obscene books, etc; formerly IPC Section 292.)\n", "finished": true}
+{"id": "test-00367", "prediction": "BNS Section 295. (Sale, etc., of obscene objects to young person; formerly IPC Section 293.)\n", "finished": true}
+{"id": "test-00372", "prediction": "BNS Section 300. (Disturbing religious assembly; formerly IPC Section 296.)\n", "finished": true}
+{"id": "test-00374", "prediction": "BNS Section 302. (Uttering words, etc., with deliberate intent to wound the religious feelings of any person; formerly IPC Section 298.)\n", "finished": true}
+{"id": "test-00376", "prediction": "BNS Section 303(2). (Punishment for theft; formerly IPC Section 379.)\n", "finished": true}
+{"id": "test-00378", "prediction": "BNS Section 306. (Theft by clerk or servant of property in possession of master; formerly IPC Section 381.)\n", "finished": true}
+{"id": "test-00379", "prediction": "BNS Section 307. (Theft after preparation made for causing death, hurt or restraint in order to committing of theft; formerly IPC Section 382.)\n", "finished": true}
+{"id": "test-00382", "prediction": "BNS Section 308(3). (Putting person in fear of injury in order to commit extortion; formerly IPC Section 385.)\n", "finished": true}
+{"id": "test-00390", "prediction": "BNS Section 309(6). (Robbery- Voluntarily causing hurt in committing robbery; formerly IPC Section 394.)\n", "finished": true}
+{"id": "test-00395", "prediction": "BNS Section 310(5). (Assembling for purpose of committing dacoity; formerly IPC Section 402.)\n", "finished": true}
+{"id": "test-00396", "prediction": "BNS Section 310(6). (Punishment for belonging to gang of dacoits; formerly IPC Section 400.)\n", "finished": true}
+{"id": "test-00398", "prediction": "BNS Section 312. (Attempt to commit robbery or dacoity when armed with deadly weapon; formerly IPC Section 398.)\n", "finished": true}
+{"id": "test-00399", "prediction": "BNS Section 313. (Punishment for belonging to gang of robbers, etc; formerly IPC Section 401.)\n", "finished": true}
+{"id": "test-00402", "prediction": "BNS Section 316(1). (Criminal breach of trust; formerly IPC Section 405.)\n", "finished": true}
+{"id": "test-00406", "prediction": "BNS Section 316(5). (Criminal breach of trust by public servant, or by banker, merchant or agent; formerly IPC Section 409.)\n", "finished": true}
+{"id": "test-00409", "prediction": "BNS Section 317(3). (Dishonestly receiving property stolen in the commission of a dacoity; formerly IPC Section 412.)\n", "finished": true}
+{"id": "test-00416", "prediction": "BNS Section 319(1). (Cheating by personation; formerly IPC Section 416.)\n", "finished": true}
+{"id": "test-00417", "prediction": "BNS Section 319(2). (Cheating by personation punishment; formerly IPC Section 419.)\n", "finished": true}
+{"id": "test-00421", "prediction": "BNS Section 323. (Dishonest or fraudulent removal or concealment of property; formerly IPC Section 424.)\n", "finished": true}
+{"id": "test-00422", "prediction": "BNS Section 324(1). (Mischief; formerly IPC Section 425.)\n", "finished": true}
+{"id": "test-00424", "prediction": "BNS Section 324(4). (Mischief causing damage to the amount of twenty thousand rupees and more but less than one lakh rupees; formerly IPC Section 427.)\n", "finished": true}
+{"id": "test-00427", "prediction": "BNS Section 327(2). (Punishment for above offence; formerly IPC Section 438.)\n", "finished": true}
+{"id": "test-00432", "prediction": "BNS Section 329(4). (Punishment for house- trespass; formerly IPC Section 448.)\n", "finished": true}
+{"id": "test-00433", "prediction": "BNS Section 330(1). (Lurking house trespass; formerly IPC Section 443.)\n", "finished": true}
+{"id": "test-00434", "prediction": "BNS Section 330(2). (House breaking; formerly IPC Section 445.)\n", "finished": true}
+{"id": "test-00436", "prediction": "BNS Section 331(2). (Punishment for lurking house-trespass or house-breaking by night; formerly IPC Section 456.)\n", "finished": true}
+{"id": "test-00438", "prediction": "BNS Section 331(4). (Lurking house-trespass or house-breaking by night in order to commit offence punishable with imprisonment; formerly IPC Section 457.)\n", "finished": true}
+{"id": "test-00442", "prediction": "BNS Section 331(8). (All persons jointly concerned in lurking house-trespass or house-breaking by night punishable where death or grievous hurt caused by one of them; formerly IPC Section 460.)\n", "finished": true}
+{"id": "test-00444", "prediction": "BNS Section 334(1). (Dishonestly breaking open receptacle containing property; formerly IPC Section 461.)\n", "finished": true}
+{"id": "test-00445", "prediction": "BNS Section 334(2). (Punishment for same offence when committed by person entrusted with custody; formerly IPC Section 462.)\n", "finished": true}
+{"id": "test-00448", "prediction": "BNS Section 336(2). (Forgery punishment; formerly IPC Section 465.)\n", "finished": true}
+{"id": "test-00450", "prediction": "BNS Section 336(4). (Forgery for purpose of harming reputation; formerly IPC Section 469.)\n", "finished": true}
+{"id": "test-00452", "prediction": "BNS Section 338. (Forgery of valuable security, will, etc; formerly IPC Section 467.)\n", "finished": true}
+{"id": "test-00454", "prediction": "BNS Section 340(1). (Forged document or electronic record. and using it as genuine; formerly IPC Section 470.)\n", "finished": true}
+{"id": "test-00458", "prediction": "BNS Section 342(1). (Counterfeiting device or mark used for authenticating documents described in section 338, or possessing counterfeit marked material; formerly IPC Section 475.)\n", "finished": true}
+{"id": "test-00459", "prediction": "BNS Section 342(2). (Counterfeiting device or mark used for authenticating documents described in section 338, or possessing counterfeit marked material; formerly IPC Section 476.)\n", "finished": true}
+{"id": "test-00460", "prediction": "BNS Section 343. (Fraudulent cancellation, destruction, etc. of will, authority to adopt, or valuable security; formerly IPC Section 477.)\n", "finished": true}
+{"id": "test-00463", "prediction": "BNS Section 345(2). (Using a false property mark; formerly IPC Section 481.)\n", "finished": true}
+{"id": "test-00464", "prediction": "BNS Section 345(3). (Punishment for using a false property mark; formerly IPC Section 482.)\n", "finished": true}
+{"id": "test-00470", "prediction": "BNS Section 350(1). (Making a false mark upon any receptacle containing goods; formerly IPC Section 487.)\n", "finished": true}
+{"id": "test-00472", "prediction": "BNS Section 351(1). (Criminal intimidation; formerly IPC Section 503.)\n", "finished": true}
+{"id": "test-00474", "prediction": "BNS Section 351(4). (Criminal intimidation by an anonymous communication; formerly IPC Section 507.)\n", "finished": true}
+{"id": "test-00476", "prediction": "BNS Section 353. (Statements conducing to public mischief; formerly IPC Section 505.)\n", "finished": true}
+{"id": "test-00478", "prediction": "BNS Section 355. (Misconduct in public by a drunken person; formerly IPC Section 510.)\n", "finished": true}
+{"id": "test-00479", "prediction": "BNS Section 356(1). (Defamation; formerly IPC Section 499.)\n", "finished": true}
+{"id": "test-00483", "prediction": "BNS Section 357. (Breach of contract to attend on and supply wants of helpless person; formerly IPC Section 491.)\n", "finished": true}
+{"id": "test-00018", "prediction": "IPC Section 19. (Judge; now BNS Section 2(16).)\n", "finished": true}
+{"id": "test-00020", "prediction": "IPC Section 42. (Local law; now BNS Section 2(18).)\n", "finished": true}
+{"id": "test-00021", "prediction": "IPC Section 10. (Man; now BNS Section 2(19).)\n", "finished": true}
+{"id": "test-00024", "prediction": "IPC Section 9. (Number; now BNS Section 2(22).)\n", "finished": true}
+{"id": "test-00025", "prediction": "IPC Section 51. (Oath; now BNS Section 2(23).)\n", "finished": true}
+{"id": "test-00026", "prediction": "IPC Section 40. (Offence; now BNS Section 2(24).)\n", "finished": true}
+{"id": "test-00027", "prediction": "IPC Section 33. (Omission; now BNS Section 2(25).)\n", "finished": true}
+{"id": "test-00029", "prediction": "IPC Section 12. (Public; now BNS Section 2(27).)\n", "finished": true}
+{"id": "test-00032", "prediction": "IPC Section 41. (Special law; now BNS Section 2(30).)\n", "finished": true}
+{"id": "test-00034", "prediction": "IPC Section 48. (Vessel; now BNS Section 2(32).)\n", "finished": true}
+{"id": "test-00035", "prediction": "IPC Section 39. (Voluntarily; now BNS Section 2(33).)\n", "finished": true}
+{"id": "test-00036", "prediction": "IPC Section 31. (Will; now BNS Section 2(34).)\n", "finished": true}
+{"id": "test-00037", "prediction": "IPC Section 10. (Woman; now BNS Section 2(35).)\n", "finished": true}
+{"id": "test-00038", "prediction": "IPC Section 29A. (Words and expressions used but not defined; now BNS Section 2(39).)\n", "finished": true}
+{"id": "test-00095", "prediction": "BNS Section 47. (Abetment in India of offences outside India; formerly IPC Section 108A.)\n", "finished": true}
+{"id": "test-00108", "prediction": "BNS Section 61(1). (Criminal conspiracy definition; formerly IPC Section 120A.)\n", "finished": true}
+{"id": "test-00109", "prediction": "IPC Section 120B. (Criminal conspiracy punishment; now BNS Section 61(2).)\n", "finished": true}
+{"id": "test-00113", "prediction": "IPC Section 376(3). (Punishment for rape in certain cases-rape on a woman under sixteen years; now BNS Section 65(1).)\n", "finished": true}
+{"id": "test-00114", "prediction": "IPC Section 376AB. (Punishment for rape in certain cases-rape on a woman under twelve years; now BNS Section 65(2).)\n", "finished": true}
+{"id": "test-00120", "prediction": "BNS Section 71. (Punishment for repeat offenders; formerly IPC Section 376E.)\n", "finished": true}
+{"id": "test-00124", "prediction": "BNS Section 75. (Sexual harassment; formerly IPC Section 354A.)\n", "finished": true}
+{"id": "test-00125", "prediction": "BNS Section 76. (Assault or use of criminal force to woman with intent disrobe; formerly IPC Section 354B.)\n", "finished": true}
+{"id": "test-00126", "prediction": "BNS Section 77. (Voyeurism; formerly IPC Section 354C.)\n", "finished": true}
+{"id": "test-00131", "prediction": "IPC Section 494. (Marrying again during lifetime of husband or wife; now BNS Section 82(1).)\n", "finished": true}
+{"id": "test-00154", "prediction": "BNS Section 106(1). (Causing death by negligence; formerly IPC Section 304A.)\n", "finished": true}
+{"id": "test-00176", "prediction": "BNS Section 124(1). (Voluntarily causing grievous hurt by use of acid etc; formerly IPC Section 326A.)\n", "finished": true}
+{"id": "test-00211", "prediction": "BNS Section 146. (Unlawful compulsory labour; formerly IPC Section 374.)\n", "finished": true}
+{"id": "test-00213", "prediction": "BNS Section 148. (Conspiracy to commit offences punishable by Section 147; formerly IPC Section 121A.)\n", "finished": true}
+{"id": "test-00234", "prediction": "BNS Section 170. (Bribery; formerly IPC Section 171B.)\n", "finished": true}
+{"id": "test-00238", "prediction": "BNS Section 174. (Punishment for undue influence or personation at an election; formerly IPC Section 171F.)\n", "finished": true}
+{"id": "test-00240", "prediction": "BNS Section 176. (Illegal payment in connection with an election; formerly IPC Section 171H.)\n", "finished": true}
+{"id": "test-00269", "prediction": "BNS Section 196. (Promoting enmity between different groups on grounds of religion, race, place of birth, residence, language, etc., and doing acts prejudicial to maintenance of harmony; formerly IPC Section 153A.)\n", "finished": true}
+{"id": "test-00270", "prediction": "BNS Section 197. (Imputations, assertions prejudicial to national integration; formerly IPC Section 153B.)\n", "finished": true}
+{"id": "test-00273", "prediction": "BNS Section 200. (Punishment for non-treatment of victim; formerly IPC Section 166B.)\n", "finished": true}
+{"id": "test-00282", "prediction": "BNS Section 209. (Non-appearance in response to a proclamation under section 84 of Bharatiya Nagarik Suraksha Sanhita,2023; formerly IPC Section 174A.)\n", "finished": true}
+{"id": "test-00300", "prediction": "BNS Section 228. (Fabricating false evidence; formerly IPC Section 192.)\n", "finished": true}
+{"id": "test-00336", "prediction": "BNS Section 264. (Omission to apprehend, or sufferance of escape, on part of public servant, in cases not otherwise provided for; formerly IPC Section 225A.)\n", "finished": true}
+{"id": "test-00371", "prediction": "BNS Section 299. (Deliberate and malicious acts intended to outrage religious feelings of any class, by insulting its religion or religious beliefs; formerly IPC Section 295A.)\n", "finished": true}
+{"id": "test-00461", "prediction": "BNS Section 344. (Falsification of accounts; formerly IPC Section 477A.)\n", "finished": true}
+{"id": "test-00119", "prediction": "BNS Section 70(2). (Gang rape on women under the age of eighteen; formerly IPC Section 376DB.)\n", "finished": true}
+{"id": "test-00160", "prediction": "IPC Section 321. (Voluntarily causing hurt; now BNS Section 115(1).)\n", "finished": true}
+{"id": "test-00164", "prediction": "IPC Section 325. (Punishment for voluntarily causing grievous hurt; now BNS Section 117(2).)\n", "finished": true}
+{"id": "test-00167", "prediction": "IPC Section 327. (Voluntarily causing hurt or grievous hurt to extort property, or to constrain to an illegal act; now BNS Section 119(1).)\n", "finished": true}
+{"id": "test-00169", "prediction": "IPC Section 330. (Voluntarily causing hurt or grievous hurt to extort confession or to compel restoration of property; now BNS Section 120(1).)\n", "finished": true}
+{"id": "test-00170", "prediction": "IPC Section 331. (Voluntarily causing grievous hurt to extort confession, or to compel restoration of property; now BNS Section 120(2).)\n", "finished": true}
+{"id": "test-00172", "prediction": "IPC Section 333. (Voluntarily causing grievous hurt to deter public servant from his duty; now BNS Section 121(2).)\n", "finished": true}
+{"id": "test-00182", "prediction": "IPC Section 342. (Punishment for Wrongful confinement; now BNS Section 127(2).)\n", "finished": true}
+{"id": "test-00185", "prediction": "IPC Section 345. (Wrongful confinement of person for whose liberation writ has been issued; now BNS Section 127(5).)\n", "finished": true}
+{"id": "test-00188", "prediction": "IPC Section 348. (Wrongful confinement to extort confession, or compel restoration of property; now BNS Section 127(8).)\n", "finished": true}
+{"id": "test-00199", "prediction": "IPC Section 363. (Punishment for kidnapping; now BNS Section 137(2).)\n", "finished": true}
+{"id": "test-00203", "prediction": "IPC Section 364A. (Kidnapping for ransom, etc; now BNS Section 140(2).)\n", "finished": true}
+{"id": "test-00251", "prediction": "IPC Section 145. (Unlawful assembly- Joining or continuing in unlawful assembly, knowing it has been commanded to disperse; now BNS Section 189(3).)\n", "finished": true}
+{"id": "test-00259", "prediction": "IPC Section 147. (Rioting- Punishment for rioting; now BNS Section 191(2).)\n", "finished": true}
+{"id": "test-00260", "prediction": "IPC Section 148. (Rioting- Being armed with deadly weapon.—; now BNS Section 191(3).)\n", "finished": true}
+{"id": "test-00265", "prediction": "IPC Section 159. (Affray- defined; now BNS Section 194(1).)\n", "finished": true}
+{"id": "test-00267", "prediction": "IPC Section 152. (Assaulting or obstructing public servant when suppressing riot, etc; now BNS Section 195(1).)\n", "finished": true}
+{"id": "test-00268", "prediction": "IPC Section 152. (Assaulting or obstructing public servant when suppressing riot, etc; now BNS Section 195(2).)\n", "finished": true}
+{"id": "test-00375", "prediction": "IPC Section 378. (Theft; now BNS Section 303(1).)\n", "finished": true}
+{"id": "test-00384", "prediction": "IPC Section 386. (Extortion by putting a person in fear of death or grievous hurt; now BNS Section 308(5).)\n", "finished": true}
+{"id": "test-00385", "prediction": "IPC Section 388. (Extortion by threat of accusation of an offence punishable with death or imprisonment for life, etc; now BNS Section 308(6).)\n", "finished": true}
+{"id": "test-00387", "prediction": "IPC Section 390. (Robbery- When theft is robbery When extortion is robbery; now BNS Section 309(1).)\n", "finished": true}
+{"id": "test-00388", "prediction": "IPC Section 392. (Robbery- Punishment for robbery; now BNS Section 309(4).)\n", "finished": true}
+{"id": "test-00389", "prediction": "IPC Section 393. (Robbery- Attempt to commit robbery; now BNS Section 309(5).)\n", "finished": true}
+{"id": "test-00391", "prediction": "IPC Section 391. (Dacoity definition; now BNS Section 310(1).)\n", "finished": true}
+{"id": "test-00392", "prediction": "IPC Section 395. (Dacoity punishment; now BNS Section 310(2).)\n", "finished": true}
+{"id": "test-00394", "prediction": "IPC Section 399. (Making preparation to commit dacoity; now BNS Section 310(4).)\n", "finished": true}
+{"id": "test-00405", "prediction": "IPC Section 408. (Criminal breach of trust by clerk or servant; now BNS Section 316(4).)\n", "finished": true}
+{"id": "test-00407", "prediction": "IPC Section 410. (Stolen property; now BNS Section 317(1).)\n", "finished": true}
+{"id": "test-00410", "prediction": "IPC Section 413. (Habitually dealing in stolen property; now BNS Section 317(4).)\n", "finished": true}
+{"id": "test-00411", "prediction": "IPC Section 414. (Assisting in concealment of stolen property; now BNS Section 317(5).)\n", "finished": true}
+{"id": "test-00413", "prediction": "IPC Section 417. (Cheating punishment; now BNS Section 318(2).)\n", "finished": true}
+{"id": "test-00425", "prediction": "IPC Section 440. (Mischief committed after preparation made for causing death or hurt; now BNS Section 324(6).)\n", "finished": true}
+{"id": "test-00429", "prediction": "IPC Section 441. (Criminal trespass and house- trespass; now BNS Section 329(1).)\n", "finished": true}
+{"id": "test-00430", "prediction": "IPC Section 442. (Criminal trespass and house- trespass; now BNS Section 329(2).)\n", "finished": true}
+{"id": "test-00431", "prediction": "IPC Section 447. (Criminal trespass punishment; now BNS Section 329(3).)\n", "finished": true}
+{"id": "test-00435", "prediction": "IPC Section 453. (Punishment for house- trespass or house-breaking; now BNS Section 331(1).)\n", "finished": true}
+{"id": "test-00437", "prediction": "IPC Section 454. (Lurking house-trespass or house-breaking in order to commit offence punishable with imprisonment; now BNS Section 331(3).)\n", "finished": true}
+{"id": "test-00440", "prediction": "IPC Section 458. (Lurking house-trespass or house-breaking by night after preparation for hurt, assault, or wrongful restraint; now BNS Section 331(6).)\n", "finished": true}
+{"id": "test-00441", "prediction": "IPC Section 459. (Grievous hurt caused whilst committing lurking house-trespass or house-breaking; now BNS Section 331(7).)\n", "finished": true}
+{"id": "test-00447", "prediction": "IPC Section 463. (Forgery; now BNS Section 336(1).)\n", "finished": true}
+{"id": "test-00456", "prediction": "IPC Section 472. (Making or possessing counterfeit seal, etc., with intent to commit forgery, punishable under section 338; now BNS Section 341(1).)\n", "finished": true}
+{"id": "test-00473", "prediction": "IPC Section 506. (Criminal intimidation punishment; now BNS Section 351(2).)\n", "finished": true}
+{"id": "test-00235", "prediction": "BNS Section 171. (Undue influence at elections; formerly IPC Section 171C.)\n", "finished": true}
+{"id": "test-00277", "prediction": "BNS Section 204. (Personating a public servant; formerly IPC Section 170.)\n", "finished": true}
+{"id": "test-00060", "prediction": "BNS Section 12. (Limit of solitary confinement; formerly IPC Section 74.)\n", "finished": true}
+{"id": "test-00301", "prediction": "BNS Section 229. (Punishment for false evidence; formerly IPC Section 193.)\n", "finished": true}
+{"id": "test-00066", "prediction": "BNS Section 18. (Accident in doing a lawful act; formerly IPC Section 80.)\n", "finished": true}
+{"id": "test-00082", "prediction": "BNS Section 34. (Things done in private defence; formerly IPC Section 96.)\n", "finished": true}
+{"id": "test-00186", "prediction": "BNS Section 127(6). (Wrongful confinement in secret; formerly IPC Section 346.)\n", "finished": true}
+{"id": "test-00466", "prediction": "BNS Section 347(1). (Counterfeiting a property mark; formerly IPC Section 483.)\n", "finished": true}
+{"id": "test-00231", "prediction": "BNS Section 167. (Persons subject to certain Acts; formerly IPC Section 139.)\n", "finished": true}
+{"id": "test-00449", "prediction": "BNS Section 336(3). (Forgery for purpose of cheating; formerly IPC Section 468.)\n", "finished": true}
+{"id": "test-00246", "prediction": "BNS Section 186. (Prohibition of fictitious stamps; formerly IPC Section 263A.)\n", "finished": true}
+{"id": "test-00297", "prediction": "BNS Section 350(1). (Threat of injury to public servant; formerly IPC Section 497.)\n", "finished": true}
+{"id": "test-00063", "prediction": "BNS Section 15. (Act of Judge when acting judicially; formerly IPC Section 77.)\n", "finished": true}
+{"id": "test-00209", "prediction": "BNS Section 144. (Exploitation of a trafficked person; formerly IPC Section 370A.)\n", "finished": true}
+{"id": "test-00352", "prediction": "BNS Section 280. (Making atmosphere noxious to health; formerly IPC Section 278.)\n", "finished": true}
+{"id": "test-00408", "prediction": "BNS Section 317(2). (Dishonestly receiving stolen property; formerly IPC Section 411.)\n", "finished": true}
+{"id": "test-00101", "prediction": "BNS Section 54. (Abettor present when offence committed; formerly IPC Section 114.)\n", "finished": true}
+{"id": "test-00173", "prediction": "BNS Section 122(1). (Voluntarily causing provocation hurt on; formerly IPC Section 334.)\n", "finished": true}
+{"id": "test-00403", "prediction": "BNS Section 316(2). (Punishment for criminal breach of trust; formerly IPC Section 406.)\n", "finished": true}
+{"id": "test-00363", "prediction": "BNS Section 291. (Negligent conduct with respect to animal; formerly IPC Section 289.)\n", "finished": true}
+{"id": "test-00404", "prediction": "BNS Section 316(3). (Criminal breach of trust by carrier, etc; formerly IPC Section 407.)\n", "finished": true}
+{"id": "test-00117", "prediction": "BNS Section 68. (Sexual intercourse by a person in authority; formerly IPC Section 376C.)\n", "finished": true}
+{"id": "test-00138", "prediction": "BNS Section 89. (Causing miscarriage without woman's consent; formerly IPC Section 313.)\n", "finished": true}
+{"id": "test-00351", "prediction": "BNS Section 279. (Fouling water of public spring or reservoir; formerly IPC Section 277.)\n", "finished": true}
+{"id": "test-00163", "prediction": "BNS Section 117(1). (Voluntarily causing grievous hurt punishment; formerly IPC Section 322.)\n", "finished": true}
+{"id": "test-00272", "prediction": "BNS Section 199. (Public servant disobeying direction under law; formerly IPC Section 166A.)\n", "finished": true}
+{"id": "test-00197", "prediction": "BNS Section 136. (Assault or criminal force on grave provocation; formerly IPC Section 358.)\n", "finished": true}
+{"id": "test-00467", "prediction": "BNS Section 347(2). (Counterfeiting a mark used by a public servant; formerly IPC Section 484.)\n", "finished": true}
+{"id": "test-00146", "prediction": "BNS Section 98. (Selling minor for purposes of prostitution, etc; formerly IPC Section 372.)\n", "finished": true}
+{"id": "test-00346", "prediction": "BNS Section 274. (Adulteration of food or drink intended for sale; formerly IPC Section 272.)\n", "finished": true}
+{"id": "test-00083", "prediction": "BNS Section 35. (Right of private defence of body and of property; formerly IPC Section 97.)\n", "finished": true}
+{"id": "test-00174", "prediction": "BNS Section 122(2). (Voluntarily causing grievous hurt on provocation; formerly IPC Section 335.)\n", "finished": true}
+{"id": "test-00471", "prediction": "BNS Section 350(2). (Punishment for making use of any such false mark; formerly IPC Section 488.)\n", "finished": true}
+{"id": "test-00178", "prediction": "BNS Section 125. (Act endangering life or personal safety of others; formerly IPC Section 336.)\n", "finished": true}
+{"id": "test-00320", "prediction": "BNS Section 248. (False charge of offence made with intent to injure; formerly IPC Section 211.)\n", "finished": true}
+{"id": "test-00324", "prediction": "BNS Section 252. (Taking gift to help to recover stolen property, etc; formerly IPC Section 215.)\n", "finished": true}
+{"id": "test-00481", "prediction": "BNS Section 356(3). (Printing or engraving matter known to be defamatory; formerly IPC Section 501.)\n", "finished": true}
+{"id": "test-00244", "prediction": "BNS Section 184. (Using Government stamp known to have been before used; formerly IPC Section 262.)\n", "finished": true}
+{"id": "test-00309", "prediction": "BNS Section 237. (Using as true such declaration knowing it to be false; formerly IPC Section 200.)\n", "finished": true}
+{"id": "test-00358", "prediction": "BNS Section 286. (Negligent conduct with respect to poisonous substance; formerly IPC Section 284.)\n", "finished": true}
+{"id": "test-00415", "prediction": "BNS Section 318(4). (Cheating and dishonestly inducing delivery of property; formerly IPC Section 420.)\n", "finished": true}
+{"id": "test-00365", "prediction": "BNS Section 292. (Continuance of nuisance after injunction to discontinue; formerly IPC Section 290.)\n", "finished": true}
+{"id": "test-00455", "prediction": "BNS Section 340(2). (Using as genuine a forged document or electronic record; formerly IPC Section 471.)\n", "finished": true}
+{"id": "test-00153", "prediction": "BNS Section 105. (Punishment for culpable homicide not amounting to murder; formerly IPC Section 304.)\n", "finished": true}
+{"id": "test-00276", "prediction": "BNS Section 203. (Public servant unlawfully buying or bidding for property; formerly IPC Section 169.)\n", "finished": true}
+{"id": "test-00312", "prediction": "BNS Section 240. (Giving false information respecting an offence committed; formerly IPC Section 203.)\n", "finished": true}
+{"id": "test-00294", "prediction": "BNS Section 221. (Obstructing public servant in discharge of public functions; formerly IPC Section 186.)\n", "finished": true}
+{"id": "test-00359", "prediction": "BNS Section 287. (Negligent conduct with respect to fire or combustible matter; formerly IPC Section 285.)\n", "finished": true}
+{"id": "test-00136", "prediction": "BNS Section 87. (Kidnapping or abducting in order to murder or for ransom, etc; formerly IPC Section 366.)\n", "finished": true}
+{"id": "test-00475", "prediction": "BNS Section 352. (Intentional insult with intent to provoke breach of the peace; formerly IPC Section 504.)\n", "finished": true}
+{"id": "test-00098", "prediction": "BNS Section 51. (Liability of abettor when one act abetted and different act done; formerly IPC Section 111.)\n", "finished": true}
+{"id": "test-00397", "prediction": "BNS Section 311. (Robbery or dacoity, with attempt to cause death or grievous hurt; formerly IPC Section 397.)\n", "finished": true}
+{"id": "test-00356", "prediction": "BNS Section 284. (Conveying person by water for hire in unsafe or overloaded vessel; formerly IPC Section 282.)\n", "finished": true}
+{"id": "test-00061", "prediction": "BNS Section 13. (Enhanced punishment for certain offences after previous conviction; formerly IPC Section 75.)\n", "finished": true}
+{"id": "test-00102", "prediction": "BNS Section 55. (Abetment of offence punishable with death or imprisonment for life; formerly IPC Section 115.)\n", "finished": true}
+{"id": "test-00364", "prediction": "BNS Section 292. (Punishment for public nuisance in cases not otherwise provided for; formerly IPC Section 290.)\n", "finished": true}
+{"id": "test-00482", "prediction": "BNS Section 356(4). (Sale of printed or engraved substance containing defamatory matter; formerly IPC Section 502.)\n", "finished": true}
+{"id": "test-00133", "prediction": "BNS Section 83. (Marriage ceremony fraudulently gone through without lawful marriage; formerly IPC Section 496.)\n", "finished": true}
+{"id": "test-00255", "prediction": "BNS Section 189(7). (Unlawful assembly- Harbouring persons hired for an unlawful assembly; formerly IPC Section 157.)\n", "finished": true}
+{"id": "test-00069", "prediction": "BNS Section 21. (Act of a child above seven and under twelve of immature understanding; formerly IPC Section 83.)\n", "finished": true}
+{"id": "test-00041", "prediction": "BNS Section 3(3). (General explanations- Property in possession of wife, clerk or servant; formerly IPC Section 27.)\n", "finished": true}
+{"id": "test-00252", "prediction": "BNS Section 189(4). (Unlawful assembly- Joining unlawful assembly armed with deadly weapon.—; formerly IPC Section 144.)\n", "finished": true}
+{"id": "test-00091", "prediction": "BNS Section 43. (Commencement and continuance of the right of private defence of property; formerly IPC Section 105.)\n", "finished": true}
+{"id": "test-00104", "prediction": "BNS Section 57. (Abetting commission of offence by the public or by more than ten persons; formerly IPC Section 117.)\n", "finished": true}
+{"id": "test-00274", "prediction": "BNS Section 201. (Public servant framing an incorrect document with intent to cause injury; formerly IPC Section 167.)\n", "finished": true}
+{"id": "test-00443", "prediction": "BNS Section 333. (House-trespass after preparation for hurt, assault or wrongful restraint; formerly IPC Section 452.)\n", "finished": true}
+{"id": "test-00130", "prediction": "BNS Section 81. (Cohabitation caused by man deceitfully inducing belief of lawful marriage; formerly IPC Section 493.)\n", "finished": true}
+{"id": "test-00134", "prediction": "BNS Section 84. (Enticing or taking away or detaining with criminal intent a married Woman; formerly IPC Section 498.)\n", "finished": true}
+{"id": "test-00177", "prediction": "BNS Section 124(2). (Voluntarily causing grievous hurt by throwing or attempting to throw acid; formerly IPC Section 326B.)\n", "finished": true}
+{"id": "test-00419", "prediction": "BNS Section 321. (Dishonestly or fraudulently preventing debt being available for creditors; formerly IPC Section 422.)\n", "finished": true}
+{"id": "test-00264", "prediction": "BNS Section 193(3). (Liability of agent of owner or occupier for whose benefit riot is committed; formerly IPC Section 156.)\n", "finished": true}
+{"id": "test-00055", "prediction": "BNS Section 8(5). (Imprisonment for non-payment of fine, when offence punishable with fine only; formerly IPC Section 67.)\n", "finished": true}
+{"id": "test-00292", "prediction": "BNS Section 219. (Obstructing sale of property offered by authority of public servant for sale; formerly IPC Section 184.)\n", "finished": true}
+{"id": "test-00204", "prediction": "BNS Section 140(3). (Kidnapping or abducting with intent secretly and wrongfully to confine person; formerly IPC Section 365.)\n", "finished": true}
+{"id": "test-00386", "prediction": "BNS Section 308(7). (Putting person in fear or accusation of offence, in order to commit extortion; formerly IPC Section 389.)\n", "finished": true}
+{"id": "test-00377", "prediction": "BNS Section 305. (Theft in a dwelling house, or means of transportation or place of worship, etc; formerly IPC Section 380.)\n", "finished": true}
+{"id": "test-00291", "prediction": "BNS Section 218. (Resistance to the taking of property by the lawful authority of a public servant; formerly IPC Section 183.)\n", "finished": true}
+{"id": "test-00205", "prediction": "BNS Section 140(4). (Kidnapping or abducting in order to subject person to grievous hurt, slavery, etc; formerly IPC Section 367.)\n", "finished": true}
+{"id": "test-00383", "prediction": "BNS Section 308(4). (Putting person in fear of death or of grievous hurt, in order to commit extortion; formerly IPC Section 387.)\n", "finished": true}
+{"id": "test-00106", "prediction": "BNS Section 59. (Public servant concealing design to commit offence which it is his duty to prevent; formerly IPC Section 119.)\n", "finished": true}
+{"id": "test-00115", "prediction": "BNS Section 66. (Punishment for causing death or resulting in persistent vegetative state of victim; formerly IPC Section 376A.)\n", "finished": true}
+{"id": "test-00122", "prediction": "BNS Section 73. (Printing or publishing any matter relating to court proceedings without permission; formerly IPC Section 228A(3).)\n", "finished": true}
+{"id": "test-00280", "prediction": "BNS Section 207. (Preventing service of summons or other proceeding, or preventing publication thereof; formerly IPC Section 173.)\n", "finished": true}
+{"id": "test-00004", "prediction": "BNS Section 1(6). (Short title, commencement and application-\"Certain laws not to be affected by this Act\"; formerly IPC Section 5.)\n", "finished": true}
+{"id": "test-00150", "prediction": "BNS Section 102. (Culpable homicide by causing death of person other than person whose death was intended; formerly IPC Section 301.)\n", "finished": true}
+{"id": "test-00254", "prediction": "BNS Section 189(6). (Unlawful assembly- Hiring, or conniving at hiring, of persons to join unlawful assembly; formerly IPC Section 150.)\n", "finished": true}
+{"id": "test-00065", "prediction": "BNS Section 17. (Act done by a person justified, or by mistake of fact believing himself justified, by law; formerly IPC Section 79.)\n", "finished": true}
+{"id": "test-00302", "prediction": "BNS Section 230. (Giving or fabricating false evidence with intent to procure conviction of capital offence; formerly IPC Section 194.)\n", "finished": true}
+{"id": "test-00047", "prediction": "BNS Section 3(9). (General explanations- Persons concerned in Criminal act may be guilty of different offences; formerly IPC Section 38.)\n", "finished": true}
+{"id": "test-00256", "prediction": "BNS Section 189(8). (Unlawful assembly- Being hired to take part in an unlawful assembly or riot. Or to go armed; formerly IPC Section 158.)\n", "finished": true}
+{"id": "test-00092", "prediction": "BNS Section 44. (Right of private defence against deadly assault when there is risk of harm to innocent person; formerly IPC Section 106.)\n", "finished": true}
+{"id": "test-00194", "prediction": "BNS Section 133. (Assault or criminal force with intent to dishonour person, otherwise than on grave provocation; formerly IPC Section 355.)\n", "finished": true}
+{"id": "test-00457", "prediction": "BNS Section 341(2). (Making or possessing counterfeit seal, etc., with intent to commit forgery punishable otherwise; formerly IPC Section 473.)\n", "finished": true}
+{"id": "test-00420", "prediction": "BNS Section 322. (Dishonest or fraudulent execution of deed of transfer containing false statement of consideration; formerly IPC Section 423.)\n", "finished": true}
+{"id": "test-00439", "prediction": "BNS Section 331(5). (Lurking house-trespass or house-breaking after preparation for hurt, assault or wrongful restraint; formerly IPC Section 455.)\n", "finished": true}
+{"id": "test-00247", "prediction": "BNS Section 187. (Person employed in mint causing coin to be of different weight or composition from that fixed by law; formerly IPC Section 244.)\n", "finished": true}
+{"id": "test-00477", "prediction": "BNS Section 354. (Act caused by inducing person to believe that he will be rendered an object of the Divine displeasure; formerly IPC Section 508.)\n", "finished": true}
+{"id": "test-00216", "prediction": "BNS Section 151. (Assaulting President, Governor, etc., with intent to compel or restrain the exercise of any lawful power; formerly IPC Section 124.)\n", "finished": true}
+{"id": "test-00337", "prediction": "BNS Section 265. (Resistance or obstruction to lawful apprehension or escape or rescue in cases not otherwise provided for; formerly IPC Section 225B.)\n", "finished": true}
+{"id": "test-00414", "prediction": "BNS Section 318(3). (Cheating with knowledge that wrongful loss may ensue to person whose interest offender is bound to protect; formerly IPC Section 418.)\n", "finished": true}
+{"id": "test-00426", "prediction": "BNS Section 327(1). (Mischief with intent to destroy or make unsafe a rail, aircraft, decked vessel or one of twenty tons burden; formerly IPC Section 437.)\n", "finished": true}
+{"id": "test-00290", "prediction": "BNS Section 217. (False information, with intent to cause public servant to use his lawful power to the injury of another person; formerly IPC Section 182.)\n", "finished": true}
+{"id": "test-00044", "prediction": "BNS Section 3(6). (General explanations- When such an act is criminal by reason of its being done with a criminal knowledge or intention; formerly IPC Section 35.)\n", "finished": true}
+{"id": "test-00253", "prediction": "BNS Section 189(5). (Unlawful assembly- Knowingly joining or continuing in assembly of five or more persons after it has been commanded to disperse.—; formerly IPC Section 151.)\n", "finished": true}
+{"id": "test-00303", "prediction": "BNS Section 231. (Giving or fabricating false evidence with intent to procure conviction of offence punishable with imprisonment for life or imprisonment; formerly IPC Section 195.)\n", "finished": true}

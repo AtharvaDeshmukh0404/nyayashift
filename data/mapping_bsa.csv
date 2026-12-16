@@ -1,0 +1,193 @@
+old_section,new_section,subject,ask_old,ask_subject,is_new
+1,1,"Short title, application and commencement",1,1,0
+3,2(1)(a),"""Court""",0,0,0
+4,2(1)(b),"""conclusive proof""",0,0,0
+3,2(1)(c),"""disproved""",0,0,0
+3,2(1)(d),"""document""",0,0,0
+3,2(1)(e),"""evidence""",0,0,0
+3,2(1)(f),"""fact""",0,0,0
+3,2(1)(g),"""facts in issue""",0,0,0
+4,2(1)(h),"""may presume""",0,0,0
+3,2(1)(i),"""not proved""",0,0,0
+3,2(1)(j),"""proved""",0,0,0
+3,2(1)(k),"""relevant""",0,0,0
+4,2(1)(l),"""shall presume""",0,0,0
+,2(2),Words and expressions,0,0,1
+5,3,Evidence maybe given of facts in issue and relevant facts,1,1,0
+6,4,Relevancy of facts forming part of same transaction,1,1,0
+7,5,"Facts which are occasion, cause or effect of facts in issue or relevant facts",1,1,0
+8,6,"Motive, preparation and previous or subsequent conduct",1,1,0
+9,7,Facts necessary to explain or introduce fact in issue or relevant facts,1,1,0
+10,8,Things said or done by conspirator in reference to common design,1,1,0
+11,9,When facts not otherwise relevant become relevant,1,1,0
+12,10,Facts tending to enable Court to determine amount are relevant in suits for damages,1,1,0
+13,11,Facts relevant when right or custom is in question,1,1,0
+14,12,"Facts showing existence of state of mind, or of body or bodily feeling",1,1,0
+15,13,Facts bearing on question whether act was accidental or intentional,1,1,0
+16,14,Existence of course of business when relevant,1,1,0
+17,15,Admission defined,1,1,0
+18,16,Admission by party to proceeding or his agent,1,1,0
+19,17,Admissions by persons whose position must be proved as against party to suit,1,1,0
+20,18,Admissions by persons expressly referred to by party to suit,1,1,0
+21,19,"Proof of admissions against persons making them, and by or on their behalf",1,1,0
+22,20,When oral admissions as to contents of documents are relevant,1,1,0
+28,22,"Confession made after removal of impression caused by inducement, threat or promise, relevant",1,1,0
+29,22,"Confession otherwise relevant not to become irrelevant because of promise of secrecy, etc",1,1,0
+27,23,How much of information received from accused may be proved,1,1,0
+23,21,Admissions in civil cases when relevant,1,1,0
+24,22(1),"Confession caused by inducement, threat, coercion or promise, when irrelevant in criminal proceeding",1,1,0
+25,23(1),Confession to police officer,1,1,0
+26,23(2),Confession by accused while in custody of police not to be proved against him,1,1,0
+30,24,Consideration of proved confession affecting person making it and others jointly under trial for same offence,1,1,0
+31,25,"Admissions not conclusive proof, but may estop",1,1,0
+32,26,"Cases in which statement of relevant fact by person who is dead or cannot be found, etc., is relevant",1,1,0
+33,27,"Relevancy of certain evidence for proving, in subsequent proceeding, truth of facts therein stated",1,1,0
+34,28,Entries in books of account when relevant,1,1,0
+35,29,Relevancy of entry in public record or an electronic record made in performance of duty,1,1,0
+36,30,"Relevancy of statements in maps, charts and plans",1,1,0
+37,31,Relevancy of statement as to fact of public nature contained in certain Acts or notifications,1,1,0
+38,32,Relevancy of statements as to any law contained in law books including electronic or digital form,1,1,0
+39,33,"What evidence to be given when statement forms part of a conversation, document, electronic record, book or series of letters or papers",1,1,0
+40,34,Previous judgments relevant to bar a second suit or trial,1,1,0
+41,35,"Relevancy of certain judgments in probate, etc., jurisdiction",1,1,0
+42,36,"Relevancy and effect of judgments, orders or decrees, other than those mentioned in section35[41 IEA]",1,1,0
+43,37,"Judgments, etc., other than those mentioned in sections 34, 35 and 36 [40to 42 IEA] when relevant",1,1,0
+44,38,"Fraud or collusion in obtaining judgment, or incompetency of Court, may be proved",1,1,0
+45,39(1),Opinions of experts,1,1,0
+45A,39(2),Opinion of Examiner of Electronic Evidence,1,1,0
+46,40,Facts bearing upon opinions of experts,1,1,0
+47,41(1),"Opinion as to handwriting and signature, when relevant",1,1,0
+47A,41(2),"Opinion as to electronic signature, when relevant",1,1,0
+48,42,"Opinion as to existence of general custom or right, when relevant",1,1,0
+49,43,"Opinion as to usages, tenets, etc., when relevant",1,1,0
+50,44,"Opinion on relationship, when relevant",1,1,0
+51,45,"Grounds of opinion, when relevant",1,1,0
+52,46,"In civil cases character to prove conduct imputed, irrelevant",1,1,0
+53,47,In criminal cases previous good character relevant,1,1,0
+53A,48,Evidence of character or previous sexual experience not relevant in certain cases,1,1,0
+54,49,"Previous bad character not relevant, except in reply",1,1,0
+55,50,Character as affecting damages,1,1,0
+56,51,Fact judicially noticeable need not be proved,1,1,0
+57,52,Facts of which Court shall take judicial notice,1,1,0
+58,53,Facts admitted need not be proved,1,1,0
+59,54,Proof of facts by oral evidence,1,1,0
+60,55,Oral evidence to be direct,1,1,0
+61,56,Proof of contents of documents,1,1,0
+62,57,Primary evidence,1,1,0
+63,58,Secondary evidence,1,1,0
+64,59,Proof of documents by primary evidence,1,1,0
+65,60,Cases in which secondary evidence relating to documents may be given,1,1,0
+,61,Electronic or digital record,0,1,1
+65A,62,Special provisions as to evidence relating to electronic record,1,1,0
+65B,63,Admissibility of electronic records,1,1,0
+66,64,Rules as to notice to produce,1,1,0
+67,65,Proof of signature and handwriting of person alleged to have signed or written document produced,1,1,0
+67A,66,Proof as to electronic signature,1,1,0
+68,67,Proof of execution of document required by law to be attested,1,1,0
+69,68,Proof where no attesting witness found,1,1,0
+70,69,Admission of execution by party to attested document,1,1,0
+71,70,Proof when attesting witness denies execution,1,1,0
+72,71,Proof of document not required by law to be attested,1,1,0
+73,72,"Comparison of signature, writing or seal with others admitted or proved",1,1,0
+73A,73,Proof as to verification of digital signature,1,1,0
+74,74(1),Public and private documents,1,0,0
+75,74(2),Public and private documents,1,0,0
+76,75,Certified copies of public documents,1,1,0
+77,76,Proof of documents by production of certified copies,1,1,0
+78,77,Proof of other official documents,1,1,0
+79,78,Presumption as to genuineness of certified copies,1,1,0
+80,79,"Presumption as to documents produced as record of evidence, etc",1,1,0
+81,80,"Presumption as to Gazettes, newspapers, [private Acts of parliament] and other documents",1,1,0
+81A,81,Presumption as to Gazettes in electronic or digital record,1,1,0
+83,82,Presumption as to maps or plans made by authority of Government,1,1,0
+84,83,Presumption as to collections of laws and reports of decisions,1,1,0
+85,84,Presumption as to powers-of-attorney,1,1,0
+85A,85,Presumption as to electronic agreements,1,1,0
+85B,86,Presumption as to electronic records and electronic signatures,1,1,0
+85C,87,Presumption as to Electronic Signature Certificates,1,1,0
+86,88,Presumption as to certified copies of foreign judicial records,1,1,0
+87,89,"Presumption as to books, maps and charts",1,1,0
+88A,90,Presumption as to electronic messages,1,1,0
+89,91,"Presumption as to due execution, etc., of documents not produced",1,1,0
+90,92,Presumption as to documents thirty years old,1,1,0
+90A,93,Presumption as to electronic records five years old,1,1,0
+91,94,"Evidence of terms of contracts, grants and other dispositions of property reduced to form of document",1,1,0
+92,95,Exclusion of evidence of oral agreement,1,1,0
+93,96,Exclusion of evidence to explain or amend ambiguous document,1,1,0
+94,97,Exclusion of evidence against application of document to existing facts,1,1,0
+95,98,Evidence as to document unmeaning in reference to existing facts,1,1,0
+96,99,Evidence as to application of language which can apply to one only of several persons,1,1,0
+97,100,"Evidence as to application of language to one of two sets of facts, to neither of which the whole correctly applies",1,1,0
+98,101,"Evidence as to meaning of illegible characters, etc",1,1,0
+99,102,Who may give evidence of agreement varying terms of document,1,1,0
+100,103,Saving of provisions of Indian Succession Act relating to wills,1,1,0
+101,104,Burden of proof,1,1,0
+102,105,On whom burden of proof lies,1,1,0
+103,106,Burden of proof as to particular fact,1,1,0
+104,107,Burden of proving fact to be proved to make evidence admissible,1,1,0
+105,108,Burden of proving that case of accused comes within exceptions,1,1,0
+106,109,Burden of proving fact especially within knowledge,1,1,0
+107,110,Burden of proving death of person known to have been alive within thirty years,1,1,0
+108,111,Burden of proving that person is alive who has not been heard of for seven years,1,1,0
+109,112,"Burden of proof as to relationship in the cases of partners, landlord and tenant, principal and agent",1,1,0
+110,113,Burden of proof as to ownership,1,1,0
+111,114,Proof of good faith in transactions where one party is in relation of active confidence,1,1,0
+111A,115,Presumption as to certain offences,1,1,0
+112,116,"Birth during marriage, conclusive proof of legitimacy",1,1,0
+113A,117,Presumption as to abetment of suicide by a married woman,1,1,0
+113B,118,Presumption as to dowry death,1,1,0
+114,119,Court may presume existence of certain facts,1,1,0
+114A,120,Presumption as to absence of consent in certain prosecution for rape,1,1,0
+115,121,Estoppel,1,1,0
+116,122,Estoppel of tenant and of licensee of person in possession,1,1,0
+117,123,"Estoppel of acceptor of bill of exchange, bailee or licensee",1,1,0
+118,124,Who may testify,1,1,0
+119,125,Witness unable to communicate verbally,1,1,0
+120,126,Competency of husband and wife as witnesses in certain cases,1,1,0
+121,127,Judges and Magistrates,1,1,0
+122,128,Communications during marriage,1,1,0
+123,129,Evidence as to affairs of State,1,1,0
+124,130,Official communications,1,1,0
+125,131,Information as to commission of offences,1,1,0
+126,132(1),Professional communications,1,1,0
+127,132(3),"Professional communications to apply interpreters, etc""",1,1,0
+128,133,Privilege not waived by volunteering evidence,1,1,0
+129,134,Confidential communication with legal advisers,1,1,0
+130,135,Production of title-deeds of witness not a party,1,1,0
+131,136,"Production of documents or electronic records which another person, having possession, could refuse to produce",1,1,0
+132,137,Witness not excused from answering on ground that answer will criminate,1,1,0
+133,138,Accomplice,1,1,0
+134,139,Number of witnesses,1,1,0
+135,140,Order of production and examination of witnesses,1,1,0
+136,141,Judge to decide as to admissibility of evidence,1,1,0
+137,142,Examination of witnesses,1,1,0
+138,143,Order of examinations,1,1,0
+139,144,Cross- examination of person called to produce a document,1,1,0
+140,145,Witnesses to character,1,1,0
+141,146(1),Leading questions,1,1,0
+142,146(2),When they (leading) must not be asked,1,1,0
+143,146(4),When they (leading) may be asked,1,1,0
+144,147,Evidence as to matters in writing,1,1,0
+145,148,Cross- examination as to previous statements in writing,1,1,0
+146,149,Questions lawful in cross-examination,1,1,0
+147,150,When witness to be compelled to answer,1,1,0
+148,151,Court to decide when question shall be asked and when witness compelled to answer,1,1,0
+149,152,Question not to be asked without reasonable grounds,1,1,0
+150,153,Procedure of Court in case of question being asked without reasonable grounds,1,1,0
+151,154,Indecent and scandalous questions,1,1,0
+152,155,Questions intended to insult or annoy,1,1,0
+153,156,Exclusion of evidence to contradict answers to questions testing veracity,1,1,0
+154,157,Question by party to his own witness,1,1,0
+155,158,Impeaching credit of witness,1,1,0
+156,159,"Questions tending to corroborate evidence of relevant fact, admissible",1,1,0
+157,160,Former statements of witness may be proved to corroborate later testimony as to same fact,1,1,0
+158,161,What matters may be proved in connection with proved statement relevant under section 26 or 27. [ section 32 or 33],1,1,0
+159,162,Refreshing memory,1,1,0
+160,163,Testimony to facts stated in document mentioned in section 162[159],1,1,0
+161,164,Right of adverse party as to writing used to refresh memory,1,1,0
+162,165,Production of documents,1,1,0
+163,166,"Giving, as evidence, of document called for and produced on notice",1,1,0
+164,167,"Using, as evidence, of document production of which was refused on notice",1,1,0
+165,168,Judge's power to put questions or order production,1,1,0
+167,169,No new trial for improper admission or rejection of evidence,1,1,0
+,170,Repeal and savings,0,1,1

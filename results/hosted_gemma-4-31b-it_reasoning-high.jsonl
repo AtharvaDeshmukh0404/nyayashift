@@ -1,0 +1,484 @@
+{"id": "test-00000", "prediction": "Section 1.\n\nSection 1 of the Indian Penal Code specified the short title of the Act and the territorial extent of its application."}
+{"id": "test-00004", "prediction": "Section 1.\n\nThis section specifies the short title, commencement, and application of the Act, while clarifying that certain existing laws shall not be affected by its provisions."}
+{"id": "test-00001", "prediction": "Section 1. It provides for the application of the Bharatiya Nyaya Sanhita to any offence committed within the territory of India."}
+{"id": "test-00007", "prediction": "None.\n\nThe offence of adultery, previously associated with IPC Section 28 and Section 497, has been omitted from the BNS following the Supreme Court's decision to decriminalize it."}
+{"id": "test-00009", "prediction": "Section 319; this section of the BNS replaces Section 46 of the IPC and pertains to the offence of cheating by personation."}
+{"id": "test-00010", "prediction": "Section 20. This section of the IPC defined \"Court\" as a Judge, Magistrate, or other person legally authorised to act judicially."}
+{"id": "test-00002", "prediction": "Section 1.\n\nThe provisions regarding extraterritorial jurisdiction and the punishment for offenses committed outside India, previously found in IPC Sections 2 and 3, are now consolidated under Section 1 of the Bharatiya Nyaya Sanhita."}
+{"id": "test-00012", "prediction": "Section 2.\n\nThe general definitions and explanations, including the interpretation of gender, are now consolidated under Section 2 of the Bharatiya Nyaya Sanhita."}
+{"id": "test-00006", "prediction": "Section 2(18)\n\nThis section defines \"life\" as the life of a human being, unless the contrary intention appears from the context, mirroring the definition previously found in Section 47 of the IPC."}
+{"id": "test-00008", "prediction": "Section 2.\n\nIPC Section 20 is a definition of \"Court of Justice,\" and this definition is now consolidated within the general definitions section under Section 2 of the Bharatiya Nyaya Sanhita."}
+{"id": "test-00014", "prediction": "Section 2(9) of the BNS.\n\nIPC Section 17, which provides the definition of a \"document,\" is now incorporated into the general definitions clause under Section 2(9) of the Bharatiya Nyaya Sanhita."}
+{"id": "test-00017", "prediction": "Section 45; it provides the punishment for continuing offenses, mirroring the provision previously found under Section 43 of the IPC."}
+{"id": "test-00013", "prediction": "Omitted.\n\nIPC Section 52, which established that ignoring a caution against trespass constitutes \"knowledge\" of the likelihood of causing harm, has been omitted in the Bharatiya Nyaya Sanhita (BNS)."}
+{"id": "test-00020", "prediction": "Section 40.\n\nSection 40 of the IPC defined an \"offence\" as an act or omission forbidden by law and punishable under the Code or any special or local law."}
+{"id": "test-00011", "prediction": "Section 317.\n\nThis section pertains to the dishonest or fraudulent removal or concealment of property, which corresponds to the offence previously described under Section 25 of the IPC."}
+{"id": "test-00003", "prediction": "None; BNS Section 1(5) is a transitional saving clause that protects existing rights and penalties, a provision not present in the IPC because the IPC was the primary law and not a replacement for a previous code."}
+{"id": "test-00018", "prediction": "Section 3 of the Indian Evidence Act, 1872.\n\nThe Indian Penal Code did not define \"document,\" as this definition was previously housed in the Indian Evidence Act."}
+{"id": "test-00016", "prediction": "Omitted.\n\nIPC Section 44, which pertained to injury to public rights, has been omitted in the Bharatiya Nyaya Sanhita (BNS)."}
+{"id": "test-00024", "prediction": "Section 21.\n\nSection 21 of the IPC defined \"public servant,\" which corresponds to the definition of \"Government servant\" now provided under Section 2(22) of the BNS."}
+{"id": "test-00005", "prediction": "Section 33.\n\nSection 33 of the IPC provided that the word \"act\" denotes as well a series of acts as a single act."}
+{"id": "test-00027", "prediction": "Section 20; it defined \"Court of Justice\" as a Judge, a Court of Justice, or any other person or body legally authorized to take evidence, give a judgment, or exercise any judicial function."}
+{"id": "test-00028", "prediction": "Section 2(26), which defines \"person\" to include any company or association or body of persons, whether incorporated or not."}
+{"id": "test-00015", "prediction": ""}
+{"id": "test-00019", "prediction": ""}
+{"id": "test-00030", "prediction": "Section 198; this section pertains to a public servant who negligently omits to protect against an offence they are legally bound to protect."}
+{"id": "test-00029", "prediction": "Section 21; this section of the IPC defined \"judge\" as part of the broader definition of a \"public servant.\""}
+{"id": "test-00033", "prediction": "Section 210; it pertains to the act of giving false information with the intent that a public servant uses it as an occasion for exercising unlawful power or authority."}
+{"id": "test-00034", "prediction": "Section 21.\n\nSection 21 of the IPC defined \"public servant,\" which is now covered under Section 2(32) of the BNS."}
+{"id": "test-00032", "prediction": "Section 3 of the Indian Evidence Act, 1872.\n\nThe definition of \"document\" was previously contained in Section 3 of the Indian Evidence Act, 1872, as the Indian Penal Code did not have a dedicated section defining the term."}
+{"id": "test-00036", "prediction": "Section 29; it defined \"document\" as any matter expressed or described upon any substance by means of letters, figures or marks."}
+{"id": "test-00021", "prediction": "Section 40; it defined an offence as any act or omission punishable by the Code or by any special or local law."}
+{"id": "test-00038", "prediction": "Section 40; it defined an \"offence\" as an act or omission punishable under the Code or any special or local law."}
+{"id": "test-00022", "prediction": "Section 49; this section deals with the use of a word or sign as a threat."}
+{"id": "test-00039", "prediction": "Section 34; it dealt with acts done by several persons in furtherance of a common intention."}
+{"id": "test-00040", "prediction": "Section 2(11); this section defines the term \"fraudulently,\" which was previously defined under Section 7 of the IPC."}
+{"id": "test-00023", "prediction": "Section 16.\n\nIt provides that no act is an offence if it is done in good faith and in pursuance of a judgment or order of a Court of Justice for the purpose of executing such order."}
+{"id": "test-00041", "prediction": "Section 2(11) of the Bharatiya Nyaya Sanhita (BNS); it provides that property is deemed to be in the possession of a person if it is in the possession of their wife, clerk, or servant."}
+{"id": "test-00026", "prediction": "Section 40; it defined an \"offence\" as any act made punishable by the Indian Penal Code or any special or local law."}
+{"id": "test-00043", "prediction": "Section 34; it establishes that when a criminal act is done by several persons in furtherance of a common intention, each of those persons is held liable as if they had committed the act alone."}
+{"id": "test-00044", "prediction": "Section 3; it stipulates that when an act is defined as an offence by reason of it being done with a criminal knowledge or intention, it shall be sufficient to prove that the act was done with such knowledge or intention."}
+{"id": "test-00045", "prediction": "Section 20.\n\nSection 20 of the Indian Penal Code defined \"Court of Justice,\" which corresponds to the definition of \"Court\" provided in Section 3(7) of the Bharatiya Nyaya Sanhita."}
+{"id": "test-00042", "prediction": "Section 2; IPC Section 32 is a definition of \"words\" rather than a punishable offence, and it is now incorporated into the consolidated definitions under Section 2 of the BNS."}
+{"id": "test-00047", "prediction": "Section 3(5), which states that when a criminal act is done by several persons concurrently, each person may be charged with and convicted of different offences."}
+{"id": "test-00048", "prediction": "Section 53. Section 53 of the Indian Penal Code prescribed the various types of punishments that could be awarded, which is now covered under Section 4 of the Bharatiya Nyaya Sanhita."}
+{"id": "test-00046", "prediction": "Section 8; it defines \"gender\" to include both the masculine and feminine genders."}
+{"id": "test-00035", "prediction": "Section 3, Indian Evidence Act, 1872.\n\nThe Indian Penal Code did not contain a definition for \"document,\" as it relied on the definition provided under Section 3 of the Indian Evidence Act, 1872."}
+{"id": "test-00052", "prediction": "Section 64; it prescribes the punishment for rape, corresponding to the former Section 64 of the IPC."}
+{"id": "test-00050", "prediction": "Section 53.\n\nSection 53 of the IPC specified the types of punishments that could be awarded by a court, a provision now expanded in Section 7 of the BNS to include community service."}
+{"id": "test-00037", "prediction": "Sections 319 and 320.\n\nIt consolidates the separate definitions of \"hurt\" and \"grievous hurt\" from the IPC into a single general definition of \"harm.\""}
+{"id": "test-00049", "prediction": "Section 4; it stipulates that for the purpose of calculating fractions of terms of imprisonment, imprisonment for life shall be reckoned as equivalent to imprisonment for twenty years."}
+{"id": "test-00025", "prediction": "None; the Indian Penal Code did not contain a specific definition for \"Government,\" as it was generally governed by the General Clauses Act."}
+{"id": "test-00053", "prediction": "Section 53. Section 53 of the IPC prescribed the types of punishments, including imprisonment, which is now specified under Section 8(3) of the BNS."}
+{"id": "test-00057", "prediction": "Section 204, which penalizes pretending to hold a public office by wearing a specific garb or carrying a token used by a public servant."}
+{"id": "test-00058", "prediction": "Section 22; it penalizes a public servant who communicates confidential information they were bound to keep secret."}
+{"id": "test-00055", "prediction": "Section 8(4) of the BNS.\n\nIf an offence is punishable with a fine only, the court may award imprisonment for the term specified for that offence or up to two months if no such term is specified, in case of default of payment."}
+{"id": "test-00059", "prediction": "Section 4; this section lists solitary confinement as one of the punishments a court may award and specifies the legal limits and durations for its imposition."}
+{"id": "test-00031", "prediction": "Section 270; this section of the Bharatiya Nyaya Sanhita (BNS) now covers the offence of public nuisance, replacing the provisions previously found in the IPC."}
+{"id": "test-00060", "prediction": "Section 73. It prescribes that solitary confinement cannot exceed fourteen days in any one instance and cannot exceed one month in total throughout the term of imprisonment."}
+{"id": "test-00051", "prediction": "Section 63, BNS.\n\nThis section defines and prescribes punishment for the offence of rape, which was previously covered under Section 375 of the IPC."}
+{"id": "test-00061", "prediction": "Section 8. It provides for enhanced punishment for a person who commits certain offences after having been previously convicted of similar offences."}
+{"id": "test-00066", "prediction": "Section 21; it states that nothing is an offence which is done by accident or misfortune, without any criminal intention or knowledge, while performing a lawful act in a lawful manner with proper care and caution."}
+{"id": "test-00067", "prediction": "Section 21. This section provides that an act is not an offence if it is done to prevent a greater harm, provided it is done without criminal intention and with reasonable apprehension of the danger."}
+{"id": "test-00069", "prediction": "Section 20.\n\nAn act by a child above seven and under twelve years of age is not an offence if the child has not attained sufficient maturity of understanding to judge the nature and consequences of their conduct."}
+{"id": "test-00068", "prediction": "Section 18.\n\nSection 18 of the Indian Penal Code provided that the punishment of an offender convicted by a Court-martial may be mentioned in charge-sheets and the sentence may be executed."}
+{"id": "test-00071", "prediction": "Section 85; it exempts a person from criminal liability for an act committed while incapable of knowing the nature of the act due to intoxication caused without their knowledge or against their will."}
+{"id": "test-00070", "prediction": "Section 84. This section exempts a person from criminal liability if they committed an act while incapable of knowing its nature or wrongfulness due to unsoundness of mind."}
+{"id": "test-00073", "prediction": "Section 21; it provides that an act done by a person who is bound, or who by mistake of fact believes themselves to be bound, by law, is not an offence."}
+{"id": "test-00072", "prediction": "Sections 191 and 193.\n\nThese sections defined the offense of giving false evidence and prescribed the corresponding punishment, respectively."}
+{"id": "test-00074", "prediction": "Section 339; this section defined wrongful restraint as voluntarily obstructing any person so as to prevent them from proceeding in any direction in which they have a right to proceed."}
+{"id": "test-00076", "prediction": "Section 26; it defines consent and specifies the circumstances under which it is not considered valid, mirroring the provisions of Section 90 of the IPC."}
+{"id": "test-00077", "prediction": "Section 441. It defined criminal trespass, which is the offense now covered under Section 29 of the Bharatiya Nyaya Sanhita."}
+{"id": "test-00054", "prediction": "Not Applicable; there is no Section 66 in the IPC, and if you are referring to Section 66 of the Information Technology Act, 2000, it remains unchanged as the BNS only replaces the IPC."}
+{"id": "test-00056", "prediction": ""}
+{"id": "test-00080", "prediction": "Section 37; this section provides that the right of private defense is not available to a person who creates a dangerous situation to provoke another person to exercise their right of private defense."}
+{"id": "test-00075", "prediction": "Section 93.\n\nThis section pertains to acts done in good faith for the benefit of a child or a person of unsound mind."}
+{"id": "test-00081", "prediction": "Section 115(2), which prescribes the punishment for voluntarily causing hurt, defined as causing bodily pain, disease, or infirmity to any person."}
+{"id": "test-00082", "prediction": "Section 34; it provides that nothing is an offence which is done in the exercise of the right of private defence."}
+{"id": "test-00083", "prediction": "Section 35; it provides that every person has a right to defend their own body, the body of any other person, as well as their own property or the property of another, against specified offenses."}
+{"id": "test-00063", "prediction": "Section 34. \n\nNothing is an offence which is done by a judge when acting judicially."}
+{"id": "test-00086", "prediction": "Section 38; this section specifies the circumstances under which the right of private defence of the body extends to causing death."}
+{"id": "test-00065", "prediction": "Section 14; it exempts from criminal liability any act done in good faith by a person who is justified by law or who, by reason of a mistake of fact, believes themselves to be justified by law."}
+{"id": "test-00064", "prediction": "Section 16; this section provides immunity for acts performed by a person who, by reason of a mistake of fact, believes themselves justified by law in doing such an act."}
+{"id": "test-00084", "prediction": "Section 97.\n\nIPC Section 97 provided the right of private defence of the body and property, which is now covered under Section 36 of the BNS."}
+{"id": "test-00085", "prediction": "Section 84.\n\nThis section provides the legal defense of insanity, stating that an act is not an offense if the person, at the time of the act, was unable to understand its nature or that it was wrong due to unsoundness of mind."}
+{"id": "test-00090", "prediction": "Section 38. This section outlines the limits of the right of private defense, specifying that causing death is not justified if there was time to have recourse to the protection of public authorities."}
+{"id": "test-00091", "prediction": "Section 37; it specifies that the right of private defence of property commences when there is a reasonable apprehension of danger to that property and continues as long as such apprehension continues."}
+{"id": "test-00062", "prediction": "Section 82.\n\nIt provided that nothing is an offence which is done by a child under seven years of age."}
+{"id": "test-00092", "prediction": "Section 44. This section provides that the right of private defence extends to causing death even if there is a risk of harm to an innocent person, provided that the risk of harm to such person is outweighed by the harm to be averted."}
+{"id": "test-00094", "prediction": "Section 45.\n\nSection 45 of the Bharatiya Nyaya Sanhita (BNS) defines abetment, replacing the provisions of Section 108 of the Indian Penal Code."}
+{"id": "test-00096", "prediction": "Section 113; this section dealt with the abetment of an offence punishable with death or imprisonment for life."}
+{"id": "test-00097", "prediction": "Section 305; this section dealt with the abetment of suicide of a child or a person who is insane or otherwise unable to protect themselves."}
+{"id": "test-00095", "prediction": "Section 46.\n\nSection 46 of the Bharatiya Nyaya Sanhita (BNS) defines the \"abettor,\" which corresponds to the definition previously provided under Section 108 of the IPC."}
+{"id": "test-00098", "prediction": "Section 48.\n\nThis section provides that an abettor is liable for the act committed if the act done was a probable consequence of the abetment, even if it differs from the act originally abetted."}
+{"id": "test-00100", "prediction": "Section 304A.\n\nThis section provided the punishment for causing death by doing any rash or negligent act not amounting to culpable homicide."}
+{"id": "test-00099", "prediction": "Section 50.\n\nSection 50 of the Bharatiya Nyaya Sanhita (BNS) corresponds to IPC Section 112 and deals with the abetment of a public servant to commit an offence."}
+{"id": "test-00078", "prediction": "Section 379; it prescribed the punishment for theft, which is now addressed under Section 30 of the BNS."}
+{"id": "test-00101", "prediction": "Section 62; a person who abets the commission of an offence and is present when such offence is committed is deemed to have committed the offence themselves."}
+{"id": "test-00079", "prediction": "Section 336. This section defines forgery, which incorporates the act of creating a false document or dishonestly altering one, as previously defined under Section 93 of the IPC."}
+{"id": "test-00103", "prediction": "Section 115.\n\nSection 115 of the Indian Penal Code prescribed the punishment for abetting an offence punishable with death or imprisonment for life if the offence was not committed."}
+{"id": "test-00104", "prediction": "Section 49; it penalizes anyone who abets the commission of an offence by the public or by more than ten persons."}
+{"id": "test-00107", "prediction": "Section 61. \n\nSection 61 of the Bharatiya Nyaya Sanhita (BNS) now governs the offence of criminal conspiracy, replacing Sections 120A and 120B of the IPC."}
+{"id": "test-00105", "prediction": "Section 122; it pertains to the act of intentionally inducing or causing a person to break a contract."}
+{"id": "test-00108", "prediction": "Section 61; this section of the Bharatiya Nyaya Sanhita (BNS) defines criminal conspiracy, corresponding to Section 120A of the Indian Penal Code (IPC)."}
+{"id": "test-00102", "prediction": "Section 48.\n\nThis section prescribes the punishment for a person who abets an offence punishable by death or imprisonment for life, provided the abetted act is committed."}
+{"id": "test-00109", "prediction": "Section 120B of the IPC.\n\nThis section provided the punishment for criminal conspiracy, which is now governed by Section 61(2) of the Bharatiya Nyaya Sanhita."}
+{"id": "test-00111", "prediction": "Section 375 IPC.\n\nSection 375 of the Indian Penal Code defined the offense of rape, which is now covered under Section 63 of the Bharatiya Nyaya Sanhita."}
+{"id": "test-00087", "prediction": "Section 340; this section defines wrongful confinement as the restraint of a person within certain circumscribed limits."}
+{"id": "test-00106", "prediction": "Section 198.\n\nThis section penalizes a public servant who knowingly disregards a direction of law or omits to perform a legal duty they are bound to do, with the intent to cause injury to any person."}
+{"id": "test-00088", "prediction": "Section 1.\n\nSection 1 of the BNS governs the short title, commencement, and application of the law across India, replacing the jurisdictional scope previously defined in Section 102 of the IPC."}
+{"id": "test-00116", "prediction": "Section 312; this section prescribes the punishment for voluntarily causing a miscarriage of a woman with or without her consent."}
+{"id": "test-00093", "prediction": "Section 45.\n\nSection 45 of the Bharatiya Nyaya Sanhita defines abetment as the act of instigating a person to commit an offence, engaging in a conspiracy to do so, or intentionally aiding the commission of such an act."}
+{"id": "test-00110", "prediction": "Section 309.\n\nThis section prescribed punishment for the attempt to commit suicide, a provision which BNS Section 62 has narrowed to specifically target attempts made to compel a public servant to perform or omit an official act."}
+{"id": "test-00117", "prediction": "Section 64.\n\nThis section prescribes the punishment for rape, with subsection (2)(a) providing for enhanced penalties when the offense is committed by a person in authority, such as a police officer or a public servant."}
+{"id": "test-00118", "prediction": "Section 70(1).\n\nThis section prescribes the punishment for gang rape, where a woman is raped by one or more persons acting in concert."}
+{"id": "test-00119", "prediction": "Section 70(2) of the Bharatiya Nyaya Sanhita (BNS).\n\nThis section prescribes the punishment for the gang rape of a girl under eighteen years of age, encompassing the offence previously categorized under Section 376DB of the IPC."}
+{"id": "test-00120", "prediction": "Section 64(2) of the BNS; it prescribes the punishment for a person who is convicted of the offence of rape for a second or subsequent time."}
+{"id": "test-00122", "prediction": "Section 264; it penalizes the printing or publishing of any matter relating to court proceedings without the prior permission of the court if such act is intended to interfere with the due course of justice."}
+{"id": "test-00123", "prediction": "Section 74; it pertains to assault or criminal force to a woman with the intent to outrage her modesty."}
+{"id": "test-00124", "prediction": "Section 75.\n\nSection 75 of the Bharatiya Nyaya Sanhita (BNS) replaces Section 354A of the IPC and deals with the punishment for sexual harassment."}
+{"id": "test-00125", "prediction": "Section 76 of the Bharatiya Nyaya Sanhita (BNS).\n\nThis section corresponds to the offence of assault or use of criminal force to a woman with the intent to disrobe."}
+{"id": "test-00126", "prediction": "Section 66; it defines and prescribes the punishment for voyeurism, corresponding to Section 354C of the Indian Penal Code."}
+{"id": "test-00128", "prediction": "Section 79; it prescribes the punishment for words, gestures, or acts intended to insult the modesty of a woman."}
+{"id": "test-00127", "prediction": "Section 354D. \n\nSection 354D of the Indian Penal Code defined and penalized the offense of stalking, which is now covered under Section 78 of the Bharatiya Nyaya Sanhita."}
+{"id": "test-00112", "prediction": "Section 64; it prescribes the punishment for a person who commits the offense of rape."}
+{"id": "test-00113", "prediction": "Section 325. It prescribed the punishment for voluntarily causing grievous hurt."}
+{"id": "test-00130", "prediction": "Section 69; it penalizes sexual intercourse by a man who deceitfully induces a woman to believe that he is married to her or promises to marry her."}
+{"id": "test-00131", "prediction": "Section 191.\n\nSection 191 of the IPC defined the offense of giving false evidence, which is now covered under Section 82(1) of the BNS."}
+{"id": "test-00133", "prediction": "Section 82.\n\nThis section penalizes anyone who fraudulently undergoes a marriage ceremony without a lawful marriage by concealing a material circumstance that would render the marriage void or voidable."}
+{"id": "test-00132", "prediction": "Section 82; this section covers both bigamy and the act of marrying another person while concealing a previous marriage."}
+{"id": "test-00134", "prediction": "Section 96; it penalizes whoever entices, takes away, or detains a married woman with criminal intent."}
+{"id": "test-00114", "prediction": "Section 304A.\n\nSection 304A of the IPC dealt with causing death by negligence, which BNS Section 65 has now expanded to include a specific, more severe penalty for hit-and-run cases under subsection (2)."}
+{"id": "test-00135", "prediction": "Section 498A; this section of the Indian Penal Code dealt with cruelty by the husband or any relative of the husband toward a married woman."}
+{"id": "test-00136", "prediction": "Section 140 and Section 141; Section 140 pertains to kidnapping or abducting in order to murder or cause death or hurt, while Section 141 pertains to kidnapping or abducting for ransom."}
+{"id": "test-00115", "prediction": "Section 124\n\nThis section prescribes the punishment for voluntarily causing grievous hurt by dangerous weapons or means, specifically including cases that result in the victim being in a persistent vegetative state."}
+{"id": "test-00141", "prediction": "Section 360; it prescribed the punishment for kidnapping or abducting a person with the intention that the person shall be murdered."}
+{"id": "test-00138", "prediction": "Section 89; it prescribes the punishment for whoever causes a miscarriage without the consent of the woman."}
+{"id": "test-00089", "prediction": ""}
+{"id": "test-00140", "prediction": "Section 93; this section prescribes the punishment for any act done with the intent to prevent a child from being born."}
+{"id": "test-00145", "prediction": "Section 360; it pertains to the offense of kidnapping from India."}
+{"id": "test-00144", "prediction": "Section 96 of the IPC; it provided that nothing is an offence which is done in the exercise of the right of private defence."}
+{"id": "test-00143", "prediction": "Section 195.\n\nSection 195 of the Bharatiya Nyaya Sanhita (BNS) now governs the offence of concealment of birth by secret disposal of a dead body."}
+{"id": "test-00142", "prediction": "Section 337.\n\nThis section deals with causing a rash or negligent act that endangers human life or is likely to cause hurt to another person."}
+{"id": "test-00139", "prediction": "Section 360; this section of the IPC prescribed the punishment for kidnapping, abducting, or inducing any person to leave India."}
+{"id": "test-00146", "prediction": "Section 143. This section prescribes punishment for the trafficking of persons, which includes selling or buying minors for the purpose of exploitation, such as prostitution."}
+{"id": "test-00147", "prediction": "Section 100; it specifies the circumstances under which the right of private defence of the body extends to causing the death of the assailant."}
+{"id": "test-00150", "prediction": "Section 101; this section stipulates that if a person causes the death of someone other than the person they intended to kill, the act shall be treated as if the intended person had been killed."}
+{"id": "test-00151", "prediction": "Section 103; it prescribes the punishment for murder, which may be death or imprisonment for life, and a fine."}
+{"id": "test-00121", "prediction": "Section 228.\n\nSection 228 of the IPC penalized the disclosure of information by a public servant who was bound by law to keep such information secret."}
+{"id": "test-00153", "prediction": "Section 105; it prescribes the punishment for culpable homicide that does not amount to murder, providing for imprisonment for life or a term up to ten years and a fine."}
+{"id": "test-00154", "prediction": "Section 106.\n\nSection 106 of the BNS replaces Section 304A of the IPC, dealing with causing death by any rash or negligent act not amounting to culpable homicide."}
+{"id": "test-00155", "prediction": "Section 107; it defined abetment as instigating a person to do an act, engaging in a conspiracy to commit an offense, or intentionally aiding the commission of an act."}
+{"id": "test-00148", "prediction": "Section 100. This section defines culpable homicide as causing death by doing an act with the intention of causing death, causing bodily injury likely to cause death, or with the knowledge that the act is likely to cause death."}
+{"id": "test-00149", "prediction": "Section 101.\n\nSection 101 of the Bharatiya Nyaya Sanhita defines murder, replacing the definition previously provided under Section 300 of the IPC."}
+{"id": "test-00157", "prediction": "Section 109; it prescribes the punishment for whoever commits an act with the intention or knowledge that would result in murder if the act had caused death."}
+{"id": "test-00152", "prediction": "Section 103; this section provides the general punishment for murder, as the specific distinction for life-convicts under IPC Section 303 was struck down as unconstitutional by the Supreme Court."}
+{"id": "test-00156", "prediction": "Section 304A.\n\nThis section pertains to causing death by negligence, which is now covered under Section 108 of the Bharatiya Nyaya Sanhita."}
+{"id": "test-00137", "prediction": ""}
+{"id": "test-00163", "prediction": "Section 117; it prescribes the punishment for whoever voluntarily causes grievous hurt to another person."}
+{"id": "test-00129", "prediction": "Section 82. It provided that nothing is an offence which is done by a child under seven years of age."}
+{"id": "test-00160", "prediction": "Section 323.\n\nThis section provided the punishment for voluntarily causing hurt, which is now covered under Section 115(1) of the Bharatiya Nyaya Sanhita."}
+{"id": "test-00166", "prediction": "Section 118(1). This section of the Bharatiya Nyaya Sanhita (BNS) replaces IPC Section 326, pertaining to voluntarily causing grievous hurt by dangerous weapons or means."}
+{"id": "test-00158", "prediction": "Section 308; this section of the IPC prescribed the punishment for attempting to commit culpable homicide, which is now covered under Section 110 of the BNS."}
+{"id": "test-00167", "prediction": "Section 326.\n\nThis section prescribes the punishment for voluntarily causing grievous hurt by dangerous weapons or means."}
+{"id": "test-00168", "prediction": "Section 117(3) BNS.\n\nThis section deals with voluntarily causing grievous hurt with the intent to cause permanent or partial disablement or to extinguish or taint a part of the body."}
+{"id": "test-00170", "prediction": "Section 304A; it prescribes the punishment for causing death by a rash or negligent act not amounting to culpable homicide."}
+{"id": "test-00169", "prediction": "Section 329.\n\nThis section dealt with voluntarily causing hurt to extort property, or to constrain a person to an illegal act."}
+{"id": "test-00172", "prediction": "Section 121; it prescribes the punishment for waging war against the Government of India or attempting to wage such war."}
+{"id": "test-00171", "prediction": "Section 121.\n\nThis section prescribes the punishment for voluntarily causing hurt to a public servant to deter them from discharging their official duty."}
+{"id": "test-00175", "prediction": "Section 124 of the BNS.\n\nThis section pertains to causing hurt by means of poison or any stupefying or unwholesome drug with the intent to commit an offence."}
+{"id": "test-00174", "prediction": "Section 121. \n\nThis section prescribes the punishment for voluntarily causing hurt or grievous hurt when the act is committed under sudden and grave provocation."}
+{"id": "test-00176", "prediction": "Section 124(1) of the Bharatiya Nyaya Sanhita (BNS) applies to the offence of voluntarily causing grievous hurt by the use of acid or any corrosive substance."}
+{"id": "test-00173", "prediction": "Section 115. This section prescribes the punishment for whoever voluntarily causes hurt to another person."}
+{"id": "test-00177", "prediction": "Section 124.\n\nThis section prescribes the punishment for voluntarily causing grievous hurt by using acid or throwing/attempting to throw acid with the intention of causing such hurt."}
+{"id": "test-00178", "prediction": "Section 125; it penalizes any rash or negligent act that endangers the life or personal safety of others."}
+{"id": "test-00181", "prediction": "Section 238; it prescribes the punishment for fraudulently removing or concealing a document or thing with the intent to prevent its use as evidence in a judicial proceeding."}
+{"id": "test-00180", "prediction": "Section 126(2)\n\nSection 126(2) of the Bharatiya Nyaya Sanhita prescribes the punishment for wrongful restraint, replacing Section 341 of the IPC."}
+{"id": "test-00179", "prediction": "Section 121.\n\nThis section of the Bharatiya Nyaya Sanhita (BNS) replaces Section 339 of the IPC, dealing with voluntarily causing hurt to a person to prevent them from guarding themselves from harm."}
+{"id": "test-00184", "prediction": "Section 127(2) of the BNS; this section prescribes the punishment for wrongfully confining a person for forty-eight hours or more."}
+{"id": "test-00182", "prediction": "Section 340.\n\nSection 340 of the Indian Penal Code prescribed the punishment for wrongful confinement, which is now covered under Section 127(2) of the Bharatiya Nyaya Sanhita."}
+{"id": "test-00183", "prediction": "Section 127(2) of the BNS; it prescribes the punishment for wrongfully confining a person for three or more days."}
+{"id": "test-00164", "prediction": "Section 326; it prescribed the punishment for voluntarily causing grievous hurt by dangerous weapons or means."}
+{"id": "test-00162", "prediction": "Section 325; it prescribed the punishment for voluntarily causing grievous hurt, which is now addressed under Section 116 of the BNS."}
+{"id": "test-00161", "prediction": "Section 115(2) BNS.\n\nThis section prescribes the punishment for voluntarily causing hurt, replacing the provisions previously found under Section 323 of the IPC."}
+{"id": "test-00185", "prediction": "Section 340; it prescribed the punishment for wrongful confinement used to extort property, wrongfully retain property, or wrongfully detain a person's liberty."}
+{"id": "test-00165", "prediction": "Section 115(2) of the Bharatiya Nyaya Sanhita, 2023; it pertains to voluntarily causing hurt by using weapons or means which are likely to cause death."}
+{"id": "test-00186", "prediction": "Section 127(3), which prescribes punishment for whoever wrongfully confines any person in secret or for a period extending to three years or more."}
+{"id": "test-00187", "prediction": "Section 127(3) of the BNS.\n\nThis section prescribes the punishment for wrongful confinement used as a means to extort property or with the intent to extort."}
+{"id": "test-00190", "prediction": "Section 329; this section of the Bharatiya Nyaya Sanhita (BNS) defines and punishes criminal trespass, replacing Section 350 of the IPC."}
+{"id": "test-00191", "prediction": "Section 360; it prescribed the punishment for kidnapping a person out of India."}
+{"id": "test-00194", "prediction": "Section 131; This section penalizes using assault or criminal force with the intent to dishonour a person, provided the act is not committed under grave and sudden provocation."}
+{"id": "test-00192", "prediction": "Section 115.\n\nIt dealt with the punishment for abetting an offense punishable with death or imprisonment for life, provided the act abetted was not committed."}
+{"id": "test-00195", "prediction": "Section 360; this section deals with the offence of kidnapping a person from India."}
+{"id": "test-00198", "prediction": "Section 131; this section defines assault, corresponding to Section 359 of the IPC."}
+{"id": "test-00196", "prediction": "Section 365; it pertains to the act of kidnapping or abducting a person with the intent that such person shall be secretly and improperly confined."}
+{"id": "test-00197", "prediction": "Section 131; this section prescribes the punishment for assault or criminal force, providing for a reduced penalty if the act is committed on grave and sudden provocation."}
+{"id": "test-00193", "prediction": "Section 221; it prescribes the punishment for voluntarily obstructing a public servant in the discharge of their public functions through assault or criminal force."}
+{"id": "test-00199", "prediction": "Section 363; this section prescribed the punishment for kidnapping from India or from lawful guardianship, which is now detailed under Section 137(2) of the BNS."}
+{"id": "test-00202", "prediction": "Section 140; it pertains to kidnapping or abducting a person with the intention of causing their death, imprisonment, or grievous hurt."}
+{"id": "test-00201", "prediction": "Section 366.\n\nSection 366 of the Indian Penal Code dealt with kidnapping or abducting a woman to compel her to marry or to cause her to be married to another person, which is now covered under Section 139 of the Bharatiya Nyaya Sanhita."}
+{"id": "test-00189", "prediction": "Section 128.\n\nThis section pertains to wrongful confinement intended to extort a confession or compel the restoration of property."}
+{"id": "test-00203", "prediction": "Section 364A; this section of the IPC prescribed the punishment for kidnapping or abducting a person for the purpose of obtaining ransom."}
+{"id": "test-00159", "prediction": "Section 118(1) of the BNS.\n\nThis section pertains to voluntarily causing hurt by dangerous weapons or means with the intent to cause wrongful death."}
+{"id": "test-00205", "prediction": "Section 140; it prescribes the punishment for kidnapping or abducting a person with the intent to subject them to slavery, forced labor, or to cause them grievous hurt."}
+{"id": "test-00204", "prediction": "Section 142; it prescribes punishment for kidnapping or abducting a person with the intent to secretly and wrongfully confine them."}
+{"id": "test-00208", "prediction": "Section 143; it prescribes the punishment for trafficking of persons, including the recruitment, transportation, or harboring of individuals for the purpose of exploitation."}
+{"id": "test-00206", "prediction": "Section 361. This section of the IPC defined kidnapping from lawful guardianship, which is now covered under Section 141 of the BNS."}
+{"id": "test-00209", "prediction": "Section 143(2) of the BNS; it prescribes the punishment for any person who exploits a person who has been trafficked."}
+{"id": "test-00212", "prediction": "Section 147; it prescribes the punishment for waging, attempting to wage, or abetting the waging of war against the Government of India."}
+{"id": "test-00210", "prediction": "Section 364; it prescribed the punishment for kidnapping or abducting a person with the intent that such person may be murdered."}
+{"id": "test-00214", "prediction": "Section 62; it deals with the abetment of an offence punishable with death or life imprisonment by a person who is ignorant or deceived regarding the nature of the act."}
+{"id": "test-00207", "prediction": "Section 360.\n\nThis section prescribes the punishment for kidnapping or abducting a person with the intent to subject them to forced labour or slavery."}
+{"id": "test-00215", "prediction": "Section 149; it penalizes the concealment of a design to wage war against the Government of India with the intent to facilitate such a design."}
+{"id": "test-00213", "prediction": "Section 148 of the BNS; it prescribes the punishment for conspiring to commit offences declared to be offences against the State, specifically those related to waging war against the Government of India."}
+{"id": "test-00216", "prediction": "Section 146: It prescribes punishment for assaulting or using criminal force against the President of India or a Governor to compel or restrain them from exercising any lawful power."}
+{"id": "test-00219", "prediction": "Section 305; it prescribes the punishment for abetting the suicide of a child, an insane person, or a person with a mental illness."}
+{"id": "test-00218", "prediction": "Section 115.\n\nSection 115 of the IPC prescribed the punishment for abetting an offence punishable with death or life imprisonment if the offence was not committed."}
+{"id": "test-00221", "prediction": "Section 340; it prescribed the punishment for the act of wrongful confinement."}
+{"id": "test-00211", "prediction": "Section 143. This section penalizes the trafficking of persons for the purpose of exploitation, which explicitly includes forced labour."}
+{"id": "test-00222", "prediction": "Section 150; this section of the Bharatiya Nyaya Sanhita (BNS) replaces Section 130 of the IPC and deals with the offence of armed rebellion."}
+{"id": "test-00223", "prediction": "Section 62; this section of the Bharatiya Nyaya Sanhita (BNS) replaces Section 131 of the IPC and pertains to the abetment of a public servant to commit an offence."}
+{"id": "test-00200", "prediction": "Section 328.\n\nIPC Section 328 dealt with causing hurt by means of poison or any stupefying or intoxicating drug with the intent to commit an offence."}
+{"id": "test-00224", "prediction": "Section 62; it prescribes the punishment for abetting a public servant to commit an offence, corresponding to Section 132 of the IPC."}
+{"id": "test-00217", "prediction": "Section 144 of the BNSS.\n\nSection 125 was a provision of the CrPC (not the IPC) regarding maintenance, and it is now replaced by Section 144 of the Bharatiya Nagarik Suraksha Sanhita (BNSS)."}
+{"id": "test-00188", "prediction": "IPC Sections 339 and 341; BNS Section 127 (Wrongful Restraint) corresponds to the definition provided in IPC Section 339 and the punishment prescribed in IPC Section 341."}
+{"id": "test-00225", "prediction": "Section 166; it penalized a public servant who knowingly disobeyed a law or direction with the intent to cause injury to any person."}
+{"id": "test-00228", "prediction": "Section 198; this section penalizes a public servant who neglects to employ their best endeavours to prevent the commission of an offence."}
+{"id": "test-00230", "prediction": "Section 158. \n\nIt pertains to the concealment of a design to wage war against the Government of India."}
+{"id": "test-00233", "prediction": "Section 166; it penalized a public servant who knowingly disobeyed a direction of law with the intent to cause injury to any person or to save any person from punishment."}
+{"id": "test-00232", "prediction": "Section 190; this section replaces IPC Section 140 and pertains to being armed with a deadly weapon or wearing specific attire with the intent to commit a riot."}
+{"id": "test-00226", "prediction": "Section 348; it dealt with voluntarily causing hurt to extort property or with the intent to commit a crime."}
+{"id": "test-00236", "prediction": "Section 471; it prescribed the punishment for using as genuine a forged document or electronic record."}
+{"id": "test-00234", "prediction": "Section 171. \n\nSection 171 of the Bharatiya Nyaya Sanhita (BNS) replaces Section 171B of the IPC, penalizing the promotion of hatred or enmity between classes of citizens during an election."}
+{"id": "test-00235", "prediction": "Section 173; this section prescribes punishment for anyone who voluntarily interferes with the free exercise of any electoral right by using threats, violence, or fraudulent inducements."}
+{"id": "test-00238", "prediction": "Section 170; this section prescribes the punishment for anyone who contests an election by employing corrupt practices."}
+{"id": "test-00240", "prediction": "Section 177; this section prescribes the punishment for making illegal payments in connection with an election."}
+{"id": "test-00229", "prediction": "Section 14.\n\nThis section corresponds to IPC Section 137, stating that an act which causes death or hurt, but without the intention to cause death, shall be punished according to the nature of the resulting injury."}
+{"id": "test-00239", "prediction": "Section 193.\n\nSection 193 of the IPC prescribed the punishment for giving false evidence in a judicial proceeding, which is now covered under Section 175 of the BNS."}
+{"id": "test-00242", "prediction": "Section 182.\n\nSection 182 of the IPC provided punishment for giving false information with the intent to cause a public servant to use their lawful power to the injury of another person."}
+{"id": "test-00245", "prediction": "Section 325(4) of the BNS; this section replaces IPC Section 263 and pertains to mischief caused by killing or maiming animals of another person."}
+{"id": "test-00244", "prediction": "Section 225; it prescribes the punishment for using a government stamp as genuine while knowing that it has already been used once."}
+{"id": "test-00247", "prediction": "Section 178; it prescribes punishment for any person employed in a mint who intentionally causes any coin to be of a weight or composition different from that fixed by law."}
+{"id": "test-00246", "prediction": "Section 227; it prohibits the making, selling, or hiring of fictitious stamps."}
+{"id": "test-00248", "prediction": "Section 212; this section pertains to the offense of selling adulterated food, drink, wine, or medicine."}
+{"id": "test-00241", "prediction": "Section 313.\n\nThis section pertains to the offense of causing a miscarriage without the woman's consent, provided it is not done in good faith to save her life."}
+{"id": "test-00227", "prediction": ""}
+{"id": "test-00237", "prediction": "Section 7, Prevention of Corruption Act, 1988: Bribery is governed by this special act rather than the BNS, and this section punishes public servants who accept an undue advantage to perform their public duty improperly."}
+{"id": "test-00243", "prediction": "Section 176.\n\nBNS Section 183, which deals with the wilful omission to produce a document or electronic record, was previously covered under Section 176 of the IPC."}
+{"id": "test-00249", "prediction": "Section 189; this section of the Bharatiya Nyaya Sanhita defines \"unlawful assembly,\" replacing the definition previously provided under Section 141 of the IPC."}
+{"id": "test-00254", "prediction": "Section 191; it penalizes the act of hiring, or conniving at the hiring of, persons to join an unlawful assembly."}
+{"id": "test-00252", "prediction": "Section 191(3), BNS; this section prescribes the punishment for anyone who is a member of an unlawful assembly and is armed with a deadly weapon."}
+{"id": "test-00251", "prediction": "Section 143; this section of the Indian Penal Code prescribed the punishment for joining an unlawful assembly."}
+{"id": "test-00250", "prediction": "Section 191(2) of the BNS; this section prescribes the punishment for joining an unlawful assembly while armed with a deadly weapon or instruments capable of causing death or grievous hurt."}
+{"id": "test-00256", "prediction": "Section 192; this section prescribes punishment for anyone who hires, employs, or pays another person to join an unlawful assembly or riot, or to go armed to such an assembly."}
+{"id": "test-00255", "prediction": "Section 191; it prescribes the punishment for anyone who harbours or employs persons hired for the purpose of forming an unlawful assembly."}
+{"id": "test-00220", "prediction": "Section 128; The BNS introduced this section to penalize the wrongful conferring of benefits from government contracts or licenses, as the IPC did not contain a Section 128."}
+{"id": "test-00259", "prediction": "Section 147; it prescribed the punishment for rioting, which is now covered under Section 191(2) of the Bharatiya Nyaya Sanhita."}
+{"id": "test-00257", "prediction": "Section 143; it prescribed the punishment for being a member of an unlawful assembly."}
+{"id": "test-00260", "prediction": "Section 148; this section prescribes the punishment for rioting while being armed with a deadly weapon."}
+{"id": "test-00261", "prediction": "Section 192. \n\nIt defines the offence of fabricating false evidence with the intent to procure a conviction or cause a person to be parted with property."}
+{"id": "test-00266", "prediction": "Section 194; it prescribes the punishment for two or more people fighting in a public place and disturbing the public peace."}
+{"id": "test-00265", "prediction": "Section 304A. This section dealt with causing death by negligence."}
+{"id": "test-00264", "prediction": "Section 198; it stipulates that an agent of an owner or occupier of land or property is liable if a riot is committed for the benefit of that owner or occupier and the agent commanded, abetted, or employed anyone to commit the riot."}
+{"id": "test-00253", "prediction": "Section 190.\n\nThis section prescribes the punishment for being a member of an unlawful assembly, which includes those who knowingly join or continue in such an assembly after it has been commanded to disperse."}
+{"id": "test-00267", "prediction": "Section 323; this section of the IPC prescribed the punishment for voluntarily causing hurt, which is now addressed under Section 195(1) of the BNS."}
+{"id": "test-00269", "prediction": "Section 196. This section penalizes promoting enmity between different groups on grounds of religion, race, place of birth, residence, language, etc., and doing acts prejudicial to the maintenance of harmony."}
+{"id": "test-00268", "prediction": "Section 304A; this section prescribed the punishment for causing death by a rash or negligent act not amounting to culpable homicide."}
+{"id": "test-00270", "prediction": "Section 197; this section pertains to imputations as to national honour in respect of the Republic, corresponding to Section 153B of the IPC."}
+{"id": "test-00272", "prediction": "Section 198; it penalizes a public servant who knowingly disobeys a direction of the law with the intent to cause injury to any person."}
+{"id": "test-00262", "prediction": "Section 173 of the BNSS.\n\nSection 154 of the CrPC (which is often mistakenly cited as IPC) governs the registration of an FIR and has been replaced by Section 173 of the Bharatiya Nagarik Suraksha Sanhita (BNSS)."}
+{"id": "test-00271", "prediction": "Section 198.\n\nSection 198 of the IPC dealt with the offense of using a certificate known to be false as true, which is now covered by Section 198 of the BNS."}
+{"id": "test-00277", "prediction": "Section 198; it prescribes the punishment for pretending to be a public servant or pretending to exercise an authority which such person does not possess."}
+{"id": "test-00275", "prediction": "Section 198; this section pertains to a public servant framing an incorrect document with the intent to cause injury to another person."}
+{"id": "test-00276", "prediction": "Section 205; it penalizes a public servant who unlawfully buys or bids for any property which they have the authority to dispose of or which they are tasked to investigate."}
+{"id": "test-00263", "prediction": "Section 160.\n\nSection 160 of the BNS is the equivalent provision to Section 155 of the IPC, pertaining to the obstruction of the execution of the Act or the exercise of power by a public servant."}
+{"id": "test-00279", "prediction": "Section 206; it pertains to the intentional omission to give notice or to appear in court."}
+{"id": "test-00278", "prediction": "Section 202.\n\nBNS Section 202 corresponds to IPC Section 171, dealing with the offense of making a false statement attributing an act to another person."}
+{"id": "test-00274", "prediction": "Section 228; this section prescribes the punishment for a public servant who frames or dishonestly alters a record of a court or public register with the intent to cause injury."}
+{"id": "test-00280", "prediction": "Section 268; this section prescribes punishment for anyone who prevents the service of a summons or other legal proceeding, or prevents the publication thereof."}
+{"id": "test-00273", "prediction": "Section 198.\n\nThis section of the Bharatiya Nyaya Sanhita (BNS) replaces IPC Section 166B, penalizing a public servant who knowingly disobeys a direction of law to cause injury or fails to perform a legal duty."}
+{"id": "test-00282", "prediction": "Section 209; it prescribes the punishment for non-attendance in obedience to an order from a public servant."}
+{"id": "test-00285", "prediction": "Section 201.\n\nThis section prescribed the punishment for causing evidence of an offence to disappear or providing false information to screen an offender from legal punishment."}
+{"id": "test-00281", "prediction": "Section 166; it pertains to a public servant disobeying a direction of law with the intent to save a person from punishment or stifle a crime."}
+{"id": "test-00283", "prediction": "Section 208. \n\nSection 208 of the Bharatiya Nyaya Sanhita replaces Section 175 of the IPC regarding the omission to produce a document or electronic record required to be produced under a summons or order."}
+{"id": "test-00258", "prediction": "Section 191; this section of the BNS corresponds to the offence of rioting previously defined under Section 146 of the IPC."}
+{"id": "test-00287", "prediction": "Section 211; it penalizes the refusal to answer a public servant authorized to question or the refusal to answer such questions truthfully."}
+{"id": "test-00286", "prediction": "Section 238; this section pertains to the act of knowingly concealing or destroying evidence of an offence by someone concerned in or privy to that offence."}
+{"id": "test-00290", "prediction": "Section 217; it penalizes giving false information to a public servant with the intent to cause that public servant to use their lawful power to the injury of another person."}
+{"id": "test-00288", "prediction": "Section 217; it penalizes the act of providing false information with the intent to cause a public servant to use their lawful power to the injury of another person."}
+{"id": "test-00291", "prediction": "Section 221; it penalizes anyone who voluntarily obstructs a public servant from taking property under the lawful authority of such servant."}
+{"id": "test-00284", "prediction": "Section 203; it dealt with the dishonest concealment or destruction of evidence to prevent its production in a court of justice."}
+{"id": "test-00292", "prediction": "Section 223; it prescribes punishment for anyone who obstructs the sale of property offered for sale by the authority of a public servant."}
+{"id": "test-00293", "prediction": "Section 251; this section of the BNS corresponds to IPC Section 185 and penalizes a public servant who fabricates false evidence with the intent to save themselves or another person from punishment or injury."}
+{"id": "test-00294", "prediction": "Section 221; it penalizes anyone who voluntarily obstructs any public servant in the discharge of their public functions."}
+{"id": "test-00295", "prediction": "Section 214; it pertains to providing false information with the intent to cause a public servant to do an act detrimental to another person."}
+{"id": "test-00231", "prediction": "Section 45.\n\nThis section provides for enhanced punishment when an offense is made more serious by the specific circumstances or acts associated with the crime."}
+{"id": "test-00289", "prediction": "Section 212.\n\nIt pertains to the offence of making a false statement in a declaration justly made by a public servant or a person holding public office."}
+{"id": "test-00298", "prediction": "Section 231.\n\nSection 231 of the BNS corresponds to the offence of threatening an individual to protect them from punishment for giving false evidence."}
+{"id": "test-00301", "prediction": "Section 229, which prescribes the punishment for whoever gives false evidence in a judicial proceeding."}
+{"id": "test-00300", "prediction": "Section 228; it penalizes anyone who creates false circumstances or evidence with the intent that such evidence may appear to be true in a judicial proceeding."}
+{"id": "test-00303", "prediction": "Section 230; this section prescribes the punishment for anyone who gives or fabricates false evidence with the intent to procure the conviction of another person for an offense punishable by imprisonment for life or imprisonment."}
+{"id": "test-00302", "prediction": "Section 230; it prescribes the punishment for anyone who gives or fabricates false evidence with the specific intent to procure the conviction of another person for a capital offence."}
+{"id": "test-00296", "prediction": "Section 223; it prescribes the punishment for disobeying an order duly promulgated by a public servant."}
+{"id": "test-00304", "prediction": "Section 304A; it penalized causing the death of any person by doing any rash or negligent act not amounting to culpable homicide."}
+{"id": "test-00309", "prediction": "Section 231; this section prescribes punishment for anyone who uses, or permits to be used, a declaration as true while knowing it to be false."}
+{"id": "test-00299", "prediction": "Section 229, which prescribes the punishment for whoever intentionally gives false evidence in a judicial proceeding."}
+{"id": "test-00310", "prediction": "Section 238; it deals with causing the disappearance of evidence of an offence, or giving false information to screen an offender."}
+{"id": "test-00312", "prediction": "Section 248; it prescribes the punishment for framing a false charge of an offence with the intent to cause injury to another person."}
+{"id": "test-00305", "prediction": "Section 409.\n\nIt pertains to the criminal breach of trust committed by a public servant, banker, merchant, or agent."}
+{"id": "test-00311", "prediction": "Section 204 of the BNS.\n\nThis section pertains to the intentional omission to give information of an offence by a public servant."}
+{"id": "test-00306", "prediction": "Section 336. This section pertains to acts done rashly or negligently that endanger human life or the personal safety of others."}
+{"id": "test-00313", "prediction": "Section 238; it prescribes the punishment for destroying a document or electronic record to prevent its production as evidence in a legal proceeding."}
+{"id": "test-00315", "prediction": "Section 304A. This section dealt with causing death by a rash or negligent act not amounting to culpable homicide."}
+{"id": "test-00314", "prediction": "Section 238; this section of the BNS corresponds to Section 205 of the IPC and pertains to the concealment of the existence of an offence by a person who is aware that such an offence has been committed."}
+{"id": "test-00317", "prediction": "Section 191.\n\nSection 191 of the Indian Penal Code defined the act of giving false evidence, which is now covered under Section 245 of the Bharatiya Nyaya Sanhita."}
+{"id": "test-00320", "prediction": "Section 248; it penalizes the act of instituting criminal proceedings or falsely charging a person with an offence with the intent to injure that person."}
+{"id": "test-00318", "prediction": "Section 226.\n\nSection 226 of the BNS replaces IPC Section 209, penalizing the dishonest creation of a false document intended to damage another person's reputation, rights, or prospects of employment and benefit."}
+{"id": "test-00297", "prediction": "Section 221.\n\nThis section provides for the punishment of any person who voluntarily obstructs a public servant in the discharge of their public functions."}
+{"id": "test-00307", "prediction": "Section 337; it pertains to causing hurt by any act so rash or negligent as to endanger human life or the personal safety of others."}
+{"id": "test-00308", "prediction": "Section 471.\n\nThis section pertains to the act of fraudulently or dishonestly using a forged document or electronic record as genuine."}
+{"id": "test-00316", "prediction": "Section 218; it pertains to a public servant framing an incorrect record or writing with the intent to cause injury."}
+{"id": "test-00319", "prediction": "Section 166; it pertains to a public servant knowingly disobeying a direction of the law with the intent to cause injury to any person."}
+{"id": "test-00323", "prediction": "Section 441.\n\nSection 441 of the IPC defined criminal trespass, which is now covered under Section 251 of the BNS."}
+{"id": "test-00322", "prediction": "Section 243.\n\nIt prescribes the punishment for whoever, knowing that no document has been forged, makes a false charge of forgery with the intent to cause injury."}
+{"id": "test-00328", "prediction": "Section 203; it pertains to a public servant framing an incorrect record or writing with the intent to save a person from punishment or property from forfeiture."}
+{"id": "test-00325", "prediction": "Section 471; it prescribed the punishment for fraudulently using a document or electronic record as genuine, knowing or believing it to be forged."}
+{"id": "test-00327", "prediction": "Section 206; this section applies to a public servant who fails to prevent an offence or fails to assist in the apprehension of an offender despite having a legal duty to do so."}
+{"id": "test-00321", "prediction": "Section 242; this section pertains to the harbouring of an offender who has committed an offence punishable with imprisonment for life or imprisonment for seven years or more."}
+{"id": "test-00329", "prediction": "Section 313.\n\nSection 313 of the Indian Penal Code prescribed the punishment for causing miscarriage without the consent of the woman."}
+{"id": "test-00331", "prediction": "Section 205; this section pertains to a public servant intentionally omitting to apprehend or produce a person before a court to protect them from punishment."}
+{"id": "test-00326", "prediction": "Section 161; it dealt with public servants taking gratification other than legal remuneration."}
+{"id": "test-00330", "prediction": "Section 231, BNS.\n\nThis section penalizes the act of fraudulently signing a document that purports to be sealed with the seal of a Court of Justice or a public servant."}
+{"id": "test-00334", "prediction": "Section 262; it prescribes the punishment for resisting or obstructing the lawful apprehension of a person in the course of justice."}
+{"id": "test-00337", "prediction": "Section 262; it prescribes the punishment for anyone who voluntarily obstructs the execution of a legal process to apprehend them or who escapes from legal custody in cases not otherwise provided for."}
+{"id": "test-00336", "prediction": "Section 263.\n\nSection 263 of the Bharatiya Nyaya Sanhita corresponds to IPC Section 225A, penalizing the act of recapturing or attempting to recapture a person from the custody of a public servant."}
+{"id": "test-00332", "prediction": "Section 267; this section pertains to the negligent omission by a public servant to secure a prisoner, resulting in the prisoner's escape."}
+{"id": "test-00341", "prediction": "Section 269.\n\nSection 269 of the IPC penalized the negligent or rash act that was likely to spread the infection of a disease dangerous to life."}
+{"id": "test-00340", "prediction": "Section 178; this section replaces Section 229 of the IPC and prescribes the punishment for using as genuine a forged currency-note or bank-note."}
+{"id": "test-00339", "prediction": "Section 268; this section defined \"public nuisance\" as an act or illegal omission which causes common injury, danger, or annoyance to the public or people in general who dwell or work in the vicinity."}
+{"id": "test-00342", "prediction": "Section 268.\n\nSection 268 of the Indian Penal Code defined \"public nuisance,\" which is now addressed under Section 270 of the Bharatiya Nyaya Sanhita."}
+{"id": "test-00345", "prediction": "Section 236; this section penalizes the fraudulent omission to give notice of a birth or death by a person who is legally bound to do so."}
+{"id": "test-00343", "prediction": "Section 270. This section prescribes the punishment for a negligent act or omission likely to spread an infection of any disease dangerous to life."}
+{"id": "test-00344", "prediction": "Section 278.\n\nSection 278 of the Indian Penal Code dealt with rash driving or riding on a public way, which is now covered under Section 272 of the Bharatiya Nyaya Sanhita."}
+{"id": "test-00338", "prediction": "Section 232. The offence of using a counterfeit coin or token as genuine is now covered under Section 232 of the Bharatiya Nyaya Sanhita."}
+{"id": "test-00333", "prediction": "Section 471. \n\nIt pertains to the fraudulent or dishonest use of a forged document or electronic record as if it were genuine."}
+{"id": "test-00324", "prediction": "**Section 318**, which deals with cheating, as it involves dishonestly inducing a person to deliver property (the gift) through a deceptive promise to recover stolen property."}
+{"id": "test-00346", "prediction": "Section 274. It penalizes the act of adulterating any food or drink intended for sale so as to render it noxious."}
+{"id": "test-00348", "prediction": "Section 291.\n\nThis section prescribed the punishment for failing to remove a public nuisance or obstruction after being ordered to do so by a public servant."}
+{"id": "test-00353", "prediction": "Section 281; it pertains to rash driving or riding on a public way in a manner so rash or negligent as to endanger human life or be likely to cause hurt or injury to any other person."}
+{"id": "test-00355", "prediction": "Section 288; it penalizes negligent conduct with respect to machinery that endangers human life or causes hurt."}
+{"id": "test-00354", "prediction": "Section 279; it penalized rash driving or riding on a public way, an offense now covered under Section 282 of the BNS."}
+{"id": "test-00357", "prediction": "Section 285; it pertains to negligent acts causing danger to human life, corresponding to Section 283 of the IPC."}
+{"id": "test-00352", "prediction": "Section 270; this section defines and penalizes public nuisance, which includes acts or omissions that cause common injury, danger, or annoyance to the public, such as making the atmosphere noxious to health."}
+{"id": "test-00356", "prediction": "Section 287; it prescribes punishment for anyone who conveys a person by water for hire in a vessel that they know, or have reason to believe, is unsafe or overloaded."}
+{"id": "test-00349", "prediction": "Section 277; it prescribes the punishment for maliciously or negligently causing the pollution of any spring, stream, or reservoir of drinking water."}
+{"id": "test-00335", "prediction": "Section 434; it prescribed the punishment for mischief committed by destroying or moving a boundary mark."}
+{"id": "test-00359", "prediction": "Section 287; it penalizes whoever neglects to take such precautions as are necessary to prevent fire or combustible matter from causing danger to human life or property."}
+{"id": "test-00360", "prediction": "Section 288; it covers negligent conduct with respect to machinery that endangers human life."}
+{"id": "test-00358", "prediction": "Section 289; it penalizes anyone who fails to take such precautions as they are legally bound to take with any poisonous substance, thereby endangering human life or safety."}
+{"id": "test-00363", "prediction": "Section 291; it prescribes punishment for anyone who fails to take sufficient care of an animal in their possession, thereby causing danger to human life, safety, or health."}
+{"id": "test-00364", "prediction": "Section 270.\n\nThis section prescribes the punishment for public nuisance in cases where no specific penalty is otherwise provided for in the code."}
+{"id": "test-00365", "prediction": "Section 273. This section prescribes the punishment for a person who continues a public nuisance after an injunction to discontinue it has been issued."}
+{"id": "test-00361", "prediction": "Section 269; it penalizes the negligent act of failing to take legal precautions, thereby transmitting a disease dangerous to life."}
+{"id": "test-00362", "prediction": "Section 290.\n\nBoth the IPC and the BNS use Section 290 to prescribe the punishment for public nuisance."}
+{"id": "test-00366", "prediction": "Section 294.\n\nThis section prohibits the sale, distribution, and publication of obscene books, pamphlets, or other obscene materials."}
+{"id": "test-00367", "prediction": "Section 295; this section penalizes the sale or distribution of obscene books or materials to a person under sixteen years of age."}
+{"id": "test-00368", "prediction": "Section 294. \n\nIt prescribes punishment for anyone who performs an obscene act or sings, recites, or utters obscene songs or words in a public place to the annoyance of others."}
+{"id": "test-00369", "prediction": "Section 298; it penalized uttering words, using gestures, or introducing objects with the deliberate intention of wounding the religious feelings of any person."}
+{"id": "test-00350", "prediction": "Section 425.\n\nIt defined the offense of mischief."}
+{"id": "test-00372", "prediction": "Section 298; this section prescribes the punishment for intentionally or knowingly disturbing a religious assembly."}
+{"id": "test-00375", "prediction": "Section 379; this section prescribed the punishment for the offence of theft."}
+{"id": "test-00351", "prediction": "Section 284; it penalizes the act of voluntarily or negligently fouling the water of any public spring or reservoir reserved for public use."}
+{"id": "test-00371", "prediction": "Section 299; it replaces Section 295A of the IPC and penalizes deliberate and malicious acts intended to outrage religious feelings of any class by insulting its religion or beliefs."}
+{"id": "test-00370", "prediction": "Section 298; it penalized uttering words or using gestures with the deliberate intent to wound the religious feelings of any person."}
+{"id": "test-00373", "prediction": "Section 312.\n\nThis section dealt with the offense of voluntarily causing a miscarriage."}
+{"id": "test-00376", "prediction": "Section 303(2), which prescribes the punishment for theft."}
+{"id": "test-00374", "prediction": "Section 299 of the BNS applies to the offence of uttering words, making gestures, or introducing objects with the deliberate intention of wounding the religious feelings of any person."}
+{"id": "test-00377", "prediction": "Section 305; this section prescribes the punishment for theft committed in any building, tent, vessel, or dwelling house, including places of worship."}
+{"id": "test-00379", "prediction": "Section 303(2) of the BNS; this section prescribes the punishment for a person who commits theft again after having been previously convicted of theft."}
+{"id": "test-00347", "prediction": "Section 312.\n\nSection 312 of the IPC prescribed the punishment for voluntarily causing a woman with child to miscarry, which is now addressed under Section 275 of the BNS."}
+{"id": "test-00381", "prediction": "Section 308(2), which prescribes the punishment for extortion, including imprisonment for a term which may extend to seven years, a fine, or both."}
+{"id": "test-00380", "prediction": "Section 308; it defines extortion as intentionally putting a person in fear of injury to induce them to deliver any property or valuable security."}
+{"id": "test-00382", "prediction": "Section 308(4) of the BNS.\n\nThis section prescribes the punishment for putting a person in fear of any injury in order to commit extortion."}
+{"id": "test-00383", "prediction": "Section 308(3) BNS; it prescribes the punishment for committing extortion by putting a person in fear of death, grievous hurt, or confinement."}
+{"id": "test-00386", "prediction": "Section 308(4), which prescribes punishment for putting a person in fear or accusing them of an offence with the intent to commit extortion."}
+{"id": "test-00385", "prediction": "Section 386; it prescribed the punishment for extortion by putting a person in fear of death or extensive loss."}
+{"id": "test-00390", "prediction": "Section 311; this section of the BNS deals with voluntarily causing hurt in committing robbery or attempting to cause hurt, corresponding to Section 394 of the IPC."}
+{"id": "test-00389", "prediction": "Section 380; it prescribed the punishment for theft in any building, tent, or vessel used as a human dwelling or for the custody of property."}
+{"id": "test-00388", "prediction": "Section 380.\n\nIt prescribed the punishment for theft committed in a building, tent, or vessel used as a human dwelling or for the custody of property."}
+{"id": "test-00378", "prediction": "Section 316(3). This section pertains to criminal breach of trust committed by a clerk or servant."}
+{"id": "test-00391", "prediction": "Section 390; it defined robbery as either theft or extortion involving the use of violence or the threat of immediate death, hurt, or wrongful restraint."}
+{"id": "test-00384", "prediction": "Section 387 of the IPC.\n\nThis section pertains to putting a person in fear of death or grievous hurt in order to commit extortion."}
+{"id": "test-00387", "prediction": "Section 392; it prescribes the punishment for the offense of robbery."}
+{"id": "test-00392", "prediction": "Section 392.\n\nSection 392 of the IPC prescribed the punishment for robbery, which is now addressed under Section 310(2) of the BNS."}
+{"id": "test-00393", "prediction": "Section 311; it prescribes the punishment of death or life imprisonment for any person who commits dacoity combined with murder."}
+{"id": "test-00398", "prediction": "Section 311 of the BNS.\n\nThis section prescribes the punishment for attempting to commit robbery with the attempt to cause death or grievous hurt, corresponding to Section 398 of the IPC."}
+{"id": "test-00394", "prediction": "Section 392.\n\nThis section of the IPC prescribed the punishment for robbery, which is now covered under Section 310(4) of the BNS."}
+{"id": "test-00400", "prediction": "Section 441 and Section 447; these sections respectively defined criminal trespass and prescribed its punishment."}
+{"id": "test-00395", "prediction": "Section 323.\n\nSection 323 of the Bharatiya Nyaya Sanhita (BNS) corresponds to Section 402 of the IPC, dealing with assembling for the purpose of committing mischief."}
+{"id": "test-00403", "prediction": "Section 316; it prescribes the punishment for a person who dishonestly misappropriates or converts property entrusted to them for their own use."}
+{"id": "test-00402", "prediction": "Section 316 of the Bharatiya Nyaya Sanhita (BNS).\n\nThis section defines and prescribes the punishment for criminal breach of trust, replacing Section 405 of the Indian Penal Code."}
+{"id": "test-00399", "prediction": "Section 316(4)\n\nThis section prescribes the punishment for criminal breach of trust specifically when the misappropriation involves money or a valuable security."}
+{"id": "test-00405", "prediction": "Section 420; it penalized cheating and dishonestly inducing the delivery of property."}
+{"id": "test-00406", "prediction": "Section 316(5) BNS; this section pertains to criminal breach of trust committed by a public servant, banker, merchant, or agent."}
+{"id": "test-00408", "prediction": "Section 317; this section prescribes the punishment for whoever dishonestly receives or retains stolen property, knowing it to be stolen."}
+{"id": "test-00404", "prediction": "Section 316(4) of the Bharatiya Nyaya Sanhita (BNS); it prescribes the punishment for criminal breach of trust committed by a carrier, wharfinger, warehouse-keeper, attorney, banker, or any person entrusted with property in a professional capacity."}
+{"id": "test-00397", "prediction": "Section 312; this section prescribes the punishment for anyone who, while committing robbery or dacoity, uses a deadly weapon or attempts to cause death or grievous hurt."}
+{"id": "test-00409", "prediction": "Section 317(3) of the BNS; it prescribes the punishment for dishonestly receiving stolen property when the offender is a habitual receiver."}
+{"id": "test-00412", "prediction": "Section 318; this section defines cheating and prescribes the punishment for whoever deceives another person to fraudulently or dishonestly induce them to deliver any property."}
+{"id": "test-00413", "prediction": "Section 420 IPC.\n\nSection 420 of the IPC dealt with cheating and dishonestly inducing the delivery of property, a provision now mirrored in Section 318(2) of the BNS."}
+{"id": "test-00410", "prediction": "Section 411; this section prescribed the punishment for dishonestly receiving or retaining stolen property."}
+{"id": "test-00407", "prediction": "Section 417.\n\nThis section prescribed the punishment for cheating, while the definition of the offense was provided in Section 415 of the IPC."}
+{"id": "test-00414", "prediction": "Section 318; this section defines and prescribes the punishment for cheating, which includes deceiving a person with the knowledge that wrongful loss may ensue to them or to someone whose interest the offender is bound to protect."}
+{"id": "test-00417", "prediction": "Section 318(4) of the BNS; this section prescribes the punishment for cheating by personation, where a person cheats by pretending to be someone else or knowingly misleading another by pretending to be another person."}
+{"id": "test-00415", "prediction": "Section 318(4), which prescribes the punishment for cheating and dishonestly inducing a person to deliver any property to them or any other person."}
+{"id": "test-00396", "prediction": "Section 310(2) of the BNS.\n\nThis section prescribes the punishment for dacoity, corresponding to the offence previously defined under Section 400 of the IPC."}
+{"id": "test-00416", "prediction": "Section 318(4) of the BNS; it prescribes the punishment for cheating by pretending to be some other person or knowingly substituting one person for another."}
+{"id": "test-00422", "prediction": "Section 314; this section defines and penalizes the dishonest misappropriation of property, corresponding to Section 425 of the IPC."}
+{"id": "test-00421", "prediction": "Section 316(4) of the Bharatiya Nyaya Sanhita (BNS); it pertains to the dishonest removal or concealment of property to prevent its distribution among the persons entitled to it."}
+{"id": "test-00420", "prediction": "Section 340; it prescribes punishment for whoever fraudulently or dishonestly executes a deed of transfer containing a false statement regarding the consideration."}
+{"id": "test-00423", "prediction": "Section 324, which defines the offense of mischief and prescribes the corresponding punishments based on the extent of the damage caused."}
+{"id": "test-00424", "prediction": "Section 324 of the BNS; this section replaces Section 427 of the IPC and prescribes the punishment for mischief causing damage."}
+{"id": "test-00419", "prediction": "Section 338; this section penalizes the dishonest or fraudulent removal or concealment of property to prevent its distribution among creditors."}
+{"id": "test-00418", "prediction": "Section 420.\n\nSection 420 of the IPC dealt with cheating and dishonestly inducing the delivery of property, which is now covered under Section 320 of the BNS."}
+{"id": "test-00428", "prediction": "Section 328.\n\nSection 328 of the IPC prescribed the punishment for causing hurt by means of poison or any stupefying or intoxicating drug with the intent to cause hurt to another person."}
+{"id": "test-00429", "prediction": "Section 442; this section defined house-trespass as the act of trespassing into or remaining in a building, tent, or vessel used as a human dwelling."}
+{"id": "test-00426", "prediction": "Section 326(2) of the Bharatiya Nyaya Sanhita (BNS); it prescribes the punishment for committing mischief that destroys or makes unsafe any rail, aircraft, decked vessel, or any vessel of twenty tons burden."}
+{"id": "test-00411", "prediction": ""}
+{"id": "test-00430", "prediction": "Section 441; this section of the IPC defined criminal trespass, which is now addressed under Section 329(2) of the BNS."}
+{"id": "test-00425", "prediction": "Section 431; this section deals with mischief caused by destroying or damaging any public landmark, road, bridge, river, or channel."}
+{"id": "test-00432", "prediction": "Section 329(3) of the Bharatiya Nyaya Sanhita (BNS); this section prescribes the punishment for house-trespass, corresponding to Section 448 of the IPC."}
+{"id": "test-00433", "prediction": "Section 329(3) BNS; this section prescribes the punishment for lurking house-trespass or house-breaking."}
+{"id": "test-00401", "prediction": "Section 405 and 406.\n\nThese sections respectively defined the offense of criminal breach of trust and prescribed the general punishment for it."}
+{"id": "test-00431", "prediction": "Section 452 of the IPC.\n\nThis section penalized house-trespass committed with the intent to commit an offence."}
+{"id": "test-00436", "prediction": "Section 331; this section prescribes the punishment for lurking house-trespass or house-breaking."}
+{"id": "test-00435", "prediction": "Section 445.\n\nSection 445 of the IPC defined lurking house-trespass, which is now covered under Section 331(1) of the BNS."}
+{"id": "test-00437", "prediction": "Section 454; it prescribed the punishment for lurking house-trespass or house-breaking."}
+{"id": "test-00438", "prediction": "Section 331; this section of the BNS corresponds to lurking house-trespass or house-breaking in order to commit an offence punishable with imprisonment."}
+{"id": "test-00440", "prediction": "Section 445.\n\nSection 445 of the IPC defines \"house-breaking,\" which is now captured under Section 331(6) of the BNS."}
+{"id": "test-00439", "prediction": "Section 330(4)\n\nThis section penalizes lurking house-trespass or house-breaking committed after the perpetrator has made preparations to cause hurt, assault, or wrongfully restrain any person."}
+{"id": "test-00434", "prediction": "Section 329.\n\nThe Bharatiya Nyaya Sanhita has consolidated the provisions regarding criminal trespass and house-trespass, previously dealt with under Sections 441, 442, and 448 of the IPC, into this single section."}
+{"id": "test-00441", "prediction": "Section 446.\n\nIt prescribed the punishment for lurking house-trespass or house-breaking."}
+{"id": "test-00442", "prediction": "Section 338, which prescribes the punishment for forgery committed with the intent to cause damage or fraud, other than for the purpose of cheating."}
+{"id": "test-00447", "prediction": "Section 463.\n\nSection 463 of the IPC defined forgery as the making of a false document or electronic record with the intent to cause damage or injury."}
+{"id": "test-00445", "prediction": "Section 331.\n\nThis section prescribes the punishment for house-trespass committed after having made preparations to cause hurt, assault, or criminal intimidation."}
+{"id": "test-00427", "prediction": ""}
+{"id": "test-00448", "prediction": "Section 336.\n\nSection 336 of the BNS prescribes the punishment for forgery, which was previously dealt with under Section 465 of the IPC."}
+{"id": "test-00450", "prediction": "Section 336(3) of the Bharatiya Nyaya Sanhita (BNS); it prescribes the punishment for forging a document or electronic record with the specific intent of harming the reputation of any person."}
+{"id": "test-00452", "prediction": "Section 338.\n\nSection 338 of the Bharatiya Nyaya Sanhita (BNS) prescribes the punishment for forging a document of right, a will, or a valuable security, replacing IPC Section 467."}
+{"id": "test-00446", "prediction": "Section 336 and 338.\n\nSection 336 defines the act of making a false document as forgery, while Section 338 prescribes the punishment for committing forgery."}
+{"id": "test-00456", "prediction": "Section 341.\n\nSection 341 of the Indian Penal Code prescribed the punishment for wrongful restraint, which is now covered under Section 341(1) of the BNS."}
+{"id": "test-00457", "prediction": "Section 338; it prescribes the punishment for making or possessing a counterfeit seal, die, or mark with the intent to commit forgery that is punishable otherwise than under section 336."}
+{"id": "test-00458", "prediction": "Section 342.\n\nSection 342 of the BNS corresponds to the offense of forgery for the purpose of fabricating false evidence."}
+{"id": "test-00453", "prediction": "Section 466. This section pertains to the forgery of a record of a Court of Justice."}
+{"id": "test-00460", "prediction": "Section 338; this section pertains to the falsification of accounts by a person entrusted with such accounts."}
+{"id": "test-00461", "prediction": "Section 336. This section provides the punishment for forgery, including the falsification of accounts by a person entrusted with such records."}
+{"id": "test-00444", "prediction": "Section 341.\n\nSection 341 of the BNS replaces Section 469 of the IPC, which pertains to the forgery of certificates of authority or attestations (the offence typically intended when IPC Section 461 is cited in error)."}
+{"id": "test-00459", "prediction": "Section 316.\n\nThis section covers the offence of criminal breach of trust, subsuming the previous IPC provision regarding the wrongful loss of property by a trustee or person entrusted with property."}
+{"id": "test-00462", "prediction": "Section 483. This section prescribes the punishment for the act of counterfeiting a property mark."}
+{"id": "test-00465", "prediction": "Section 339 and 341; Section 339 of the IPC defined wrongful restraint, while Section 341 prescribed the punishment for it, both of which are now consolidated under Section 346 of the BNS."}
+{"id": "test-00443", "prediction": "Section 331; it prescribes the punishment for committing house-trespass after making preparations to cause hurt, assault, or wrongfully restrain any person."}
+{"id": "test-00466", "prediction": "Section 195; it prescribes the punishment for anyone who counterfeits a mark used for denoting that a property belongs to a particular person."}
+{"id": "test-00467", "prediction": "Section 225; it prescribes punishment for anyone who counterfeits any seal or mark used by a public servant for authentication or identification."}
+{"id": "test-00449", "prediction": "Section 338. \n\nThis section prescribes the punishment for committing forgery with the specific intent to cheat."}
+{"id": "test-00451", "prediction": "Section 313; it penalizes causing the miscarriage of a woman with child without her consent."}
+{"id": "test-00470", "prediction": "Section 327.\n\nSection 327 of the BNS corresponds to IPC Section 487, prescribing punishment for using as a valuable security a document known to be spoiled."}
+{"id": "test-00464", "prediction": "Section 331(4).\n\nThis section pertains to stealing, or pretending to steal, clothes or ornaments from a person of the opposite sex, or using a disguise to facilitate such theft."}
+{"id": "test-00472", "prediction": "Section 351; this section defines the offence of criminal intimidation, replacing Section 503 of the IPC."}
+{"id": "test-00454", "prediction": "Section 338. \n\nSection 338 of the Bharatiya Nyaya Sanhita (BNS) corresponds to IPC Section 470, dealing with the act of forging a document to make it appear as if it were forged at a time prior to when it was actually created."}
+{"id": "test-00473", "prediction": "Section 506; this section prescribed the punishment for criminal intimidation, which is now addressed under Section 351(2) of the BNS."}
+{"id": "test-00468", "prediction": "Section 348.\n\nSection 348 of the IPC provided the punishment for wrongfully confining a person for the purpose of extending the period of their detention, which has been retained as Section 348 in the BNS."}
+{"id": "test-00471", "prediction": "Section 348; it prescribes the punishment for anyone who fraudulently or with intent to deceive uses a false trade mark."}
+{"id": "test-00475", "prediction": "Section 352; it penalizes the act of intentionally insulting a person to provoke them to break public peace or commit an offense."}
+{"id": "test-00455", "prediction": "Section 340; it states that whoever fraudulently or dishonestly uses as genuine any document or electronic record which they know or believe to be forged shall be punished as if they had forged such document or record."}
+{"id": "test-00476", "prediction": "Section 353; this section of the BNS replaces Section 505 of the IPC and deals with statements conducing to public mischief."}
+{"id": "test-00478", "prediction": "Section 355; this section penalizes anyone who appears intoxicated in a public place and thereby annoys another citizen."}
+{"id": "test-00479", "prediction": "Section 356; this section of the BNS replaces Section 499 of the IPC and defines the offence of defamation."}
+{"id": "test-00469", "prediction": "Section 166. It pertains to a public servant knowingly omitting to give information with respect to an offence they are legally bound to provide."}
+{"id": "test-00477", "prediction": "Section 111; it punishes whoever causes the death of any person by inducing them to believe that they will be rendered an object of divine displeasure or any other supernatural agency."}
+{"id": "test-00480", "prediction": "Section 356; it defines defamation and prescribes the punishment, which may include simple imprisonment for up to two years, a fine, both, or community service."}
+{"id": "test-00481", "prediction": "Section 356(3), which prescribes punishment for anyone who prints or engraves any matter which they know, or have reason to believe, is defamatory."}
+{"id": "test-00483", "prediction": "Section 267; this section prescribes the punishment for a person who escapes from lawful confinement or assists another prisoner to escape."}
+{"id": "test-00482", "prediction": "Section 356(3), which prescribes the punishment for anyone who sells any printed or engraved matter knowing that such matter contains defamatory substance."}
+{"id": "test-00474", "prediction": "Section 351(4) of the BNS; this section prescribes the punishment for committing criminal intimidation while concealing one's identity, using a fictitious name, or pretending to be another person."}
+{"id": "test-00463", "prediction": "None (Omitted); Section 481 of the IPC has been repealed and does not have a corresponding provision in the Bharatiya Nyaya Sanhita (BNS)."}
